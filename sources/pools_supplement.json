@@ -1,0 +1,764 @@
+{
+  "_comment": "Supplemental pool data to extend the upstream bitcoin-data/mining-pools pools.json. Add entries here when a pool uses a coinbase signature not yet in the upstream. Also defines slug_aliases to canonicalize slugs from other data sources (e.g. bitcoin_miners_myrp.parquet) to match the canonical slug derived from pools.json name resolution.",
+  "coinbase_tags": {
+    "Mined by Secpool": {
+      "name": "SecPool",
+      "link": "https://www.secpool.com/"
+    },
+    "GDPool": {
+      "name": "DPOOL",
+      "link": "https://www.dpool.top"
+    },
+    "0x783c3f003f172c6Ac5AC700218a357d2D66Ee2a2": {
+      "name": "Mining Squared",
+      "link": "https://pool.bsquared.network/"
+    },
+    "FutureBit": {
+      "name": "FutureBit Apollo Solo",
+      "type": "solo",
+      "link": ""
+    },
+    "Zulu Pool": {
+      "name": "Zulu Pool",
+      "link": ""
+    },
+    "Carbon Negative": {
+      "name": "Carbon Negative",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/48"
+    },
+    "/Phoenix/": {
+      "name": "Phoenix",
+      "link": ""
+    },
+    "/Noderunners/": {
+      "name": "Noderunners",
+      "type": "solo",
+      "link": ""
+    },
+    "/braiinssolo/": {
+      "name": "Braiins Solo",
+      "type": "solo",
+      "link": "https://braiins.com/bitcoin-mining-software"
+    },
+    "Public Pool": {
+      "name": "Public Pool",
+      "type": "solo",
+      "link": "https://public-pool.io/"
+    },
+    "Public-Pool": {
+      "name": "Public Pool",
+      "type": "solo",
+      "link": "https://public-pool.io/"
+    },
+    "/letsmine.it/": {
+      "name": "LetsMine.it",
+      "type": "solo",
+      "link": "https://letsmine.it/"
+    },
+    "RedRock Pool": {
+      "name": "RedRock Pool",
+      "link": ""
+    },
+    "SoloPool.Com": {
+      "name": "SoloPool.com",
+      "type": "solo",
+      "link": "https://solopool.org/"
+    },
+    "/BlockfillsPool/": {
+      "name": "BlockFills",
+      "link": "https://www.blockfills.com/mining"
+    },
+    "cloverpool": {
+      "name": "CloverPool",
+      "link": "https://cloverpool.com"
+    },
+    "EMC:": {
+      "name": "EclipseMC",
+      "link": "https://eclipsemc.com"
+    },
+    "Mined By AntPool": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "/mined by poopbut/": {
+      "name": "MiningKings",
+      "link": "https://miningkings.com"
+    },
+    "/poolin/": {
+      "name": "Poolin",
+      "link": "https://www.poolin.com"
+    },
+    "/tigerpool.net": {
+      "name": "tigerpool.net",
+      "link": ""
+    },
+    "/Mined in the USA by: /Minerium.com/": {
+      "name": "Minerium",
+      "link": "https://www.minerium.com"
+    },
+    "emcd": {
+      "name": "EMCDPool",
+      "link": "https://pool.emcd.io"
+    },
+    "/PureBTC.COM/": {
+      "name": "PureBTC.COM",
+      "link": "https://purebtc.com"
+    },
+    "Entrustus": {
+      "name": "Entrust Charity Pool",
+      "link": "pool.entustus.org"
+    },
+    "ZULUPooL": {
+      "name": "Zulupool",
+      "link": "https://beta.zulupool.com/"
+    },
+    "ZU_test": {
+      "name": "Zulupool",
+      "link": "https://beta.zulupool.com/"
+    },
+    "/@wiz/": {
+      "name": "wiz",
+      "link": "https://wiz.biz/"
+    },
+    "rijndael's toaster": {
+      "name": "rijndael",
+      "link": "https://twitter.com/rot13maxi"
+    },
+    "wizkid057's block": {
+      "name": "wk057",
+      "link": ""
+    },
+    "Apollo": {
+      "name": "FutureBit Apollo Solo",
+      "link": "https://www.futurebit.io"
+    },
+    "/mined by a Solo FutureBit Apollo/": {
+      "name": "FutureBit Apollo Solo",
+      "link": "https://www.futurebit.io"
+    },
+    "Emzy was here.": {
+      "name": "emzy",
+      "link": "https://twitter.com/emzy"
+    },
+    "knorrium": {
+      "name": "knorrium",
+      "link": "https://twitter.com/knorrium"
+    },
+    "Portland.HODL": {
+      "name": "Portland.HODL",
+      "link": ""
+    },
+    "/Neopool/": {
+      "name": "Neopool",
+      "link": "https://neopool.com/"
+    },
+    "DrDetroit": {
+      "name": "DrDetroit",
+      "link": "https://x.com/bankhatin"
+    },
+    "/BitFuFu/": {
+      "name": "BitFuFuPool",
+      "link": "https://www.bitfufu.com/pool"
+    },
+    "Public Pool on Umbrel": {
+      "name": "Public Pool",
+      "link": "https://web.public-pool.io/"
+    },
+    "/bsquared/": {
+      "name": "Mining Squared",
+      "link": "https://pool.bsquared.network/"
+    },
+    "Innopolis.tech": {
+      "name": "Innopolis Tech",
+      "link": "https://innopolis.tech/"
+    },
+    "/@nymkappa/": {
+      "name": "nymkappa",
+      "link": "https://github.com/nymkappa"
+    },
+    "BTCLab": {
+      "name": "BTCLab",
+      "link": "https://btclab.dev/"
+    },
+    "BTCLab.dev": {
+      "name": "BTCLab",
+      "link": "https://btclab.dev/"
+    },
+    "parasite": {
+      "name": "Parasite",
+      "link": "https://parasite.space"
+    },
+    "RedRock": {
+      "name": "RedRock Pool",
+      "link": "https://redrock.pro/"
+    },
+    "/Est3lar/": {
+      "name": "Est3lar",
+      "link": "https://est3lar.io"
+    },
+    "est3lar": {
+      "name": "Est3lar",
+      "link": "https://est3lar.io"
+    },
+    "Est3lar": {
+      "name": "Est3lar",
+      "link": "https://est3lar.io"
+    },
+    "EST3LAR": {
+      "name": "Est3lar",
+      "link": "https://est3lar.io"
+    },
+    "/Mined @ SoloPool.Com/": {
+      "name": "SoloPool.com",
+      "link": "https://solopool.com"
+    },
+    "/DMND/": {
+      "name": "DMND",
+      "link": "https://www.dmnd.work/"
+    },
+    "/trustpool/": {
+      "name": "TrustPool",
+      "link": "https://trustpool.cc"
+    }
+  },
+  "slug_aliases": {
+    "_comment": "Maps alternative slugs (as found in bitcoin_miners_myrp.parquet or legacy data) to canonical slugs derived from pools.json name resolution. Canonical slug = to_slug(official_name_from_pools_json).",
+    "slushpool": "braiinspool",
+    "ocean": "oceanxyz",
+    "carbonnegative(unidentified)": "carbonnegative",
+    "btccom": "cloverpool",
+    "bitfufu": "bitfufupool",
+    "canoe": "canoepool",
+    "exx&bw": "exxbw",
+    "tricky'sbtcpool": "trickysbtcpool",
+    "tigerpool": "tiger",
+    "cn/tt": "cntt"
+  },
+  "pool_types": {
+    "_comment": "Type overrides for slugs from upstream pools.json where we cannot add a type inline. Values: solo, pool.",
+    "solock": "solo",
+    "futurebitapollosolo": "solo"
+  },
+  "supplement_overrides": {
+    "_comment": "When bitcoin_blocks_pool.parquet resolves a block to one of these slugs (via coinbase_tag), it beats myrp's more generic attribution. Format: supplement_slug -> list of myrp slugs it overrides.",
+    "braiinssolo": [
+      "ckpool"
+    ],
+    "noderunners": [
+      "ckpool"
+    ],
+    "publicpool": [
+      "unknown"
+    ],
+    "letsmineit": [
+      "unknown"
+    ],
+    "redrockpool": [
+      "unknown"
+    ]
+  },
+  "payout_addresses": {
+    "bc1q39dled8an7enuxtmjql3pk7ny8kzvsxhd924sl": {
+      "name": "Terra Pool",
+      "link": "https://terrapool.io"
+    },
+    "1HTejfsPZQGi3afCMEZTn2xdmoNzp13n3F": {
+      "name": "Bitalo",
+      "link": "https://bitalo.com/mining"
+    },
+    "1B7ZBX2C39b26M9chHLURGSFTJA6DDQkZv": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1CBqo1w3hmm9SCmbu2Yg6Ls4uLfkUqZJsx": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1CZHhV67Qos4xXb8uYqvAGjK8Wq52woPi5": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1D9jw3QHNankXxtcGVihsDK7Z7THN6j7Pg": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1DQaDTefKPjHz3beLuo8KHRZF9t2Sc6foP": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1FrHkVsW7csAYYaRbUUcrKSmv91hcQnsqQ": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1GEG1JR81jvUXs7TMAuo3SPBHZrpJijcjt": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1GT2N4dCufvbnTKMbS61QrQPN4SexCAFiH": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1H6ckqNWikmVT3wpN3X1BQ6b156Xc9nT2L": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1KmgBTL7cFmFFYTD7HcdkMcZXRcTkh2WwS": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1MiQrT5sEKTUGNMbd9WS3yPPkSjWdpYA2r": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1Pzf7qT7bBGouvnjRvtRD8VhTyqjX1NrJT": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "3FaYVQF6wCMUB9NCeRe4tUp1zZx8qqM7H1": {
+      "name": "AntPool",
+      "link": "https://www.antpool.com"
+    },
+    "1BUiW44WuJ2jiJgXiyxJVFMN8bc1GLdXRk": {
+      "name": "TBDice",
+      "link": "https://tbdice.org"
+    },
+    "1FbBbv5oYqFKwiPm4CAqvAy8345n8AQ74b": {
+      "name": "Rawpool",
+      "link": "https://www.rawpool.com"
+    },
+    "bc1q8ej2g5uxdsg0jwl0mpl606qfjxgkyv3p29yf37": {
+      "name": "Rawpool",
+      "link": "https://www.rawpool.com"
+    },
+    "bc1qnnl503n04cqacpwvhr89qr70metxr79ht3n380": {
+      "name": "Rawpool",
+      "link": "https://www.rawpool.com"
+    },
+    "bc1qru8mtv3e3u7ms6ecjmwgeakdakclemvhnw00q9": {
+      "name": "Rawpool",
+      "link": "https://www.rawpool.com"
+    },
+    "bc1qxhmdufsvnuaaaer4ynz88fspdsxq2h9e9cetdj": {
+      "name": "Foundry USA",
+      "link": "https://foundrydigital.com"
+    },
+    "bc1p8k4v4xuz55dv49svzjg43qjxq2whur7ync9tm0xgl5t4wjl9ca9snxgmlt": {
+      "name": "Foundry USA",
+      "link": "https://foundrydigital.com"
+    },
+    "bc1qtm7ye0wm085hhv88japwkalmwkt3amec5z9c7a3unv05tfg6y2pstr3xfz": {
+      "name": "Foundry USA",
+      "link": "https://foundrydigital.com"
+    },
+    "18hvMLisvfc58PvA5rHH7NsLN9CV5ddB2x": {
+      "name": "Telco 214",
+      "link": "https://www.telco214.com"
+    },
+    "1PmRrdp1YSkp1LxPyCfcmBHDEipG5X4eJB": {
+      "name": "BTC Pool Party",
+      "link": "https://btcpoolparty.com"
+    },
+    "1ZULUPooLEQfkrTgynLV4uHyMgQYx71ip": {
+      "name": "Zulupool",
+      "link": "https://beta.zulupool.com/"
+    },
+    "37dvwZZoT3D7RXpTCpN2yKzMmNs2i2Fd1n": {
+      "name": "OCEAN",
+      "link": "https://ocean.xyz/"
+    },
+    "1wizSAYSbuyXbt9d8JV8ytm5acqq2TorC": {
+      "name": "wiz",
+      "link": "https://wiz.biz/"
+    },
+    "tb1q548z58kqvwyjqwy8vc2ntmg33d7s2wyfv7ukq4": {
+      "name": "wiz",
+      "link": "https://wiz.biz/"
+    },
+    "mjP97q5BWtdpdsJLkEJvQWgLe9zw4MMVU6": {
+      "name": "mononaut",
+      "link": "https://twitter.com/mononautical"
+    },
+    "tb1qg8zlznrvns9u46muxamxjh7sa8wry3vutzaujm": {
+      "name": "rijndael",
+      "link": "https://twitter.com/rot13maxi"
+    },
+    "1WizkidqARMLvjGUpfDQFRcEbnHpL55kK": {
+      "name": "wk057",
+      "link": ""
+    },
+    "tb1qmf7xdqc5nvzhturuzc46qtq5kywdf3p76cpq53": {
+      "name": "emzy",
+      "link": "https://twitter.com/emzy"
+    },
+    "tb1qtfqp4g7n7wc3sr6c2cuzsq62px4pfsxgsv2krx": {
+      "name": "knorrium",
+      "link": "https://twitter.com/knorrium"
+    },
+    "37cGvBD4qufoZQHopGS7XstxRUzx5cNuy1": {
+      "name": "Phoenix",
+      "link": "https://phoenixpool.com"
+    },
+    "bc1q2zcenaujmmdv8sqgf723cug4vjnphkvvf8zpst": {
+      "name": "Phoenix",
+      "link": "https://phoenixpool.com"
+    },
+    "1Ld6okoaLNDbSnougAyQTrchxRn9ELnTJg": {
+      "name": "Phoenix",
+      "link": "https://phoenixpool.com"
+    },
+    "1HCAb2h89bUinm6QZrAPpfbk4ySBrT2V4w": {
+      "name": "Neopool",
+      "link": "https://neopool.com/"
+    },
+    "tb1qtcruplnz89xw5f86kw8sj7x9r23d5yffrysx2p": {
+      "name": "DrDetroit",
+      "link": "https://x.com/bankhatin"
+    },
+    "3AvXzTUat4p6Qf6ZLnRNvB3mDLjp3fNmjJ": {
+      "name": "Mining Squared",
+      "link": "https://pool.bsquared.network/"
+    },
+    "tb1qdyy39724wqnqqqduv6zxsf56s2ec9lgypxs59h": {
+      "name": "nymkappa",
+      "link": "https://github.com/nymkappa"
+    },
+    "3554kSaWNnP3B49Xyybert7gmxq2YSnfnx": {
+      "name": "RedRock Pool",
+      "link": "https://redrock.pro/"
+    },
+    "34qGNFx6uQv6SzjYPbYVWtjvuy5DSGugt8": {
+      "name": "Est3lar",
+      "link": "https://est3lar.io"
+    },
+    "bc1qreaftg3lr53nv84dnxhcvchmswevzlp9tdj2jd": {
+      "name": "SoloPool.com",
+      "link": "https://solopool.com"
+    },
+    "18cBEMRxXHqzWWCxZNtU91F5sbUNKhL5PX": {
+      "name": "ViaBTC",
+      "link": "https://www.viabtc.com",
+      "source": "btc.com known-pools pools.json, commit deb3ee6 (2016-06-13 'add viabtc.com'); removed in 9c09437 (2020-07-31). Both commits are in the shared history of mempool/mining-pools and bitcoin-data/mining-pools. Chain check (bdl-060): 36,392 blocks tagged /ViaBTC/ pay this script, through height 840,285."
+    },
+    "bc1q0a5zgnc08lhw23ddy7p34kkqwvkhhwn0u0nsnc": {
+      "name": "UUID Miner",
+      "link": "",
+      "source": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    },
+    "bc1q4k98v8y3sg8e7r3nfr0kmfufcf7mplyjq7utu6": {
+      "name": "UUID Miner",
+      "link": "",
+      "source": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    },
+    "bc1qvpstwkk28wpcrnuej0uf7af9u3lvns4epfdysh": {
+      "name": "UUID Miner",
+      "link": "",
+      "source": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    }
+  },
+  "_comment_generic": "generic_tags: coinbase tags that name pool software, not a pool. They label a block only when no specific tag, payout address or jlopp label does (pool_resolver.py precedence rule 4).",
+  "generic_tags": [
+    "ckpool",
+    "BTCPool"
+  ],
+  "generic_slugs": [
+    "btcpool(unidentified)"
+  ],
+  "_comment_payout_to_miners": "Pools whose coinbase pays their miners directly, so a payout address in their blocks names a miner, not a pool: their tag beats a conflicting payout address (pool_resolver.py rule 2). Solo pools (pool_types 'solo') are added automatically. Evidence: median non-OP_RETURN coinbase outputs per tagged block, heights 0-975,618: Eligius 66, ckpool.org 150, OCEAN 17, against 1 for AntPool, Foundry, F2Pool, ViaBTC (review/bdl-060). OCEAN: https://ocean.xyz/docs/tides ; Eligius: https://en.bitcoin.it/wiki/Eligius ; ckpool.org: https://ckpool.org",
+  "payout_to_miners_slugs": [
+    "oceanxyz",
+    "eligius",
+    "ckpool"
+  ],
+  "_comment_aliases_bdl060": "Added 2026-11-12 (bdl-060): btccom->cloverpool (mempool/mining-pools 36137e4 'rename btccom -> cloverpool'); bitfufu->bitfufupool (same pool, two upstream names); canoe->canoepool (321 blocks tagged /CANOE/ pay mempool's 'Canoe' address 1Afcpc2F...); tigerpool->tiger (bitcoin-data 'TigerPool' tag 'tiger'; the '[tiger' blocks pay mempool's 'tiger' address 1LsFmhnn...); exx&bw, tricky'sbtcpool, cn/tt -> URL-safe slugs.",
+  "regexes": [
+    {
+      "pattern": ":\\/\\/[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}",
+      "name": "UUID Miner",
+      "link": "",
+      "source": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    }
+  ],
+  "_comment_sub_pools": "bdl-063 (2026-11-13). A sub-pool is an operator that runs its own pool service for other miners and whose name appears in the coinbase text of blocks paid to another pool, the host, whose server built them. For such a block pool = the sub-pool and host_pool = the host (pool_resolver.py); concentration is counted by host_pool. Test used for every pair: the host's own tagged blocks paid the same address in the same period (column host_same_addr_2016 in review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)). Customer or worker names, software tags and AntPool & friends template sharing are not sub-pools: see tag_payout_decisions. 'note' feeds pool_facts.json identification_note.",
+  "sub_pools": [
+    {
+      "slug": "trustpool",
+      "hosts": [
+        "viabtc"
+      ],
+      "evidence": "2,455 blocks 616,983-975,585 (2020-02-11 to 2026-11-12): 2,247 read '/ViaBTC/Trustpool/', 208 read '/trustpool/' only; all pay ViaBTC's addresses 18cBEMRx... (1,094) and 1PuJjnF4... (1,361), which ViaBTC's own tagged blocks paid 19,993 and 14,832 times in the same periods.",
+      "source": "mempool/mining-pools d2ddbfa id 172 'TrustPool' (https://trustpool.cc); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TrustPool runs on ViaBTC: its blocks read '/ViaBTC/Trustpool/' and are paid to ViaBTC, so they count toward ViaBTC in concentration figures."
+    },
+    {
+      "slug": "bitdeer",
+      "hosts": [
+        "cloverpool"
+      ],
+      "evidence": "823 blocks 653,668-697,491 (2020-10-21 to 2021-08-25) read '<region>/Bitdeer/' (us, bj, eu: the region-server format of BTC.com's own coinbase text) and pay BTC.com's addresses bc1qjl8u... (254) and 1Bf9sZ... (569), which BTC.com's own tagged blocks paid 1,565 and 1,732 times in the same periods.",
+      "source": "bitcoin-data/mining-pools 0158b59 'Bitdeer' (https://www.bitdeer.com); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "Bitdeer's hashrate mined on BTC.com (now CloverPool) in 2020-21: the blocks read 'us/Bitdeer/' and are paid to BTC.com."
+    },
+    {
+      "slug": "emcdpool",
+      "hosts": [
+        "f2pool",
+        "huobipool"
+      ],
+      "evidence": "167 blocks 577,335-627,443 (2019-05-23 to 2020-04-24) read 'Mined by emcd' (F2Pool's 'Mined by <account>' format) and pay F2Pool's 1KFHE7...; 176 blocks 656,729-684,820 (2020-11-13 to 2021-05-24) read '<region>/one_more_mcd/' and pay Huobi's 18Zcyx... and 1EepjX.... The hosts' own tagged blocks paid the same addresses 8,280, 1,595 and 629 times in the same periods. EMCD's own address is paid from 2021 (309 blocks).",
+      "source": "mempool/mining-pools d2ddbfa id 110 'EMCDPool' (https://pool.emcd.io); bitcoin-data/mining-pools 0158b59 'EMCDPool'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "Before EMCD paid its own blocks (2021), its hashrate mined on F2Pool (2019-20, 'Mined by emcd') and Huobi Pool (2020-21, '/one_more_mcd/')."
+    },
+    {
+      "slug": "tmspool",
+      "hosts": [
+        "huobipool"
+      ],
+      "evidence": "129 blocks 660,304-684,709 (2020-12-07 to 2021-05-23) read '<region>/TMSPOOL/' (Huobi's 'bj/' region format) and pay Huobi's 18Zcyx... and 1EepjX..., which Huobi's own tagged blocks paid 1,402 and 625 times in the same periods.",
+      "source": "bitcoin-data/mining-pools 0158b59 'TMSPool' (https://btc.tmspool.top); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TMSPOOL's blocks were built and paid by Huobi Pool. TATMAS Pool (tmsminer.com) may be the same operator; both upstream lists keep them apart and so do we."
+    },
+    {
+      "slug": "tatmaspool",
+      "hosts": [
+        "viabtc"
+      ],
+      "evidence": "99 blocks 641,571-662,197 (2020-07-31 to 2020-12-20) read '/ViaBTC/TATMAS Pool/' and pay ViaBTC's 18cBEMRx..., which ViaBTC's own tagged blocks paid 1,689 times in the same period.",
+      "source": "mempool/mining-pools d2ddbfa id 72 'TATMAS Pool' (https://tmsminer.com); bitcoin-data/mining-pools 0158b59 'TATMAS Pool'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TATMAS Pool ran on ViaBTC: its blocks read '/ViaBTC/TATMAS Pool/' and are paid to ViaBTC."
+    },
+    {
+      "slug": "togetherpool",
+      "hosts": [
+        "rawpool"
+      ],
+      "evidence": "57 blocks 670,632-677,399 (2021-02-14 to 2021-04-02) read 'TogetherPool' and pay bc1qwlrsv... (52; mempool lists it for Rawpool, bitcoin-data for TogetherPool, mempool wins by precedence) or bc1q8ej2... (5; supplement: Rawpool). After the text stops, 32 untagged blocks pay the same two addresses, then Rawpool's 35y82t.... No block with Rawpool's own text ever paid either address, so the host rests on mempool's address entry alone (low confidence).",
+      "source": "mempool/mining-pools d2ddbfa 'Rawpool' addresses; bitcoin-data/mining-pools 0158b59 'TogetherPool' (https://www.togetherpool.com); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TogetherPool's 2021 blocks are paid to addresses mempool.space lists for Rawpool; bitcoin-data lists one of them for TogetherPool itself."
+    },
+    {
+      "slug": "1thash",
+      "hosts": [
+        "antpool"
+      ],
+      "evidence": "12 blocks 679,477-726,981 (2021-04-16 to 2022-03-12) read '/1THash/76x' and pay AntPool's 12dRugNc..., which AntPool's own tagged blocks paid 8,052 times in the same period.",
+      "source": "mempool/mining-pools d2ddbfa id 5 '1THash' (https://www.1thash.top); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "12 1THash blocks in 2021-22 were paid to AntPool."
+    },
+    {
+      "slug": "spiderpool",
+      "hosts": [
+        "huobipool"
+      ],
+      "evidence": "1 block, 593,307 (2019-09-05), reads '/SpiderPool.com/' and pays Huobi's 1MvYAS..., which Huobi's own tagged blocks paid 157 times within two weeks of it; SpiderPool's first block paid to its own address is 596,190, 20 days later.",
+      "source": "mempool/mining-pools d2ddbfa id 102 'SpiderPool' (https://www.spiderpool.com); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": null
+    },
+    {
+      "slug": "bitcoinukraine",
+      "hosts": [
+        "bitcoinrussia"
+      ],
+      "evidence": "1 block, 524,045 (2018-05-23), reads '/Bitcoin-Ukraine.com.ua/' and pays Bitcoin-Russia's 165GCE..., which Bitcoin-Russia's own tagged blocks paid 7 times within two weeks of it.",
+      "source": "mempool/mining-pools d2ddbfa id 93 'Bitcoin-Ukraine' (https://bitcoin-ukraine.com.ua); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": null
+    }
+  ],
+  "_comment_tag_payout_decisions": "bdl-063 (2026-11-13). Every other tag != payout pair, decided one at a time. label 'payout': pool = host_pool = the paid pool (the text is a customer or worker name, a template-sharing artefact, or a source conflict). label 'tag': pool = host_pool = the pool named in the text (the pool pays its miners in the coinbase, or the address was handed over: the payout pool's own tagged blocks never paid it in that period). Pairs in neither section follow the default rule (payout wins, except for payout_to_miners_slugs) and are listed as undecided in data/status/tag_payout_pairs.json.",
+  "tag_payout_decisions": [
+    {
+      "tag_slug": "canoepool",
+      "payout_slugs": [
+        "1thash"
+      ],
+      "label": "tag",
+      "kind": "address_handover",
+      "evidence": "322 blocks 500,540-539,426 (2017-12-22 to 2018-09-01) read '/canoepool/' and pay 147SwRQ..., which mempool lists for 1THash. No block with 1THash's text paid it before 591,615 (2019-08). CanoePool's own '/CANOE/' blocks (321, to 483,934) paid its other address.",
+      "source": "mempool/mining-pools d2ddbfa id 10 'CanoePool', id 5 '1THash'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "btctop",
+      "payout_slugs": [
+        "1thash"
+      ],
+      "label": "tag",
+      "kind": "address_handover",
+      "evidence": "16 blocks 474,000-497,286 (2017-07-03 to 2017-12-03) read '/BTC.TOP/NYA/EB1/AD6/' and pay the same 147SwRQ..., two years before any 1THash block paid it; BTC.TOP's own blocks pay its own address (15,492).",
+      "source": "mempool/mining-pools d2ddbfa id 11 'BTC.TOP'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "okkong",
+      "payout_slugs": [
+        "ukrpool"
+      ],
+      "label": "tag",
+      "kind": "address_handover",
+      "evidence": "28 blocks 636,922-655,705 (2020-06-29 to 2020-11-06) read '<region>/hash.okkong.com/' and pay 125K2x..., which bitcoin-data lists for UkrPool. UkrPool's own tagged blocks paid it 608,989-635,411 and stop before OKKONG's start; OKKONG's own address alternates with it from 638,149.",
+      "source": "bitcoin-data/mining-pools 0158b59 'UKRPool', 'OKKONG'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "antpool",
+      "payout_slugs": [
+        "poolin",
+        "cloverpool"
+      ],
+      "label": "payout",
+      "kind": "template_sharing",
+      "evidence": "39 blocks 767,203-768,944 (2022-12) read 'Mined by AntPool' and pay Poolin (24) or BTC.com (15): the AntPool & friends template sharing (bdl-058, b10c). Not sub-pools; labels as bdl-060.",
+      "source": "https://b10c.me/observations/12-template-similarity/ ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "cloverpool",
+      "payout_slugs": [
+        "binancepool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "7 blocks 775,948-776,247 (2023-02-10 to 12) read 'btccom887', 'btccom890', ...: numbered worker names inside Binance Pool blocks.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "kucoinpool",
+      "payout_slugs": [
+        "ultimuspool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "2 blocks 775,898 and 775,979 (2023-02-10/11) read 'KuCoinPool888', 'KuCoinPool903': numbered worker names, the same days and pattern as 'btccom887' in Binance blocks; KuCoin Pool's own blocks read 'KuCoinPool' with no number.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "cloverpool",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "3 blocks 583,626-604,978 (2019) read 'Mined by nsbtccom': an F2Pool account name ('Mined by <account>').",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "asicminer",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "1 block, 685,643, reads '/F2Pool/Mined by asicminerspain': an F2Pool account name.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "tiger",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "1 block, 495,179, reads 'Mined by lwhtiger2999': an F2Pool account name.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "futurebitapollosolo",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "1 block, 595,129, reads 'Mined by apollominer' and pays F2Pool: an F2Pool account name that contains the 'Apollo' tag. bdl-060 labelled it FutureBit Apollo Solo because solo pools keep their tag; this decision moves it to F2Pool.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "dpool",
+      "payout_slugs": [
+        "gdpool"
+      ],
+      "label": "payout",
+      "kind": "override",
+      "evidence": "107 blocks 905,830-942,815 (2025-07 to 2026-03) read 'GDPool', which both upstream lists give to GDPool; dpool comes only from this supplement's 'GDPool' tag override (bdl-060 F), which exists for DPOOL's 2018-19 blocks. Labels as bdl-060.",
+      "source": "mempool/mining-pools d2ddbfa 3ec7756; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "terrapool",
+      "payout_slugs": [
+        "cleanincentive"
+      ],
+      "label": "payout",
+      "kind": "source_conflict",
+      "evidence": "11 blocks 819,134-827,554 (2023-11-30 to 2024-01-27) read 'Validated with Clean Energy', which mempool gives to Terra Pool and bitcoin-data to CleanIncentive, together with the paid address bc1qrm09.... One operator per bitcoin-data; labels as bdl-060.",
+      "source": "mempool/mining-pools d2ddbfa id 3; bitcoin-data/mining-pools 0158b59 'CleanIncentive'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "cloverpool",
+      "payout_slugs": [
+        "waterhole"
+      ],
+      "label": "payout",
+      "kind": "pool_software",
+      "evidence": "2 blocks 482,059 and 482,221 (2017-08) read '/BTC.COM/' and pay Waterhole's 1FLH1S... after Waterhole's own text stopped (475,040); 76 untagged blocks paid the same address to 499,822. Waterhole appears to have run on BTC.com's pool software; BTC.com is not a sub-pool of Waterhole. Labels as bdl-060.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "eligius",
+      "payout_slugs": [
+        "cointerra",
+        "wiz"
+      ],
+      "label": "tag",
+      "kind": "payout_to_miners",
+      "evidence": "40 blocks (2014-15): Eligius pays its miners in the coinbase, so CoinTerra's and wiz's addresses are miners. Labels as bdl-060.",
+      "source": "https://en.bitcoin.it/wiki/Eligius ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "solock",
+      "payout_slugs": [
+        "eobot"
+      ],
+      "label": "tag",
+      "kind": "payout_to_miners",
+      "evidence": "4 blocks (2017-18) read '/solo.ckpool.org/': solo CKPool pays the solo miner (here Eobot). Labels as bdl-060.",
+      "source": "https://ckpool.org ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "oceanxyz",
+      "payout_slugs": [
+        "cleanincentive"
+      ],
+      "label": "tag",
+      "kind": "payout_to_miners",
+      "evidence": "97 blocks 959,666-974,735 (2026-07 to 2026-11) read 'OCEAN.XYZ': OCEAN pays its miners in the coinbase (median 43 outputs in these blocks); CleanIncentive's address is one miner among them. Labels as bdl-060.",
+      "source": "https://ocean.xyz/docs/tides ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    }
+  ],
+  "_comment_former_names": "bdl-063. Real renames only, per canonical slug, each with a source. Display names stay the current name for all history (owner decision 2026-11-13); the former name is shown in the pool's profile (pool_facts.json).",
+  "former_names": {
+    "cloverpool": [
+      {
+        "name": "BTC.com",
+        "source": "https://github.com/mempool/mining-pools/commit/36137e4dfacfb1770b79311e4e762f7a995d0395",
+        "note": "mempool/mining-pools renamed the pool btccom -> cloverpool on 2026-11-02. Every BTC.com block, back to 2016, is shown as CloverPool."
+      }
+    ],
+    "braiinspool": [
+      {
+        "name": "Slush Pool",
+        "source": "https://github.com/mempool/mining-pools/commit/a1a7d86fa0396c5e103282b5e0912dcbd2a41b96",
+        "note": "Renamed Braiins Pool in 2022 (mempool/mining-pools 2022-10-08, 'SlushPool rename to Braiins Pool'). Every Slush Pool block, back to 2010, is shown as Braiins Pool."
+      }
+    ],
+    "gdpool": [
+      {
+        "name": "Lucky Pool",
+        "source": "https://github.com/mempool/mining-pools/commit/3ec7756dd913f461ca3771524d2788326ab8af6e",
+        "note": "mempool/mining-pools renamed luckyPool -> GDPool on 2025-11-26 and added the 'GDPool' tag; blocks tagged 'Lucky pool' are shown as GDPool."
+      }
+    ]
+  },
+  "_comment_cooccurrence": "bdl-063. Co-occurrence labels (method 'cooccurrence'): an unknown block gets host pool P when its first payout script is also the first payout script of at least min_identified_blocks blocks identified by tag, regex or payout, and at least min_share of those belong to host pool P. jlopp, generic and co-occurrence labels never count as evidence; scripts whose identified blocks include a payout_to_miners pool are excluded. Recomputed on every run (resolve_blocks.py); evidence in data/status/cooccurrence_scripts.json.",
+  "cooccurrence": {
+    "min_identified_blocks": 10,
+    "min_share": 1.0
+  },
+  "_comment_identification_notes": "bdl-063. Per slug: how Bitcoin Data Labs identifies a pool that upstream lists do not (yet) carry; copied to pool_facts.json identification_note.",
+  "identification_notes": {
+    "uuidminer": "Identified by Bitcoin Data Labs: 332 blocks since 2024 carry a random UUID in the coinbase text and pay the same three addresses; the name follows a mempool developer's proposal (mempool/mining-pools commit 81d2f0d on branch mononaut/uuid, not merged)."
+  }
+}

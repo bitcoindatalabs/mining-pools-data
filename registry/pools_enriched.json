@@ -1,0 +1,4896 @@
+{
+  "registry_version": "5fed73568dacbed3",
+  "sources": {
+    "bitcoin-data": {
+      "repo": "bitcoin-data/mining-pools",
+      "branch": "generated",
+      "sha": "0158b59ac47ac1b6f1df2704c98f2576f6d5391d",
+      "commit_date": "2026-06-30T21:00:31Z",
+      "md5": "6bef0927cc10e6ef23aa7538322d48e4"
+    },
+    "mempool": {
+      "repo": "mempool/mining-pools",
+      "branch": "master",
+      "sha": "d2ddbfa37da1d260225b74db04f939871f78e17b",
+      "commit_date": "2026-11-12T03:29:30Z",
+      "md5": "e723835350ee7303b5620c7ae31d64a9"
+    },
+    "supplement": {
+      "file": "sources/pools_supplement.json",
+      "md5": "de40e31059c0bfc9c22c0d9b509067d7"
+    }
+  },
+  "resolver_version": "2026-11-13.1",
+  "source_rank": {
+    "supplement": 0,
+    "mempool": 1,
+    "bitcoin-data": 2
+  },
+  "coinbase_tags": {
+    "--Nug--": {
+      "name": "shawnp0wers",
+      "slug": "shawnp0wers",
+      "link": "https://www.brainofshawn.com",
+      "source": "bitcoin-data"
+    },
+    "/$Mined by 7pool.com/": {
+      "name": "7pool",
+      "slug": "7pool",
+      "link": "https://7pool.com",
+      "source": "bitcoin-data"
+    },
+    "/1THash&58COIN/": {
+      "name": "1THash",
+      "slug": "1thash",
+      "link": "https://www.1thash.top",
+      "source": "bitcoin-data"
+    },
+    "/1THash/": {
+      "name": "1THash",
+      "slug": "1thash",
+      "link": "https://www.1thash.top",
+      "source": "bitcoin-data"
+    },
+    "/2cDw/": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "bitcoin-data"
+    },
+    "/58coin.com/": {
+      "name": "58COIN",
+      "slug": "58coin",
+      "link": "https://www.58coin.com",
+      "source": "bitcoin-data"
+    },
+    "/@nymkappa/": {
+      "name": "nymkappa",
+      "slug": "nymkappa",
+      "link": "https://github.com/nymkappa",
+      "source": "supplement"
+    },
+    "/@wiz/": {
+      "name": "wiz",
+      "slug": "wiz",
+      "link": "https://wiz.biz/",
+      "source": "supplement"
+    },
+    "/A-XBT/": {
+      "name": "A-XBT",
+      "slug": "axbt",
+      "link": "https://www.a-xbt.com",
+      "source": "bitcoin-data"
+    },
+    "/AAOPOOL/": {
+      "name": "AAO Pool",
+      "slug": "aaopool",
+      "link": "https://btc.tmspool.top",
+      "source": "bitcoin-data"
+    },
+    "/AntPool/": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "bitcoin-data"
+    },
+    "/ArkPool/": {
+      "name": "ArkPool",
+      "slug": "arkpool",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "/BATPOOL/": {
+      "name": "BATPOOL",
+      "slug": "batpool",
+      "link": "https://www.batpool.com",
+      "source": "bitcoin-data"
+    },
+    "/BCMonster/": {
+      "name": "BCMonster",
+      "slug": "bcmonster",
+      "link": "https://www.bcmonster.com",
+      "source": "bitcoin-data"
+    },
+    "/BTC.COM/": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://pool.btc.com",
+      "source": "bitcoin-data"
+    },
+    "/BTC.TOP/": {
+      "name": "BTC.TOP",
+      "slug": "btctop",
+      "link": "https://btc.top",
+      "source": "bitcoin-data"
+    },
+    "/BTC.com/": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://pool.btc.com",
+      "source": "bitcoin-data"
+    },
+    "/BTCC/": {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "bitcoin-data"
+    },
+    "/BTPOOL/": {
+      "name": "BTPOOL",
+      "slug": "btpool",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "/Binance/": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "bitcoin-data"
+    },
+    "/BitClub Network/": {
+      "name": "BitClub",
+      "slug": "bitclub",
+      "link": "https://bitclubpool.com",
+      "source": "bitcoin-data"
+    },
+    "/BitFuFu/": {
+      "name": "BitFuFuPool",
+      "slug": "bitfufupool",
+      "link": "https://www.bitfufu.com/pool",
+      "source": "supplement"
+    },
+    "/BitFury/": {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "bitcoin-data"
+    },
+    "/Bitcoin-India/": {
+      "name": "BitcoinIndia",
+      "slug": "bitcoinindia",
+      "link": "https://bitcoin-india.org",
+      "source": "bitcoin-data"
+    },
+    "/Bitcoin-Russia.ru/": {
+      "name": "BitcoinRussia",
+      "slug": "bitcoinrussia",
+      "link": "https://bitcoin-russia.ru",
+      "source": "bitcoin-data"
+    },
+    "/Bitcoin-Ukraine.com.ua/": {
+      "name": "Bitcoin-Ukraine",
+      "slug": "bitcoinukraine",
+      "link": "https://bitcoin-ukraine.com.ua",
+      "source": "bitcoin-data"
+    },
+    "/Bitfury/": {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "bitcoin-data"
+    },
+    "/Bixin/": {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "bitcoin-data"
+    },
+    "/BlockfillsPool/": {
+      "name": "BlockFills",
+      "slug": "blockfills",
+      "link": "https://www.blockfills.com/mining",
+      "source": "supplement"
+    },
+    "/Buffett/": {
+      "name": "Lubian.com",
+      "slug": "lubiancom",
+      "link": "https://www.lubian.com",
+      "source": "bitcoin-data"
+    },
+    "/CANOE/": {
+      "name": "CanoePool",
+      "slug": "canoepool",
+      "link": "https://canoepool.com",
+      "source": "bitcoin-data"
+    },
+    "/ConnectBTC - Home for Miners/": {
+      "name": "ConnectBTC",
+      "slug": "connectbtc",
+      "link": "https://www.connectbtc.com",
+      "source": "bitcoin-data"
+    },
+    "/DCEX/": {
+      "name": "DCEX",
+      "slug": "dcex",
+      "link": "https://dcexploration.cn",
+      "source": "bitcoin-data"
+    },
+    "/DCExploration/": {
+      "name": "DCExploration",
+      "slug": "dcexploration",
+      "link": "https://dcexploration.cn",
+      "source": "bitcoin-data"
+    },
+    "/DMND/": {
+      "name": "DMND",
+      "slug": "dmnd",
+      "link": "https://www.dmnd.work/",
+      "source": "supplement"
+    },
+    "/DPOOL.TOP/": {
+      "name": "DPOOL",
+      "slug": "dpool",
+      "link": "https://www.dpool.top",
+      "source": "bitcoin-data"
+    },
+    "/E2M & BTC.TOP/": {
+      "name": "WAYI.CN",
+      "slug": "wayicn",
+      "link": "https://www.easy2mine.com",
+      "source": "bitcoin-data"
+    },
+    "/E2M/": {
+      "name": "WAYI.CN",
+      "slug": "wayicn",
+      "link": "https://www.easy2mine.com",
+      "source": "bitcoin-data"
+    },
+    "/EMCD/": {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "bitcoin-data"
+    },
+    "/Est3lar/": {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "supplement"
+    },
+    "/HaoBTC/": {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "bitcoin-data"
+    },
+    "/Helix/": {
+      "name": "Helix",
+      "slug": "helix",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "/HotPool/": {
+      "name": "HotPool",
+      "slug": "hotpool",
+      "link": "https://hotpool.co",
+      "source": "bitcoin-data"
+    },
+    "/HuoBi/": {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "bitcoin-data"
+    },
+    "/Huobi/": {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "bitcoin-data"
+    },
+    "/LUXOR/": {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://luxor.tech/mining",
+      "source": "bitcoin-data"
+    },
+    "/Mara Pool/": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://www.mara.com/",
+      "source": "bitcoin-data"
+    },
+    "/MaxiPool/": {
+      "name": "MaxiPool",
+      "slug": "maxipool",
+      "link": "https://maxipool.org/",
+      "source": "bitcoin-data"
+    },
+    "/Mined @ SoloPool.Com/": {
+      "name": "SoloPool.com",
+      "slug": "solopoolcom",
+      "link": "https://solopool.com",
+      "source": "supplement"
+    },
+    "/Mined by HashBX.io/": {
+      "name": "HashBX",
+      "slug": "hashbx",
+      "link": "https://hashbx.io",
+      "source": "bitcoin-data"
+    },
+    "/Mined in the USA by: /Minerium.com/": {
+      "name": "Minerium",
+      "slug": "minerium",
+      "link": "https://www.minerium.com",
+      "source": "supplement"
+    },
+    "/Minerium.com/": {
+      "name": "Minerium",
+      "slug": "minerium",
+      "link": "https://www.minerium.com",
+      "source": "bitcoin-data"
+    },
+    "/Mining-Dutch/": {
+      "name": "Mining-Dutch",
+      "slug": "miningdutch",
+      "link": "https://www.mining-dutch.nl/",
+      "source": "bitcoin-data"
+    },
+    "/Neopool/": {
+      "name": "Neopool",
+      "slug": "neopool",
+      "link": "https://neopool.com/",
+      "source": "supplement"
+    },
+    "/Nexious/": {
+      "name": "Nexious",
+      "slug": "nexious",
+      "link": "https://nexious.com",
+      "source": "bitcoin-data"
+    },
+    "/NiceHash/": {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://nicehash.com",
+      "source": "bitcoin-data"
+    },
+    "/NiceHashMining/": {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://nicehash.com",
+      "source": "bitcoin-data"
+    },
+    "/NiceHashSolo": {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://nicehash.com",
+      "source": "bitcoin-data"
+    },
+    "/Noderunners/": {
+      "name": "Noderunners",
+      "slug": "noderunners",
+      "link": "",
+      "source": "supplement"
+    },
+    "/NovaBlock/": {
+      "name": "NovaBlock",
+      "slug": "novablock",
+      "link": "https://novablock.com",
+      "source": "bitcoin-data"
+    },
+    "/Phoenix/": {
+      "name": "Phoenix",
+      "slug": "phoenix",
+      "link": "",
+      "source": "supplement"
+    },
+    "/PureBTC.COM/": {
+      "name": "PureBTC.COM",
+      "slug": "purebtccom",
+      "link": "https://purebtc.com",
+      "source": "supplement"
+    },
+    "/Rawpool.com/": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "bitcoin-data"
+    },
+    "/RigPool.com/": {
+      "name": "RigPool",
+      "slug": "rigpool",
+      "link": "https://www.rigpool.com",
+      "source": "bitcoin-data"
+    },
+    "/SBICrypto.com Pool/": {
+      "name": "SBI Crypto",
+      "slug": "sbicrypto",
+      "link": "https://sbicrypto.com",
+      "source": "bitcoin-data"
+    },
+    "/SecretSuperstar/": {
+      "name": "SecretSuperstar",
+      "slug": "secretsuperstar",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "/Sigmapool.com/": {
+      "name": "Sigmapool.com",
+      "slug": "sigmapoolcom",
+      "link": "https://sigmapool.com",
+      "source": "bitcoin-data"
+    },
+    "/TMSPOOL/": {
+      "name": "TMSPool",
+      "slug": "tmspool",
+      "link": "https://btc.tmspool.top",
+      "source": "bitcoin-data"
+    },
+    "/Tangpool/": {
+      "name": "Tangpool",
+      "slug": "tangpool",
+      "link": "https://www.tangpool.com",
+      "source": "bitcoin-data"
+    },
+    "/ViaBTC/": {
+      "name": "ViaBTC",
+      "slug": "viabtc",
+      "link": "https://viabtc.com",
+      "source": "bitcoin-data"
+    },
+    "/ViaBTC/TATMAS Pool/": {
+      "name": "TATMAS Pool",
+      "slug": "tatmaspool",
+      "link": "https://tmsminer.com",
+      "source": "bitcoin-data"
+    },
+    "/WATERHOLE.IO/": {
+      "name": "Waterhole",
+      "slug": "waterhole",
+      "link": "https://btc.waterhole.io",
+      "source": "bitcoin-data"
+    },
+    "/agentD/": {
+      "name": "digitalBTC",
+      "slug": "digitalbtc",
+      "link": "https://digitalbtc.com",
+      "source": "bitcoin-data"
+    },
+    "/braiinssolo/": {
+      "name": "Braiins Solo",
+      "slug": "braiinssolo",
+      "link": "https://braiins.com/bitcoin-mining-software",
+      "source": "supplement"
+    },
+    "/bravo-mining/": {
+      "name": "Bravo Mining",
+      "slug": "bravomining",
+      "link": "https://www.bravo-mining.com",
+      "source": "bitcoin-data"
+    },
+    "/bsquared/": {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "supplement"
+    },
+    "/bytepool.com/": {
+      "name": "BytePool",
+      "slug": "bytepool",
+      "link": "https://www.bytepool.com",
+      "source": "bitcoin-data"
+    },
+    "/canoepool/": {
+      "name": "CanoePool",
+      "slug": "canoepool",
+      "link": "https://canoepool.com",
+      "source": "bitcoin-data"
+    },
+    "/ckpool.org/": {
+      "name": "CKPool",
+      "slug": "ckpool",
+      "link": "https://ckpool.org",
+      "source": "bitcoin-data"
+    },
+    "/haominer/": {
+      "name": "haominer",
+      "slug": "haominer",
+      "link": "https://haominer.com",
+      "source": "bitcoin-data"
+    },
+    "/haozhuzhu/": {
+      "name": "HAOZHUZHU",
+      "slug": "haozhuzhu",
+      "link": "https://haozhuzhu.com",
+      "source": "bitcoin-data"
+    },
+    "/hash.okkong.com/": {
+      "name": "OKKONG",
+      "slug": "okkong",
+      "link": "https://hash.okkong.com",
+      "source": "bitcoin-data"
+    },
+    "/letsmine.it/": {
+      "name": "LetsMine.it",
+      "slug": "letsmineit",
+      "link": "https://letsmine.it/",
+      "source": "supplement"
+    },
+    "/lubian.com/": {
+      "name": "Lubian.com",
+      "slug": "lubiancom",
+      "link": "https://www.lubian.com",
+      "source": "bitcoin-data"
+    },
+    "/mined by a Solo FutureBit Apollo/": {
+      "name": "FutureBit Apollo Solo",
+      "slug": "futurebitapollosolo",
+      "link": "https://www.futurebit.io",
+      "source": "supplement"
+    },
+    "/mined by gbminers/": {
+      "name": "GBMiners",
+      "slug": "gbminers",
+      "link": "https://gbminers.com",
+      "source": "bitcoin-data"
+    },
+    "/mined by poopbut/": {
+      "name": "MiningKings",
+      "slug": "miningkings",
+      "link": "https://miningkings.com",
+      "source": "supplement"
+    },
+    "/mtred/": {
+      "name": "Mt Red",
+      "slug": "mtred",
+      "link": "https://mtred.com",
+      "source": "bitcoin-data"
+    },
+    "/one_more_mcd/": {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "bitcoin-data"
+    },
+    "/pegapool/": {
+      "name": "Pega Pool",
+      "slug": "pegapool",
+      "link": "https://www.pega-pool.com",
+      "source": "bitcoin-data"
+    },
+    "/phash.cn/": {
+      "name": "PHash.IO",
+      "slug": "phashio",
+      "link": "https://phash.io",
+      "source": "bitcoin-data"
+    },
+    "/phash.io/": {
+      "name": "PHash.IO",
+      "slug": "phashio",
+      "link": "https://phash.io",
+      "source": "bitcoin-data"
+    },
+    "/pool34/": {
+      "name": "21 Inc.",
+      "slug": "21inc",
+      "link": "https://21.co",
+      "source": "bitcoin-data"
+    },
+    "/poolin": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "bitcoin-data"
+    },
+    "/poolin.com": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "bitcoin-data"
+    },
+    "/poolin/": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "supplement"
+    },
+    "/slush/": {
+      "name": "Braiins Pool",
+      "slug": "braiinspool",
+      "link": "https://braiins.com/",
+      "source": "bitcoin-data"
+    },
+    "/solo.ckpool.org/": {
+      "name": "Solo CK",
+      "slug": "solock",
+      "link": "https://solo.ckpool.org",
+      "source": "bitcoin-data"
+    },
+    "/tigerpool.net": {
+      "name": "tigerpool.net",
+      "slug": "tigerpoolnet",
+      "link": "",
+      "source": "supplement"
+    },
+    "/trustpool/": {
+      "name": "TrustPool",
+      "slug": "trustpool",
+      "link": "https://trustpool.cc",
+      "source": "supplement"
+    },
+    "/ultimus/": {
+      "name": "Ultimus Pool",
+      "slug": "ultimuspool",
+      "link": "https://www.ultimuspool.com",
+      "source": "bitcoin-data"
+    },
+    "/www.okex.com/": {
+      "name": "OKExPool",
+      "slug": "okexpool",
+      "link": "https://www.okex.com",
+      "source": "bitcoin-data"
+    },
+    "/www.okpool.top/": {
+      "name": "okpool.top",
+      "slug": "okpooltop",
+      "link": "https://www.okpool.top",
+      "source": "bitcoin-data"
+    },
+    "/八宝池 8baochi.com/": {
+      "name": "8baochi",
+      "slug": "8baochi",
+      "link": "https://8baochi.com",
+      "source": "bitcoin-data"
+    },
+    "0x783c3f003f172c6Ac5AC700218a357d2D66Ee2a2": {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "supplement"
+    },
+    "50BTC": {
+      "name": "50BTC",
+      "slug": "50btc",
+      "link": "https://www.50btc.com",
+      "source": "bitcoin-data"
+    },
+    "ASICMiner": {
+      "name": "ASICMiner",
+      "slug": "asicminer",
+      "link": "https://www.asicminer.co",
+      "source": "bitcoin-data"
+    },
+    "Apollo": {
+      "name": "FutureBit Apollo Solo",
+      "slug": "futurebitapollosolo",
+      "link": "https://www.futurebit.io",
+      "source": "supplement"
+    },
+    "BITFARMS": {
+      "name": "Bitfarms",
+      "slug": "bitfarms",
+      "link": "https://www.bitfarms.io",
+      "source": "bitcoin-data"
+    },
+    "BSquared Network": {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "bitcoin-data"
+    },
+    "BTC Guild": {
+      "name": "BTC Guild",
+      "slug": "btcguild",
+      "link": "https://www.btcguild.com",
+      "source": "bitcoin-data"
+    },
+    "BTCChina Pool": {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "bitcoin-data"
+    },
+    "BTCChina.com": {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "bitcoin-data"
+    },
+    "BTCLab": {
+      "name": "BTCLab",
+      "slug": "btclab",
+      "link": "https://btclab.dev/",
+      "source": "supplement"
+    },
+    "BTCLab.dev": {
+      "name": "BTCLab",
+      "slug": "btclab",
+      "link": "https://btclab.dev/",
+      "source": "supplement"
+    },
+    "BTCPool": {
+      "name": "BTCPool (unidentified)",
+      "slug": "btcpool(unidentified)",
+      "link": "https://github.com/0xB10C/known-mining-pools/issues/28",
+      "source": "bitcoin-data"
+    },
+    "BW Pool": {
+      "name": "BWPool",
+      "slug": "bwpool",
+      "link": "https://bwpool.net",
+      "source": "bitcoin-data"
+    },
+    "BWPool": {
+      "name": "BWPool",
+      "slug": "bwpool",
+      "link": "https://bwpool.net",
+      "source": "bitcoin-data"
+    },
+    "BitFuFu": {
+      "name": "BitFuFuPool",
+      "slug": "bitfufupool",
+      "link": "https://www.bitfufu.com/pool",
+      "source": "bitcoin-data"
+    },
+    "BitMinter": {
+      "name": "BitMinter",
+      "slug": "bitminter",
+      "link": "https://bitminter.com",
+      "source": "bitcoin-data"
+    },
+    "Bitalo": {
+      "name": "Bitalo",
+      "slug": "bitalo",
+      "link": "https://bitalo.com/mining",
+      "source": "bitcoin-data"
+    },
+    "Bitdeer": {
+      "name": "Bitdeer",
+      "slug": "bitdeer",
+      "link": "https://www.bitdeer.com",
+      "source": "bitcoin-data"
+    },
+    "Bitsolo Pool": {
+      "name": "Bitsolo",
+      "slug": "bitsolo",
+      "link": "https://bitsolo.net",
+      "source": "bitcoin-data"
+    },
+    "BlockfillsPool": {
+      "name": "BlockFills",
+      "slug": "blockfills",
+      "link": "https://www.blockfills.com/mining",
+      "source": "bitcoin-data"
+    },
+    "Carbon Negative": {
+      "name": "Carbon Negative",
+      "slug": "carbonnegative",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/48",
+      "source": "supplement"
+    },
+    "CoinLab": {
+      "name": "CoinLab",
+      "slug": "coinlab",
+      "link": "https://coinlab.com",
+      "source": "bitcoin-data"
+    },
+    "DrDetroit": {
+      "name": "DrDetroit",
+      "slug": "drdetroit",
+      "link": "https://x.com/bankhatin",
+      "source": "supplement"
+    },
+    "EMC": {
+      "name": "EclipseMC",
+      "slug": "eclipsemc",
+      "link": "https://eclipsemc.com",
+      "source": "bitcoin-data"
+    },
+    "EMC:": {
+      "name": "EclipseMC",
+      "slug": "eclipsemc",
+      "link": "https://eclipsemc.com",
+      "source": "supplement"
+    },
+    "EST3LAR": {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "supplement"
+    },
+    "Eligius": {
+      "name": "Eligius",
+      "slug": "eligius",
+      "link": "https://eligius.st",
+      "source": "bitcoin-data"
+    },
+    "Emzy was here.": {
+      "name": "emzy",
+      "slug": "emzy",
+      "link": "https://twitter.com/emzy",
+      "source": "supplement"
+    },
+    "Entrustus": {
+      "name": "Entrust Charity Pool",
+      "slug": "entrustcharitypool",
+      "link": "pool.entustus.org",
+      "source": "supplement"
+    },
+    "Est3lar": {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "supplement"
+    },
+    "F2Pool": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "bitcoin-data"
+    },
+    "Foundry USA Pool": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "bitcoin-data"
+    },
+    "FutureBit": {
+      "name": "FutureBit Apollo Solo",
+      "slug": "futurebitapollosolo",
+      "link": "",
+      "source": "supplement"
+    },
+    "GDPool": {
+      "name": "DPOOL",
+      "slug": "dpool",
+      "link": "https://www.dpool.top",
+      "source": "supplement"
+    },
+    "Give-Me-Coins": {
+      "name": "Give Me Coins",
+      "slug": "givemecoins",
+      "link": "https://give-me-coins.com",
+      "source": "bitcoin-data"
+    },
+    "HAOBTC": {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "bitcoin-data"
+    },
+    "HASHPOOL": {
+      "name": "HASHPOOL",
+      "slug": "hashpool",
+      "link": "https://hashpool.com",
+      "source": "bitcoin-data"
+    },
+    "HHTT": {
+      "name": "HHTT",
+      "slug": "hhtt",
+      "link": "https://hhtt.1209k.com",
+      "source": "bitcoin-data"
+    },
+    "HummerPool": {
+      "name": "Hummerpool",
+      "slug": "hummerpool",
+      "link": "https://www.hummerpool.com",
+      "source": "bitcoin-data"
+    },
+    "Hummerpool": {
+      "name": "Hummerpool",
+      "slug": "hummerpool",
+      "link": "https://www.hummerpool.com",
+      "source": "bitcoin-data"
+    },
+    "Innopolis": {
+      "name": "Innopolis Tech",
+      "slug": "innopolistech",
+      "link": "https://innopolis.tech/",
+      "source": "bitcoin-data"
+    },
+    "Innopolis.tech": {
+      "name": "Innopolis Tech",
+      "slug": "innopolistech",
+      "link": "https://innopolis.tech/",
+      "source": "supplement"
+    },
+    "Kano": {
+      "name": "KanoPool",
+      "slug": "kanopool",
+      "link": "https://kano.is",
+      "source": "bitcoin-data"
+    },
+    "KnCMiner": {
+      "name": "KnCMiner",
+      "slug": "kncminer",
+      "link": "https://portal.kncminer.com/pool",
+      "source": "bitcoin-data"
+    },
+    "KuCoinPool": {
+      "name": "KuCoin Pool",
+      "slug": "kucoinpool",
+      "link": "https://www.kucoin.com/mining-pool",
+      "source": "bitcoin-data"
+    },
+    "Lucky pool": {
+      "name": "GDPool",
+      "slug": "gdpool",
+      "link": "https://mempool.space/mining/pool/gdpool",
+      "source": "bitcoin-data"
+    },
+    "Luxor Tech": {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://luxor.tech/mining",
+      "source": "bitcoin-data"
+    },
+    "MARA Made in USA": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://www.mara.com/",
+      "source": "bitcoin-data"
+    },
+    "MARA Pool": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://www.mara.com/",
+      "source": "bitcoin-data"
+    },
+    "MaxBTC": {
+      "name": "MaxBTC",
+      "slug": "maxbtc",
+      "link": "https://maxbtc.com",
+      "source": "bitcoin-data"
+    },
+    "Mined By 175btc.com": {
+      "name": "175btc",
+      "slug": "175btc",
+      "link": "https://www.175btc.com",
+      "source": "bitcoin-data"
+    },
+    "Mined By AntPool": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "Mined by 1hash.com": {
+      "name": "1Hash",
+      "slug": "1hash",
+      "link": "https://www.1hash.com",
+      "source": "bitcoin-data"
+    },
+    "Mined by AntPool": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "bitcoin-data"
+    },
+    "Mined by MultiCoin.co": {
+      "name": "MultiCoin.co",
+      "slug": "multicoinco",
+      "link": "https://multicoin.co",
+      "source": "bitcoin-data"
+    },
+    "Mined by Secpool": {
+      "name": "SecPool",
+      "slug": "secpool",
+      "link": "https://www.secpool.com/",
+      "source": "supplement"
+    },
+    "MiningCity": {
+      "name": "MiningCity",
+      "slug": "miningcity",
+      "link": "https://www.miningcity.com",
+      "source": "bitcoin-data"
+    },
+    "MiningSquared": {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "bitcoin-data"
+    },
+    "OCEAN.XYZ": {
+      "name": "OCEAN",
+      "slug": "oceanxyz",
+      "link": "https://ocean.xyz/",
+      "source": "bitcoin-data"
+    },
+    "Portland.HODL": {
+      "name": "Portland.HODL",
+      "slug": "portlandhodl",
+      "link": "",
+      "source": "supplement"
+    },
+    "Public Pool": {
+      "name": "Public Pool",
+      "slug": "publicpool",
+      "link": "https://public-pool.io/",
+      "source": "supplement"
+    },
+    "Public Pool on Umbrel": {
+      "name": "Public Pool",
+      "slug": "publicpool",
+      "link": "https://web.public-pool.io/",
+      "source": "supplement"
+    },
+    "Public-Pool": {
+      "name": "Public Pool",
+      "slug": "publicpool",
+      "link": "https://public-pool.io/",
+      "source": "supplement"
+    },
+    "RedRock": {
+      "name": "RedRock Pool",
+      "slug": "redrockpool",
+      "link": "https://redrock.pro/",
+      "source": "supplement"
+    },
+    "RedRock Pool": {
+      "name": "RedRock Pool",
+      "slug": "redrockpool",
+      "link": "",
+      "source": "supplement"
+    },
+    "SBI Crypto": {
+      "name": "SBI Crypto",
+      "slug": "sbicrypto",
+      "link": "https://sbicrypto.com",
+      "source": "bitcoin-data"
+    },
+    "SBICrypto": {
+      "name": "SBI Crypto",
+      "slug": "sbicrypto",
+      "link": "https://sbicrypto.com",
+      "source": "bitcoin-data"
+    },
+    "SecPool": {
+      "name": "SecPool",
+      "slug": "secpool",
+      "link": "https://www.secpool.com/",
+      "source": "bitcoin-data"
+    },
+    "SoloPool.Com": {
+      "name": "SoloPool.com",
+      "slug": "solopoolcom",
+      "link": "https://solopool.org/",
+      "source": "supplement"
+    },
+    "SpiderPool": {
+      "name": "SpiderPool",
+      "slug": "spiderpool",
+      "link": "https://www.spiderpool.com",
+      "source": "bitcoin-data"
+    },
+    "TBDice": {
+      "name": "TBDice",
+      "slug": "tbdice",
+      "link": "https://tbdice.org",
+      "source": "bitcoin-data"
+    },
+    "Titan.io": {
+      "name": "Titan",
+      "slug": "titan",
+      "link": "https://titan.io",
+      "source": "bitcoin-data"
+    },
+    "TogetherPool": {
+      "name": "TogetherPool",
+      "slug": "togetherpool",
+      "link": "https://www.togetherpool.com",
+      "source": "bitcoin-data"
+    },
+    "Triplemining.com": {
+      "name": "TripleMining",
+      "slug": "triplemining",
+      "link": "https://www.triplemining.com",
+      "source": "bitcoin-data"
+    },
+    "Ukrpool.com": {
+      "name": "UKRPool",
+      "slug": "ukrpool",
+      "link": "https://ukrpool.com",
+      "source": "bitcoin-data"
+    },
+    "WhitePool": {
+      "name": "WhitePool",
+      "slug": "whitepool",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "ZULUPooL": {
+      "name": "Zulu Pool",
+      "slug": "zulupool",
+      "link": "https://beta.zulupool.com/",
+      "source": "supplement"
+    },
+    "ZU_test": {
+      "name": "Zulu Pool",
+      "slug": "zulupool",
+      "link": "https://beta.zulupool.com/",
+      "source": "supplement"
+    },
+    "Zulu Pool": {
+      "name": "Zulu Pool",
+      "slug": "zulupool",
+      "link": "",
+      "source": "supplement"
+    },
+    "bcpool.io": {
+      "name": "bcpool.io",
+      "slug": "bcpoolio",
+      "link": "https://bcpool.io",
+      "source": "bitcoin-data"
+    },
+    "binance": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "bitcoin-data"
+    },
+    "binance.com/": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "bitcoin-data"
+    },
+    "binance/": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "bitcoin-data"
+    },
+    "bitcoinaffiliatenetwork.com": {
+      "name": "Bitcoin Affiliate Network",
+      "slug": "bitcoinaffiliatenetwork",
+      "link": "https://mining.bitcoinaffiliatenetwork.com",
+      "source": "bitcoin-data"
+    },
+    "bitparking": {
+      "name": "Bitparking",
+      "slug": "bitparking",
+      "link": "https://mmpool.bitparking.com",
+      "source": "bitcoin-data"
+    },
+    "btcchina.com": {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "bitcoin-data"
+    },
+    "btccom": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://pool.btc.com",
+      "source": "bitcoin-data"
+    },
+    "btcserv": {
+      "name": "BTCServ",
+      "slug": "btcserv",
+      "link": "https://btcserv.net",
+      "source": "bitcoin-data"
+    },
+    "by polmine.pl": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "bitcoin-data"
+    },
+    "bypmneU": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "bitcoin-data"
+    },
+    "ckpool": {
+      "name": "CKPool",
+      "slug": "ckpool",
+      "link": "https://ckpool.org",
+      "source": "bitcoin-data"
+    },
+    "cloverpool": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "supplement"
+    },
+    "cointerra": {
+      "name": "Cointerra",
+      "slug": "cointerra",
+      "link": "https://cointerra.com",
+      "source": "bitcoin-data"
+    },
+    "emcd": {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "supplement"
+    },
+    "emcd.io": {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "bitcoin-data"
+    },
+    "est3lar": {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "supplement"
+    },
+    "get___emcd": {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "bitcoin-data"
+    },
+    "ghash.io": {
+      "name": "GHash.IO",
+      "slug": "ghashio",
+      "link": "https://ghash.io",
+      "source": "bitcoin-data"
+    },
+    "knorrium": {
+      "name": "knorrium",
+      "slug": "knorrium",
+      "link": "https://twitter.com/knorrium",
+      "source": "supplement"
+    },
+    "megabigpower.com": {
+      "name": "MegaBigPower",
+      "slug": "megabigpower",
+      "link": "https://megabigpower.com",
+      "source": "bitcoin-data"
+    },
+    "mmpool": {
+      "name": "mmpool",
+      "slug": "mmpool",
+      "link": "https://mmpool.org/pool",
+      "source": "bitcoin-data"
+    },
+    "myBTCcoin Pool": {
+      "name": "myBTCcoin Pool",
+      "slug": "mybtccoinpool",
+      "link": "https://mybtccoin.com",
+      "source": "bitcoin-data"
+    },
+    "nmcbit.com": {
+      "name": "NMCbit",
+      "slug": "nmcbit",
+      "link": "https://nmcbit.com",
+      "source": "bitcoin-data"
+    },
+    "okminer.com/euz": {
+      "name": "OKMINER",
+      "slug": "okminer",
+      "link": "https://okminer.com",
+      "source": "bitcoin-data"
+    },
+    "ozco.in": {
+      "name": "OzCoin",
+      "slug": "ozcoin",
+      "link": "https://ozcoin.net",
+      "source": "bitcoin-data"
+    },
+    "ozcoin": {
+      "name": "OzCoin",
+      "slug": "ozcoin",
+      "link": "https://ozcoin.net",
+      "source": "bitcoin-data"
+    },
+    "parasite": {
+      "name": "Parasite",
+      "slug": "parasite",
+      "link": "https://parasite.space",
+      "source": "supplement"
+    },
+    "pool.bitcoin.com": {
+      "name": "Bitcoin.com",
+      "slug": "bitcoincom",
+      "link": "https://www.bitcoin.com",
+      "source": "bitcoin-data"
+    },
+    "rijndael's toaster": {
+      "name": "rijndael",
+      "slug": "rijndael",
+      "link": "https://twitter.com/rot13maxi",
+      "source": "supplement"
+    },
+    "simplecoin": {
+      "name": "simplecoin.us",
+      "slug": "simplecoinus",
+      "link": "https://simplecoin.us",
+      "source": "bitcoin-data"
+    },
+    "st mining corp": {
+      "name": "ST Mining Corp",
+      "slug": "stminingcorp",
+      "link": "https://bitcointalk.org/index.php?topic=77000.msg3207708#msg3207708",
+      "source": "bitcoin-data"
+    },
+    "terrapool.io": {
+      "name": "Terra Pool",
+      "slug": "terrapool",
+      "link": "https://terrapool.io",
+      "source": "bitcoin-data"
+    },
+    "tiger": {
+      "name": "Tiger Pool",
+      "slug": "tiger",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "tigerpool.net": {
+      "name": "Tiger Pool",
+      "slug": "tiger",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "triplemining": {
+      "name": "TripleMining",
+      "slug": "triplemining",
+      "link": "https://www.triplemining.com",
+      "source": "bitcoin-data"
+    },
+    "viabtc.com deploy": {
+      "name": "ViaBTC",
+      "slug": "viabtc",
+      "link": "https://viabtc.com",
+      "source": "bitcoin-data"
+    },
+    "wizkid057's block": {
+      "name": "wk057",
+      "slug": "wk057",
+      "link": "",
+      "source": "supplement"
+    },
+    "xbtc.exx.com&bw.com": {
+      "name": "EXX&BW",
+      "slug": "exxbw",
+      "link": "https://xbtc.exx.com",
+      "source": "bitcoin-data"
+    },
+    "yourbtc.net": {
+      "name": "Yourbtc.net",
+      "slug": "yourbtcnet",
+      "link": "https://yourbtc.net",
+      "source": "bitcoin-data"
+    },
+    "七彩神仙鱼": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "bitcoin-data"
+    },
+    "🐟": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "bitcoin-data"
+    }
+  },
+  "regexes": [
+    {
+      "name": "UUID Miner",
+      "slug": "uuidminer",
+      "link": "",
+      "source": "supplement",
+      "cite": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses.",
+      "pattern": ":\\/\\/[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}",
+      "mempool_id": null
+    },
+    {
+      "name": "BlockFills",
+      "slug": "blockfills",
+      "link": "https://www.blockfills.com/mining",
+      "source": "mempool",
+      "pattern": "/BlockfillsPool/",
+      "mempool_id": 1
+    },
+    {
+      "name": "Ultimus Pool",
+      "slug": "ultimuspool",
+      "link": "https://www.ultimuspool.com",
+      "source": "mempool",
+      "pattern": "/ultimus/",
+      "mempool_id": 2
+    },
+    {
+      "name": "Terra Pool",
+      "slug": "terrapool",
+      "link": "https://terrapool.io",
+      "source": "mempool",
+      "pattern": "Validated with Clean Energy",
+      "mempool_id": 3
+    },
+    {
+      "name": "Terra Pool",
+      "slug": "terrapool",
+      "link": "https://terrapool.io",
+      "source": "mempool",
+      "pattern": "terrapool.io",
+      "mempool_id": 3
+    },
+    {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://mining.luxor.tech",
+      "source": "mempool",
+      "pattern": "/LUXOR/",
+      "mempool_id": 4
+    },
+    {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://mining.luxor.tech",
+      "source": "mempool",
+      "pattern": "Luxor Tech",
+      "mempool_id": 4
+    },
+    {
+      "name": "1THash",
+      "slug": "1thash",
+      "link": "https://www.1thash.top",
+      "source": "mempool",
+      "pattern": "/1THash&58COIN/",
+      "mempool_id": 5
+    },
+    {
+      "name": "1THash",
+      "slug": "1thash",
+      "link": "https://www.1thash.top",
+      "source": "mempool",
+      "pattern": "/1THash/",
+      "mempool_id": 5
+    },
+    {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool",
+      "pattern": "/BTC.COM/",
+      "mempool_id": 6
+    },
+    {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool",
+      "pattern": "/BTC.com/",
+      "mempool_id": 6
+    },
+    {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool",
+      "pattern": "btccom",
+      "mempool_id": 6
+    },
+    {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool",
+      "pattern": "cloverpool",
+      "mempool_id": 6
+    },
+    {
+      "name": "Bitfarms",
+      "slug": "bitfarms",
+      "link": "https://www.bitfarms.io",
+      "source": "mempool",
+      "pattern": "BITFARMS",
+      "mempool_id": 7
+    },
+    {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "mempool",
+      "pattern": "/HuoBi/",
+      "mempool_id": 8
+    },
+    {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "mempool",
+      "pattern": "/Huobi/",
+      "mempool_id": 8
+    },
+    {
+      "name": "WAYI.CN",
+      "slug": "wayicn",
+      "link": "https://www.easy2mine.com",
+      "source": "mempool",
+      "pattern": "/E2M & BTC.TOP/",
+      "mempool_id": 9
+    },
+    {
+      "name": "CanoePool",
+      "slug": "canoepool",
+      "link": "https://btc.canoepool.com",
+      "source": "mempool",
+      "pattern": "/CANOE/",
+      "mempool_id": 10
+    },
+    {
+      "name": "CanoePool",
+      "slug": "canoepool",
+      "link": "https://btc.canoepool.com",
+      "source": "mempool",
+      "pattern": "/canoepool/",
+      "mempool_id": 10
+    },
+    {
+      "name": "BTC.TOP",
+      "slug": "btctop",
+      "link": "https://btc.top",
+      "source": "mempool",
+      "pattern": "/BTC.TOP/",
+      "mempool_id": 11
+    },
+    {
+      "name": "Bitcoin.com",
+      "slug": "bitcoincom",
+      "link": "https://www.bitcoin.com",
+      "source": "mempool",
+      "pattern": "pool.bitcoin.com",
+      "mempool_id": 12
+    },
+    {
+      "name": "175btc",
+      "slug": "175btc",
+      "link": "https://www.175btc.com",
+      "source": "mempool",
+      "pattern": "Mined By 175btc.com",
+      "mempool_id": 13
+    },
+    {
+      "name": "GBMiners",
+      "slug": "gbminers",
+      "link": "https://gbminers.com",
+      "source": "mempool",
+      "pattern": "/mined by gbminers/",
+      "mempool_id": 14
+    },
+    {
+      "name": "A-XBT",
+      "slug": "axbt",
+      "link": "https://www.a-xbt.com",
+      "source": "mempool",
+      "pattern": "/A-XBT/",
+      "mempool_id": 15
+    },
+    {
+      "name": "ASICMiner",
+      "slug": "asicminer",
+      "link": "https://www.asicminer.co",
+      "source": "mempool",
+      "pattern": "ASICMiner",
+      "mempool_id": 16
+    },
+    {
+      "name": "BitMinter",
+      "slug": "bitminter",
+      "link": "https://bitminter.com",
+      "source": "mempool",
+      "pattern": "BitMinter",
+      "mempool_id": 17
+    },
+    {
+      "name": "BitcoinRussia",
+      "slug": "bitcoinrussia",
+      "link": "https://bitcoin-russia.ru",
+      "source": "mempool",
+      "pattern": "/Bitcoin-Russia.ru/",
+      "mempool_id": 18
+    },
+    {
+      "name": "BTCServ",
+      "slug": "btcserv",
+      "link": "https://btcserv.net",
+      "source": "mempool",
+      "pattern": "btcserv",
+      "mempool_id": 19
+    },
+    {
+      "name": "simplecoin.us",
+      "slug": "simplecoinus",
+      "link": "https://simplecoin.us",
+      "source": "mempool",
+      "pattern": "simplecoin",
+      "mempool_id": 20
+    },
+    {
+      "name": "BTC Guild",
+      "slug": "btcguild",
+      "link": "https://www.btcguild.com",
+      "source": "mempool",
+      "pattern": "BTC Guild",
+      "mempool_id": 21
+    },
+    {
+      "name": "Eligius",
+      "slug": "eligius",
+      "link": "https://eligius.st",
+      "source": "mempool",
+      "pattern": "Eligius",
+      "mempool_id": 22
+    },
+    {
+      "name": "OzCoin",
+      "slug": "ozcoin",
+      "link": "https://ozcoin.net",
+      "source": "mempool",
+      "pattern": "ozco.in",
+      "mempool_id": 23
+    },
+    {
+      "name": "OzCoin",
+      "slug": "ozcoin",
+      "link": "https://ozcoin.net",
+      "source": "mempool",
+      "pattern": "ozcoin",
+      "mempool_id": 23
+    },
+    {
+      "name": "EclipseMC",
+      "slug": "eclipsemc",
+      "link": "https://eclipsemc.com",
+      "source": "mempool",
+      "pattern": "EMC ",
+      "mempool_id": 24
+    },
+    {
+      "name": "EclipseMC",
+      "slug": "eclipsemc",
+      "link": "https://eclipsemc.com",
+      "source": "mempool",
+      "pattern": "EMC:",
+      "mempool_id": 24
+    },
+    {
+      "name": "MaxBTC",
+      "slug": "maxbtc",
+      "link": "https://maxbtc.com",
+      "source": "mempool",
+      "pattern": "MaxBTC",
+      "mempool_id": 25
+    },
+    {
+      "name": "TripleMining",
+      "slug": "triplemining",
+      "link": "https://www.triplemining.com",
+      "source": "mempool",
+      "pattern": "Triplemining.com",
+      "mempool_id": 26
+    },
+    {
+      "name": "TripleMining",
+      "slug": "triplemining",
+      "link": "https://www.triplemining.com",
+      "source": "mempool",
+      "pattern": "triplemining",
+      "mempool_id": 26
+    },
+    {
+      "name": "CoinLab",
+      "slug": "coinlab",
+      "link": "https://coinlab.com",
+      "source": "mempool",
+      "pattern": "CoinLab",
+      "mempool_id": 27
+    },
+    {
+      "name": "50BTC",
+      "slug": "50btc",
+      "link": "https://www.50btc.com",
+      "source": "mempool",
+      "pattern": "50BTC",
+      "mempool_id": 28
+    },
+    {
+      "name": "GHash.IO",
+      "slug": "ghashio",
+      "link": "https://ghash.io",
+      "source": "mempool",
+      "pattern": "ghash.io",
+      "mempool_id": 29
+    },
+    {
+      "name": "ST Mining Corp",
+      "slug": "stminingcorp",
+      "link": "https://bitcointalk.org/index.php?topic=77000.msg3207708#msg3207708",
+      "source": "mempool",
+      "pattern": "st mining corp",
+      "mempool_id": 30
+    },
+    {
+      "name": "Bitparking",
+      "slug": "bitparking",
+      "link": "https://mmpool.bitparking.com",
+      "source": "mempool",
+      "pattern": "bitparking",
+      "mempool_id": 31
+    },
+    {
+      "name": "mmpool",
+      "slug": "mmpool",
+      "link": "https://mmpool.org/pool",
+      "source": "mempool",
+      "pattern": "mmpool",
+      "mempool_id": 32
+    },
+    {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool",
+      "pattern": "by polmine.pl",
+      "mempool_id": 33
+    },
+    {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool",
+      "pattern": "bypmneU",
+      "mempool_id": 33
+    },
+    {
+      "name": "KnCMiner",
+      "slug": "kncminer",
+      "link": "https://portal.kncminer.com/pool",
+      "source": "mempool",
+      "pattern": "KnCMiner",
+      "mempool_id": 34
+    },
+    {
+      "name": "Bitalo",
+      "slug": "bitalo",
+      "link": "https://bitalo.com/mining",
+      "source": "mempool",
+      "pattern": "Bitalo",
+      "mempool_id": 35
+    },
+    {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "mempool",
+      "pattern": "F2Pool",
+      "mempool_id": 36
+    },
+    {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "mempool",
+      "pattern": "七彩神仙鱼",
+      "mempool_id": 36
+    },
+    {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "mempool",
+      "pattern": "🐟",
+      "mempool_id": 36
+    },
+    {
+      "name": "HHTT",
+      "slug": "hhtt",
+      "link": "https://hhtt.1209k.com",
+      "source": "mempool",
+      "pattern": "HHTT",
+      "mempool_id": 37
+    },
+    {
+      "name": "MegaBigPower",
+      "slug": "megabigpower",
+      "link": "https://megabigpower.com",
+      "source": "mempool",
+      "pattern": "megabigpower.com",
+      "mempool_id": 38
+    },
+    {
+      "name": "Mt Red",
+      "slug": "mtred",
+      "link": "https://mtred.com",
+      "source": "mempool",
+      "pattern": "/mtred/",
+      "mempool_id": 39
+    },
+    {
+      "name": "NMCbit",
+      "slug": "nmcbit",
+      "link": "https://nmcbit.com",
+      "source": "mempool",
+      "pattern": "nmcbit.com",
+      "mempool_id": 40
+    },
+    {
+      "name": "Yourbtc.net",
+      "slug": "yourbtcnet",
+      "link": "https://yourbtc.net",
+      "source": "mempool",
+      "pattern": "yourbtc.net",
+      "mempool_id": 41
+    },
+    {
+      "name": "Give Me Coins",
+      "slug": "givemecoins",
+      "link": "https://give-me-coins.com",
+      "source": "mempool",
+      "pattern": "Give-Me-Coins",
+      "mempool_id": 42
+    },
+    {
+      "name": "Braiins Pool",
+      "slug": "braiinspool",
+      "link": "https://braiins.com/pool",
+      "source": "mempool",
+      "pattern": "/slush/",
+      "mempool_id": 43
+    },
+    {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool",
+      "pattern": "/AntPool/",
+      "mempool_id": 44
+    },
+    {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool",
+      "pattern": "Mined By AntPool",
+      "mempool_id": 44
+    },
+    {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool",
+      "pattern": "Mined by AntPool",
+      "mempool_id": 44
+    },
+    {
+      "name": "MultiCoin.co",
+      "slug": "multicoinco",
+      "link": "https://multicoin.co",
+      "source": "mempool",
+      "pattern": "Mined by MultiCoin.co",
+      "mempool_id": 45
+    },
+    {
+      "name": "bcpool.io",
+      "slug": "bcpoolio",
+      "link": "https://bcpool.io",
+      "source": "mempool",
+      "pattern": "bcpool.io",
+      "mempool_id": 46
+    },
+    {
+      "name": "Cointerra",
+      "slug": "cointerra",
+      "link": "https://cointerra.com",
+      "source": "mempool",
+      "pattern": "cointerra",
+      "mempool_id": 47
+    },
+    {
+      "name": "KanoPool",
+      "slug": "kanopool",
+      "link": "https://kano.is",
+      "source": "mempool",
+      "pattern": "Kano",
+      "mempool_id": 48
+    },
+    {
+      "name": "Solo CK",
+      "slug": "solock",
+      "link": "https://solo.ckpool.org",
+      "source": "mempool",
+      "pattern": "/solo.ckpool.org/",
+      "mempool_id": 49
+    },
+    {
+      "name": "CKPool",
+      "slug": "ckpool",
+      "link": "https://ckpool.org",
+      "source": "mempool",
+      "pattern": "/ckpool.org/",
+      "mempool_id": 50
+    },
+    {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://www.nicehash.com",
+      "source": "mempool",
+      "pattern": "/NiceHash/",
+      "mempool_id": 51
+    },
+    {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://www.nicehash.com",
+      "source": "mempool",
+      "pattern": "/NiceHashMining/",
+      "mempool_id": 51
+    },
+    {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://www.nicehash.com",
+      "source": "mempool",
+      "pattern": "/NiceHashSolo",
+      "mempool_id": 51
+    },
+    {
+      "name": "BitClub",
+      "slug": "bitclub",
+      "link": "https://bitclubpool.com",
+      "source": "mempool",
+      "pattern": "/BitClub Network/",
+      "mempool_id": 52
+    },
+    {
+      "name": "Bitcoin Affiliate Network",
+      "slug": "bitcoinaffiliatenetwork",
+      "link": "https://mining.bitcoinaffiliatenetwork.com",
+      "source": "mempool",
+      "pattern": "bitcoinaffiliatenetwork.com",
+      "mempool_id": 53
+    },
+    {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "mempool",
+      "pattern": "/BTCC/",
+      "mempool_id": 54
+    },
+    {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "mempool",
+      "pattern": "BTCChina Pool",
+      "mempool_id": 54
+    },
+    {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "mempool",
+      "pattern": "BTCChina.com",
+      "mempool_id": 54
+    },
+    {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "mempool",
+      "pattern": "btcchina.com",
+      "mempool_id": 54
+    },
+    {
+      "name": "BWPool",
+      "slug": "bwpool",
+      "link": "https://bwpool.net",
+      "source": "mempool",
+      "pattern": "BW Pool",
+      "mempool_id": 55
+    },
+    {
+      "name": "BWPool",
+      "slug": "bwpool",
+      "link": "https://bwpool.net",
+      "source": "mempool",
+      "pattern": "BWPool",
+      "mempool_id": 55
+    },
+    {
+      "name": "EXX&BW",
+      "slug": "exxbw",
+      "link": "https://xbtc.exx.com",
+      "source": "mempool",
+      "pattern": "xbtc.exx.com&bw.com",
+      "mempool_id": 56
+    },
+    {
+      "name": "Bitsolo",
+      "slug": "bitsolo",
+      "link": "https://bitsolo.net",
+      "source": "mempool",
+      "pattern": "Bitsolo Pool",
+      "mempool_id": 57
+    },
+    {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "mempool",
+      "pattern": "/BitFury/",
+      "mempool_id": 58
+    },
+    {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "mempool",
+      "pattern": "/Bitfury/",
+      "mempool_id": 58
+    },
+    {
+      "name": "21 Inc.",
+      "slug": "21inc",
+      "link": "https://21.co",
+      "source": "mempool",
+      "pattern": "/pool34/",
+      "mempool_id": 59
+    },
+    {
+      "name": "digitalBTC",
+      "slug": "digitalbtc",
+      "link": "https://digitalbtc.com",
+      "source": "mempool",
+      "pattern": "/agentD/",
+      "mempool_id": 60
+    },
+    {
+      "name": "8baochi",
+      "slug": "8baochi",
+      "link": "https://8baochi.com",
+      "source": "mempool",
+      "pattern": "/八宝池 8baochi.com/",
+      "mempool_id": 61
+    },
+    {
+      "name": "myBTCcoin Pool",
+      "slug": "mybtccoinpool",
+      "link": "https://mybtccoin.com",
+      "source": "mempool",
+      "pattern": "myBTCcoin Pool",
+      "mempool_id": 62
+    },
+    {
+      "name": "TBDice",
+      "slug": "tbdice",
+      "link": "https://tbdice.org",
+      "source": "mempool",
+      "pattern": "TBDice",
+      "mempool_id": 63
+    },
+    {
+      "name": "HASHPOOL",
+      "slug": "hashpool",
+      "link": "https://hashpool.com",
+      "source": "mempool",
+      "pattern": "HASHPOOL",
+      "mempool_id": 64
+    },
+    {
+      "name": "Nexious",
+      "slug": "nexious",
+      "link": "https://nexious.com",
+      "source": "mempool",
+      "pattern": "/Nexious/",
+      "mempool_id": 65
+    },
+    {
+      "name": "Bravo Mining",
+      "slug": "bravomining",
+      "link": "https://www.bravo-mining.com",
+      "source": "mempool",
+      "pattern": "/bravo-mining/",
+      "mempool_id": 66
+    },
+    {
+      "name": "HotPool",
+      "slug": "hotpool",
+      "link": "https://hotpool.co",
+      "source": "mempool",
+      "pattern": "/HotPool/",
+      "mempool_id": 67
+    },
+    {
+      "name": "OKExPool",
+      "slug": "okexpool",
+      "link": "https://www.okex.com",
+      "source": "mempool",
+      "pattern": "/www.okex.com/",
+      "mempool_id": 68
+    },
+    {
+      "name": "BCMonster",
+      "slug": "bcmonster",
+      "link": "https://www.bcmonster.com",
+      "source": "mempool",
+      "pattern": "/BCMonster/",
+      "mempool_id": 69
+    },
+    {
+      "name": "1Hash",
+      "slug": "1hash",
+      "link": "https://www.1hash.com",
+      "source": "mempool",
+      "pattern": "Mined by 1hash.com",
+      "mempool_id": 70
+    },
+    {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "mempool",
+      "pattern": "/Bixin/",
+      "mempool_id": 71
+    },
+    {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "mempool",
+      "pattern": "/HaoBTC/",
+      "mempool_id": 71
+    },
+    {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "mempool",
+      "pattern": "HAOBTC",
+      "mempool_id": 71
+    },
+    {
+      "name": "TATMAS Pool",
+      "slug": "tatmaspool",
+      "link": "https://tmsminer.com",
+      "source": "mempool",
+      "pattern": "/ViaBTC/TATMAS Pool/",
+      "mempool_id": 72
+    },
+    {
+      "name": "ViaBTC",
+      "slug": "viabtc",
+      "link": "https://viabtc.com",
+      "source": "mempool",
+      "pattern": "/ViaBTC/",
+      "mempool_id": 73
+    },
+    {
+      "name": "ViaBTC",
+      "slug": "viabtc",
+      "link": "https://viabtc.com",
+      "source": "mempool",
+      "pattern": "viabtc.com deploy",
+      "mempool_id": 73
+    },
+    {
+      "name": "ConnectBTC",
+      "slug": "connectbtc",
+      "link": "https://www.connectbtc.com",
+      "source": "mempool",
+      "pattern": "/ConnectBTC - Home for Miners/",
+      "mempool_id": 74
+    },
+    {
+      "name": "BATPOOL",
+      "slug": "batpool",
+      "link": "https://www.batpool.com",
+      "source": "mempool",
+      "pattern": "/BATPOOL/",
+      "mempool_id": 75
+    },
+    {
+      "name": "Waterhole",
+      "slug": "waterhole",
+      "link": "https://btc.waterhole.io",
+      "source": "mempool",
+      "pattern": "/WATERHOLE.IO/",
+      "mempool_id": 76
+    },
+    {
+      "name": "DCExploration",
+      "slug": "dcexploration",
+      "link": "https://dcexploration.cn",
+      "source": "mempool",
+      "pattern": "/DCExploration/",
+      "mempool_id": 77
+    },
+    {
+      "name": "DCEX",
+      "slug": "dcex",
+      "link": "https://dcexploration.cn",
+      "source": "mempool",
+      "pattern": "/DCEX/",
+      "mempool_id": 78
+    },
+    {
+      "name": "BTPOOL",
+      "slug": "btpool",
+      "link": "",
+      "source": "mempool",
+      "pattern": "/BTPOOL/",
+      "mempool_id": 79
+    },
+    {
+      "name": "58COIN",
+      "slug": "58coin",
+      "link": "https://www.58coin.com",
+      "source": "mempool",
+      "pattern": "/58coin.com/",
+      "mempool_id": 80
+    },
+    {
+      "name": "BitcoinIndia",
+      "slug": "bitcoinindia",
+      "link": "https://bitcoin-india.org",
+      "source": "mempool",
+      "pattern": "/Bitcoin-India/",
+      "mempool_id": 81
+    },
+    {
+      "name": "shawnp0wers",
+      "slug": "shawnp0wers",
+      "link": "https://www.brainofshawn.com",
+      "source": "mempool",
+      "pattern": "--Nug--",
+      "mempool_id": 82
+    },
+    {
+      "name": "PHash.IO",
+      "slug": "phashio",
+      "link": "https://phash.io",
+      "source": "mempool",
+      "pattern": "/phash.cn/",
+      "mempool_id": 83
+    },
+    {
+      "name": "PHash.IO",
+      "slug": "phashio",
+      "link": "https://phash.io",
+      "source": "mempool",
+      "pattern": "/phash.io/",
+      "mempool_id": 83
+    },
+    {
+      "name": "RigPool",
+      "slug": "rigpool",
+      "link": "https://www.rigpool.com",
+      "source": "mempool",
+      "pattern": "/RigPool.com/",
+      "mempool_id": 84
+    },
+    {
+      "name": "HAOZHUZHU",
+      "slug": "haozhuzhu",
+      "link": "https://haozhuzhu.com",
+      "source": "mempool",
+      "pattern": "/haozhuzhu/",
+      "mempool_id": 85
+    },
+    {
+      "name": "7pool",
+      "slug": "7pool",
+      "link": "https://7pool.com",
+      "source": "mempool",
+      "pattern": "/$Mined by 7pool.com/",
+      "mempool_id": 86
+    },
+    {
+      "name": "MiningKings",
+      "slug": "miningkings",
+      "link": "https://miningkings.com",
+      "source": "mempool",
+      "pattern": "/mined by poopbut/",
+      "mempool_id": 87
+    },
+    {
+      "name": "HashBX",
+      "slug": "hashbx",
+      "link": "https://hashbx.io",
+      "source": "mempool",
+      "pattern": "/Mined by HashBX.io/",
+      "mempool_id": 88
+    },
+    {
+      "name": "DPOOL",
+      "slug": "dpool",
+      "link": "https://www.dpool.top",
+      "source": "mempool",
+      "pattern": "/DPOOL.TOP/",
+      "mempool_id": 89
+    },
+    {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "mempool",
+      "pattern": "/Rawpool.com/",
+      "mempool_id": 90
+    },
+    {
+      "name": "haominer",
+      "slug": "haominer",
+      "link": "https://haominer.com",
+      "source": "mempool",
+      "pattern": "/haominer/",
+      "mempool_id": 91
+    },
+    {
+      "name": "Helix",
+      "slug": "helix",
+      "link": "",
+      "source": "mempool",
+      "pattern": "/Helix/",
+      "mempool_id": 92
+    },
+    {
+      "name": "Bitcoin-Ukraine",
+      "slug": "bitcoinukraine",
+      "link": "https://bitcoin-ukraine.com.ua",
+      "source": "mempool",
+      "pattern": "/Bitcoin-Ukraine.com.ua/",
+      "mempool_id": 93
+    },
+    {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool",
+      "pattern": "/poolin.com",
+      "mempool_id": 94
+    },
+    {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool",
+      "pattern": "/poolin/",
+      "mempool_id": 94
+    },
+    {
+      "name": "SecretSuperstar",
+      "slug": "secretsuperstar",
+      "link": "",
+      "source": "mempool",
+      "pattern": "/SecretSuperstar/",
+      "mempool_id": 95
+    },
+    {
+      "name": "tigerpool.net",
+      "slug": "tigerpoolnet",
+      "link": "",
+      "source": "mempool",
+      "pattern": "/tigerpool.net",
+      "mempool_id": 96
+    },
+    {
+      "name": "Sigmapool.com",
+      "slug": "sigmapoolcom",
+      "link": "https://sigmapool.com",
+      "source": "mempool",
+      "pattern": "/Sigmapool.com/",
+      "mempool_id": 97
+    },
+    {
+      "name": "okpool.top",
+      "slug": "okpooltop",
+      "link": "https://www.okpool.top",
+      "source": "mempool",
+      "pattern": "/www.okpool.top/",
+      "mempool_id": 98
+    },
+    {
+      "name": "Hummerpool",
+      "slug": "hummerpool",
+      "link": "https://www.hummerpool.com",
+      "source": "mempool",
+      "pattern": "HummerPool",
+      "mempool_id": 99
+    },
+    {
+      "name": "Hummerpool",
+      "slug": "hummerpool",
+      "link": "https://www.hummerpool.com",
+      "source": "mempool",
+      "pattern": "Hummerpool",
+      "mempool_id": 99
+    },
+    {
+      "name": "Tangpool",
+      "slug": "tangpool",
+      "link": "https://www.tangpool.com",
+      "source": "mempool",
+      "pattern": "/Tangpool/",
+      "mempool_id": 100
+    },
+    {
+      "name": "BytePool",
+      "slug": "bytepool",
+      "link": "https://www.bytepool.com",
+      "source": "mempool",
+      "pattern": "/bytepool.com/",
+      "mempool_id": 101
+    },
+    {
+      "name": "SpiderPool",
+      "slug": "spiderpool",
+      "link": "https://www.spiderpool.com",
+      "source": "mempool",
+      "pattern": "SpiderPool",
+      "mempool_id": 102
+    },
+    {
+      "name": "NovaBlock",
+      "slug": "novablock",
+      "link": "https://novablock.com",
+      "source": "mempool",
+      "pattern": "/NovaBlock/",
+      "mempool_id": 103
+    },
+    {
+      "name": "MiningCity",
+      "slug": "miningcity",
+      "link": "https://www.miningcity.com",
+      "source": "mempool",
+      "pattern": "MiningCity",
+      "mempool_id": 104
+    },
+    {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool",
+      "pattern": "/Binance/",
+      "mempool_id": 105
+    },
+    {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool",
+      "pattern": "binance",
+      "mempool_id": 105
+    },
+    {
+      "name": "Minerium",
+      "slug": "minerium",
+      "link": "https://www.minerium.com",
+      "source": "mempool",
+      "pattern": "/Mined in the USA by: /Minerium.com/",
+      "mempool_id": 106
+    },
+    {
+      "name": "Minerium",
+      "slug": "minerium",
+      "link": "https://www.minerium.com",
+      "source": "mempool",
+      "pattern": "/Minerium.com/",
+      "mempool_id": 106
+    },
+    {
+      "name": "Lubian.com",
+      "slug": "lubiancom",
+      "link": "https://www.lubian.com",
+      "source": "mempool",
+      "pattern": "/Buffett/",
+      "mempool_id": 107
+    },
+    {
+      "name": "Lubian.com",
+      "slug": "lubiancom",
+      "link": "https://www.lubian.com",
+      "source": "mempool",
+      "pattern": "/lubian.com/",
+      "mempool_id": 107
+    },
+    {
+      "name": "OKKONG",
+      "slug": "okkong",
+      "link": "https://hash.okkong.com",
+      "source": "mempool",
+      "pattern": "/hash.okkong.com/",
+      "mempool_id": 108
+    },
+    {
+      "name": "AAO Pool",
+      "slug": "aaopool",
+      "link": "https://btc.tmspool.top",
+      "source": "mempool",
+      "pattern": "/AAOPOOL/",
+      "mempool_id": 109
+    },
+    {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "mempool",
+      "pattern": "/EMCD/",
+      "mempool_id": 110
+    },
+    {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "mempool",
+      "pattern": "/one_more_mcd/",
+      "mempool_id": 110
+    },
+    {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "mempool",
+      "pattern": "emcd",
+      "mempool_id": 110
+    },
+    {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "mempool",
+      "pattern": "get___emcd",
+      "mempool_id": 110
+    },
+    {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "mempool",
+      "pattern": "/2cDw/",
+      "mempool_id": 111
+    },
+    {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "mempool",
+      "pattern": "Foundry USA Pool",
+      "mempool_id": 111
+    },
+    {
+      "name": "SBI Crypto",
+      "slug": "sbicrypto",
+      "link": "https://sbicrypto.com",
+      "source": "mempool",
+      "pattern": "/SBICrypto.com Pool/",
+      "mempool_id": 112
+    },
+    {
+      "name": "SBI Crypto",
+      "slug": "sbicrypto",
+      "link": "https://sbicrypto.com",
+      "source": "mempool",
+      "pattern": "SBI Crypto",
+      "mempool_id": 112
+    },
+    {
+      "name": "SBI Crypto",
+      "slug": "sbicrypto",
+      "link": "https://sbicrypto.com",
+      "source": "mempool",
+      "pattern": "SBICrypto",
+      "mempool_id": 112
+    },
+    {
+      "name": "ArkPool",
+      "slug": "arkpool",
+      "link": "https://www.arkpool.com",
+      "source": "mempool",
+      "pattern": "/ArkPool/",
+      "mempool_id": 113
+    },
+    {
+      "name": "PureBTC.COM",
+      "slug": "purebtccom",
+      "link": "https://purebtc.com",
+      "source": "mempool",
+      "pattern": "/PureBTC.COM/",
+      "mempool_id": 114
+    },
+    {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool",
+      "pattern": "MARA Made in USA",
+      "mempool_id": 115
+    },
+    {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool",
+      "pattern": "MARA Pool",
+      "mempool_id": 115
+    },
+    {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool",
+      "pattern": "Sv2/MARA",
+      "mempool_id": 115
+    },
+    {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool",
+      "pattern": "mara-pool-sv2",
+      "mempool_id": 115
+    },
+    {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool",
+      "pattern": "mara_jdc_sv2",
+      "mempool_id": 115
+    },
+    {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool",
+      "pattern": "mara_pool_sv2",
+      "mempool_id": 115
+    },
+    {
+      "name": "KuCoin Pool",
+      "slug": "kucoinpool",
+      "link": "https://www.kucoin.com/mining-pool",
+      "source": "mempool",
+      "pattern": "KuCoinPool",
+      "mempool_id": 116
+    },
+    {
+      "name": "Entrust Charity Pool",
+      "slug": "entrustcharitypool",
+      "link": "pool.entustus.org",
+      "source": "mempool",
+      "pattern": "Entrustus",
+      "mempool_id": 117
+    },
+    {
+      "name": "OKMINER",
+      "slug": "okminer",
+      "link": "https://okminer.com",
+      "source": "mempool",
+      "pattern": "okminer.com/euz",
+      "mempool_id": 118
+    },
+    {
+      "name": "Titan",
+      "slug": "titan",
+      "link": "https://titan.io",
+      "source": "mempool",
+      "pattern": "Titan.io",
+      "mempool_id": 119
+    },
+    {
+      "name": "Pega Pool",
+      "slug": "pegapool",
+      "link": "https://www.pega-pool.com",
+      "source": "mempool",
+      "pattern": "/pegapool/",
+      "mempool_id": 120
+    },
+    {
+      "name": "Zulu Pool",
+      "slug": "zulupool",
+      "link": "https://beta.zulupool.com/",
+      "source": "mempool",
+      "pattern": "ZULUPooL",
+      "mempool_id": 140
+    },
+    {
+      "name": "Zulu Pool",
+      "slug": "zulupool",
+      "link": "https://beta.zulupool.com/",
+      "source": "mempool",
+      "pattern": "ZU_test",
+      "mempool_id": 140
+    },
+    {
+      "name": "SecPool",
+      "slug": "secpool",
+      "link": "https://www.secpool.com",
+      "source": "mempool",
+      "pattern": "SecPool",
+      "mempool_id": 141
+    },
+    {
+      "name": "OCEAN",
+      "slug": "oceanxyz",
+      "link": "https://ocean.xyz/",
+      "source": "mempool",
+      "pattern": "OCEAN.XYZ",
+      "mempool_id": 142
+    },
+    {
+      "name": "WhitePool",
+      "slug": "whitepool",
+      "link": "https://whitebit.com/mining-pool",
+      "source": "mempool",
+      "pattern": "WhitePool",
+      "mempool_id": 143
+    },
+    {
+      "name": "wiz",
+      "slug": "wiz",
+      "link": "https://wiz.biz/",
+      "source": "mempool",
+      "pattern": "/@wiz/",
+      "mempool_id": 144
+    },
+    {
+      "name": "mononaut",
+      "slug": "mononaut",
+      "link": "https://twitter.com/mononautical",
+      "source": "mempool",
+      "pattern": "🐵🚀",
+      "mempool_id": 145
+    },
+    {
+      "name": "rijndael",
+      "slug": "rijndael",
+      "link": "https://twitter.com/rot13maxi",
+      "source": "mempool",
+      "pattern": "rijndael's toaster",
+      "mempool_id": 146
+    },
+    {
+      "name": "wk057",
+      "slug": "wk057",
+      "link": "",
+      "source": "mempool",
+      "pattern": "wizkid057's block",
+      "mempool_id": 147
+    },
+    {
+      "name": "FutureBit Apollo Solo",
+      "slug": "futurebitapollosolo",
+      "link": "https://www.futurebit.io",
+      "source": "mempool",
+      "pattern": "/mined by a Solo FutureBit Apollo/",
+      "mempool_id": 148
+    },
+    {
+      "name": "FutureBit Apollo Solo",
+      "slug": "futurebitapollosolo",
+      "link": "https://www.futurebit.io",
+      "source": "mempool",
+      "pattern": "Apollo",
+      "mempool_id": 148
+    },
+    {
+      "name": "FutureBit Apollo Solo",
+      "slug": "futurebitapollosolo",
+      "link": "https://www.futurebit.io",
+      "source": "mempool",
+      "pattern": "FutureBit",
+      "mempool_id": 148
+    },
+    {
+      "name": "emzy",
+      "slug": "emzy",
+      "link": "https://twitter.com/emzy",
+      "source": "mempool",
+      "pattern": "Emzy was here.",
+      "mempool_id": 149
+    },
+    {
+      "name": "knorrium",
+      "slug": "knorrium",
+      "link": "https://twitter.com/knorrium",
+      "source": "mempool",
+      "pattern": "knorrium",
+      "mempool_id": 150
+    },
+    {
+      "name": "Portland.HODL",
+      "slug": "portlandhodl",
+      "link": "",
+      "source": "mempool",
+      "pattern": "Portland.HODL",
+      "mempool_id": 152
+    },
+    {
+      "name": "Phoenix",
+      "slug": "phoenix",
+      "link": "https://phoenixpool.com",
+      "source": "mempool",
+      "pattern": "/Phoenix/",
+      "mempool_id": 153
+    },
+    {
+      "name": "Neopool",
+      "slug": "neopool",
+      "link": "https://neopool.com/",
+      "source": "mempool",
+      "pattern": "/Neopool/",
+      "mempool_id": 154
+    },
+    {
+      "name": "MaxiPool",
+      "slug": "maxipool",
+      "link": "https://maxipool.org/",
+      "source": "mempool",
+      "pattern": "/MaxiPool/",
+      "mempool_id": 155
+    },
+    {
+      "name": "DrDetroit",
+      "slug": "drdetroit",
+      "link": "https://x.com/bankhatin",
+      "source": "mempool",
+      "pattern": "DrDetroit",
+      "mempool_id": 156
+    },
+    {
+      "name": "BitFuFuPool",
+      "slug": "bitfufupool",
+      "link": "https://www.bitfufu.com/pool",
+      "source": "mempool",
+      "pattern": "/BitFuFu/",
+      "mempool_id": 157
+    },
+    {
+      "name": "GDPool",
+      "slug": "gdpool",
+      "link": "",
+      "source": "mempool",
+      "pattern": "Lucky pool",
+      "mempool_id": 158
+    },
+    {
+      "name": "Mining-Dutch",
+      "slug": "miningdutch",
+      "link": "https://www.mining-dutch.nl/",
+      "source": "mempool",
+      "pattern": "/Mining-Dutch/",
+      "mempool_id": 159
+    },
+    {
+      "name": "Public Pool",
+      "slug": "publicpool",
+      "link": "https://web.public-pool.io/",
+      "source": "mempool",
+      "pattern": "Public Pool on Umbrel",
+      "mempool_id": 160
+    },
+    {
+      "name": "Public Pool",
+      "slug": "publicpool",
+      "link": "https://web.public-pool.io/",
+      "source": "mempool",
+      "pattern": "Public-Pool",
+      "mempool_id": 160
+    },
+    {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "mempool",
+      "pattern": "/bsquared/",
+      "mempool_id": 161
+    },
+    {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "mempool",
+      "pattern": "BSquared Network",
+      "mempool_id": 161
+    },
+    {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "mempool",
+      "pattern": "MiningSquared",
+      "mempool_id": 161
+    },
+    {
+      "name": "Innopolis Tech",
+      "slug": "innopolistech",
+      "link": "https://innopolis.tech/",
+      "source": "mempool",
+      "pattern": "Innopolis",
+      "mempool_id": 162
+    },
+    {
+      "name": "Innopolis Tech",
+      "slug": "innopolistech",
+      "link": "https://innopolis.tech/",
+      "source": "mempool",
+      "pattern": "Innopolis.tech",
+      "mempool_id": 162
+    },
+    {
+      "name": "nymkappa",
+      "slug": "nymkappa",
+      "link": "https://github.com/nymkappa",
+      "source": "mempool",
+      "pattern": "/@nymkappa/",
+      "mempool_id": 163
+    },
+    {
+      "name": "BTCLab",
+      "slug": "btclab",
+      "link": "https://btclab.dev/",
+      "source": "mempool",
+      "pattern": "BTCLab",
+      "mempool_id": 164
+    },
+    {
+      "name": "BTCLab",
+      "slug": "btclab",
+      "link": "https://btclab.dev/",
+      "source": "mempool",
+      "pattern": "BTCLab.dev",
+      "mempool_id": 164
+    },
+    {
+      "name": "Parasite",
+      "slug": "parasite",
+      "link": "https://parasite.space",
+      "source": "mempool",
+      "pattern": "parasite",
+      "mempool_id": 165
+    },
+    {
+      "name": "RedRock Pool",
+      "slug": "redrockpool",
+      "link": "https://redrock.pro/",
+      "source": "mempool",
+      "pattern": "RedRock",
+      "mempool_id": 166
+    },
+    {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "mempool",
+      "pattern": "/Est3lar/",
+      "mempool_id": 167
+    },
+    {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "mempool",
+      "pattern": "EST3LAR",
+      "mempool_id": 167
+    },
+    {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "mempool",
+      "pattern": "Est3lar",
+      "mempool_id": 167
+    },
+    {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "mempool",
+      "pattern": "est3lar",
+      "mempool_id": 167
+    },
+    {
+      "name": "Braiins Solo",
+      "slug": "braiinssolo",
+      "link": "https://solo.braiins.com",
+      "source": "mempool",
+      "pattern": "/braiinssolo/",
+      "mempool_id": 168
+    },
+    {
+      "name": "SoloPool.com",
+      "slug": "solopoolcom",
+      "link": "https://solopool.com",
+      "source": "mempool",
+      "pattern": "/Mined @ SoloPool.Com/",
+      "mempool_id": 169
+    },
+    {
+      "name": "Noderunners",
+      "slug": "noderunners",
+      "link": "https://pool.noderunners.network",
+      "source": "mempool",
+      "pattern": "/Noderunners/",
+      "mempool_id": 170
+    },
+    {
+      "name": "DMND",
+      "slug": "dmnd",
+      "link": "https://www.dmnd.work/",
+      "source": "mempool",
+      "pattern": "/DMND/",
+      "mempool_id": 171
+    },
+    {
+      "name": "TrustPool",
+      "slug": "trustpool",
+      "link": "https://trustpool.cc",
+      "source": "mempool",
+      "pattern": "/trustpool/",
+      "mempool_id": 172
+    }
+  ],
+  "payout_addresses": {
+    "11wC5KcbgrWRBb43cwADdVrxgyF8mndVC": {
+      "name": "MiningCity",
+      "slug": "miningcity",
+      "link": "https://www.miningcity.com",
+      "source": "mempool"
+    },
+    "122pN8zvqTxJaA8fRY1PDBu4QYodqE5m2X": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool"
+    },
+    "125K2xfiBdae42gSKiCGwi85Frpy1vHmGj": {
+      "name": "UKRPool",
+      "slug": "ukrpool",
+      "link": "https://ukrpool.com",
+      "source": "bitcoin-data"
+    },
+    "125m2H43pwKpSZjLhMQHneuTwTJN5qRyYu": {
+      "name": "SpiderPool",
+      "slug": "spiderpool",
+      "link": "https://www.spiderpool.com",
+      "source": "mempool"
+    },
+    "12KKDt4Mj7N5UAkQMN7LtPZMayenXHa8KL": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "mempool"
+    },
+    "12QVFmJH2b4455YUHkMpEnWLeRY3eJ4Jb5": {
+      "name": "AAO Pool",
+      "slug": "aaopool",
+      "link": "https://btc.tmspool.top",
+      "source": "mempool"
+    },
+    "12Taz8FFXQ3E2AGn3ZW1SZM5bLnYGX4xR6": {
+      "name": "Tangpool",
+      "slug": "tangpool",
+      "link": "https://www.tangpool.com",
+      "source": "mempool"
+    },
+    "12cKiMNhCtBhZRUBCnYXo8A4WQzMUtYjmR": {
+      "name": "Sigmapool.com",
+      "slug": "sigmapoolcom",
+      "link": "https://sigmapool.com",
+      "source": "mempool"
+    },
+    "12dRugNcdxK39288NjcDV4GX7rMsKCGn6B": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "12znnESiJ3bgCLftwwrg9wzQKN8fJtoBDa": {
+      "name": "shawnp0wers",
+      "slug": "shawnp0wers",
+      "link": "https://www.brainofshawn.com",
+      "source": "mempool"
+    },
+    "13Sd8Y7nUao3z4bJFkZvCRXpFqHvLy49YY": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "13hQVEstgo4iPQZv9C7VELnLWF7UWtF4Q3": {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "mempool"
+    },
+    "13vWXwzNF5Ef9SUXNTdr7de7MqiV4G1gnL": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool"
+    },
+    "147SwRQdpCfj5p8PnfsXV2SsVVpVcz3aPq": {
+      "name": "1THash",
+      "slug": "1thash",
+      "link": "https://www.1thash.top",
+      "source": "mempool"
+    },
+    "14M1pQ5KKeqmDrmqKyZEnaxAGJfBPrfWvQ": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "14R2r9FkyDmyxGB9xUVwVLdgsX9YfdVamk": {
+      "name": "BitcoinRussia",
+      "slug": "bitcoinrussia",
+      "link": "https://bitcoin-russia.ru",
+      "source": "mempool"
+    },
+    "14VkxDwSAUWrzYTxV49HnYhKLWTJ3pCoUS": {
+      "name": "WhitePool",
+      "slug": "whitepool",
+      "link": "https://whitebit.com/mining-pool",
+      "source": "mempool"
+    },
+    "14hLEtxozmmih6Gg5xrGZLfx51bEMj21NW": {
+      "name": "Titan",
+      "slug": "titan",
+      "link": "https://titan.io",
+      "source": "mempool"
+    },
+    "14sA8jqYQgMRQV9zUtGFvpeMEw7YDn77SK": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool"
+    },
+    "14yfxkcpHnju97pecpM7fjuTkVdtbkcfE6": {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "mempool"
+    },
+    "151T7r1MhizzJV6dskzzUkUdr7V8JxV2Dx": {
+      "name": "myBTCcoin Pool",
+      "slug": "mybtccoinpool",
+      "link": "https://mybtccoin.com",
+      "source": "mempool"
+    },
+    "152f1muMCNa7goXYhYAQC61hxEgGacmncB": {
+      "name": "BTCC",
+      "slug": "btcc",
+      "link": "https://pool.btcc.com",
+      "source": "mempool"
+    },
+    "155fzsEBHy9Ri2bMQ8uuuR3tv1YzcDywd4": {
+      "name": "BitClub",
+      "slug": "bitclub",
+      "link": "https://bitclubpool.com",
+      "source": "mempool"
+    },
+    "15MdAHnkxt9TMC2Rj595hsg8Hnv693pPBB": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool"
+    },
+    "15MxzsutVroEE9XiDckLxUHTCDAEZgPZJi": {
+      "name": "BTCDig",
+      "slug": "btcdig",
+      "link": "https://btcdig.com",
+      "source": "mempool"
+    },
+    "15kiNKfDWsq7UsPg87UwxA8rVvWAjzRkYS": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "15rQXUSBQRubShPpiJfDLxmwS8ze2RUm4z": {
+      "name": "21 Inc.",
+      "slug": "21inc",
+      "link": "https://21.co",
+      "source": "mempool"
+    },
+    "15vgygQ7ZsWdvZpctmTZK4673QBHsos6Sh": {
+      "name": "1THash",
+      "slug": "1thash",
+      "link": "https://www.1thash.top",
+      "source": "mempool"
+    },
+    "15xcAZ2HfaSwYbCV6GGbasBSAekBRRC5Q2": {
+      "name": "OKMINER",
+      "slug": "okminer",
+      "link": "https://okminer.com",
+      "source": "mempool"
+    },
+    "15xiShqUqerfjFdyfgBH1K7Gwp6cbYmsTW": {
+      "name": "EclipseMC",
+      "slug": "eclipsemc",
+      "link": "https://eclipsemc.com",
+      "source": "mempool"
+    },
+    "165GCEAx81wce33FWEnPCRhdjcXCrBJdKn": {
+      "name": "BitcoinRussia",
+      "slug": "bitcoinrussia",
+      "link": "https://bitcoin-russia.ru",
+      "source": "mempool"
+    },
+    "167ApWWxUSFQmz2jdz9xop3oAKdLejvMML": {
+      "name": "BATPOOL",
+      "slug": "batpool",
+      "link": "https://www.batpool.com",
+      "source": "mempool"
+    },
+    "16GsNC3q6KgVXkUX7j7aPxSUdHrt1sN2yN": {
+      "name": "Eobot",
+      "slug": "eobot",
+      "link": "https://eobot.com",
+      "source": "mempool"
+    },
+    "16JHXJ7M2MubWNX9grnqbjUqJ5PHwcCWw2": {
+      "name": "OKKONG",
+      "slug": "okkong",
+      "link": "https://hash.okkong.com",
+      "source": "mempool"
+    },
+    "16MdTdqmXusauybtXTmFEW4GNFPPgGxQYE": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "16cv7wyeG6RRqhvJpY21CnsjxuKj2gAoK2": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool"
+    },
+    "16jnC5hVyjk4gE6BJtLqkkyfZHqXCB5PBu": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "bitcoin-data"
+    },
+    "16kUc5B48qnASbxeZTisCqTNx6G3DPXuKn": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "16moWjUJVRnDQKqhoCdcszfJg9wzBdoTHw": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool"
+    },
+    "17JJ3oZyF4ShQMGukDjpMWhmooCjEvoVVB": {
+      "name": "MegaBigPower",
+      "slug": "megabigpower",
+      "link": "https://megabigpower.com",
+      "source": "bitcoin-data"
+    },
+    "17gVZssumiJqYMCHozHKXGyaAvyu6NCX6V": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "17judvK4AC2M6KhaBbAEGw8CTKc9Pg8wup": {
+      "name": "HotPool",
+      "slug": "hotpool",
+      "link": "https://hotpool.co",
+      "source": "mempool"
+    },
+    "17kkmDx8eSwj2JTTULb3HkJhCmexfysExz": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool"
+    },
+    "17tUZLvy3X2557JGhceXRiij2TNYuhRr4r": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool"
+    },
+    "18EPLvrs2UE11kWBB3ABS7Crwj5tTBYPoa": {
+      "name": "GoGreenLight",
+      "slug": "gogreenlight",
+      "link": "https://www.gogreenlight.se",
+      "source": "mempool"
+    },
+    "18HEMWFXM9UGPVZHUMdBPD3CMFWYn2NPRX": {
+      "name": "shawnp0wers",
+      "slug": "shawnp0wers",
+      "link": "https://www.brainofshawn.com",
+      "source": "mempool"
+    },
+    "18M9o2mXNjNR96yKe7eyY6pfP6Nx4Nso3d": {
+      "name": "EclipseMC",
+      "slug": "eclipsemc",
+      "link": "https://eclipsemc.com",
+      "source": "mempool"
+    },
+    "18Zcyxqna6h7Z7bRjhKvGpr8HSfieQWXqj": {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "mempool"
+    },
+    "18cBEMRxXHqzWWCxZNtU91F5sbUNKhL5PX": {
+      "name": "ViaBTC",
+      "slug": "viabtc",
+      "link": "https://www.viabtc.com",
+      "source": "supplement",
+      "cite": "btc.com known-pools pools.json, commit deb3ee6 (2016-06-13 'add viabtc.com'); removed in 9c09437 (2020-07-31). Both commits are in the shared history of mempool/mining-pools and bitcoin-data/mining-pools. Chain check (bdl-060): 36,392 blocks tagged /ViaBTC/ pay this script, through height 840,285."
+    },
+    "18hvMLisvfc58PvA5rHH7NsLN9CV5ddB2x": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "supplement"
+    },
+    "18ikmzPqk721ZNvWhDos1UL4H29w352Kj5": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "18xf3MQvdVzKhyRvog8Q5P5THWvSjJUkzf": {
+      "name": "MegaBigPower",
+      "slug": "megabigpower",
+      "link": "https://megabigpower.com",
+      "source": "bitcoin-data"
+    },
+    "18zRehBcA2YkYvsC7dfQiFJNyjmWvXsvon": {
+      "name": "Bitsolo",
+      "slug": "bitsolo",
+      "link": "https://bitsolo.net",
+      "source": "mempool"
+    },
+    "197miJmttpCt2ubVs6DDtGBYFDroxHmvVB": {
+      "name": "Patels",
+      "slug": "patels",
+      "link": "https://patelsminingpool.com",
+      "source": "mempool"
+    },
+    "199EDJoCpqV672qESEkfFgEqNT1iR2gj3t": {
+      "name": "58COIN",
+      "slug": "58coin",
+      "link": "https://www.58coin.com",
+      "source": "mempool"
+    },
+    "19PkHafEN18mquJ9ChwZt5YEFoCdPP5vYB": {
+      "name": "BitMinter",
+      "slug": "bitminter",
+      "link": "https://bitminter.com",
+      "source": "mempool"
+    },
+    "19RE4mz2UbDxDVougc6GGdoT4x5yXxwFq2": {
+      "name": "Patels",
+      "slug": "patels",
+      "link": "https://patelsminingpool.com",
+      "source": "mempool"
+    },
+    "19qa95rTbDziNCS9EexUbh2hVY4viUU9tt": {
+      "name": "HAOZHUZHU",
+      "slug": "haozhuzhu",
+      "link": "https://haozhuzhu.com",
+      "source": "mempool"
+    },
+    "1A32KFEX7JNPmU1PVjrtiXRrTQcesT3Nf1": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool"
+    },
+    "1ACAgPuFFidYzPMXbiKptSrwT74Dg8hq2v": {
+      "name": "DPOOL",
+      "slug": "dpool",
+      "link": "https://www.dpool.top",
+      "source": "mempool"
+    },
+    "1AJQ3jXhUF8WiisEcuVd8Xmfq4QJ7n1SdL": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1ALA5v7h49QT7WYLcRsxcXqXUqEqaWmkvw": {
+      "name": "CloudHashing",
+      "slug": "cloudhashing",
+      "link": "https://cloudhashing.com",
+      "source": "mempool"
+    },
+    "1AM2fYfpY3ZeMeCKXmN66haoWxvB89pJUx": {
+      "name": "DPOOL",
+      "slug": "dpool",
+      "link": "https://www.dpool.top",
+      "source": "bitcoin-data"
+    },
+    "1AZ6BkCo4zgTuuLpRStJH8iNsehXTMp456": {
+      "name": "BitcoinIndia",
+      "slug": "bitcoinindia",
+      "link": "https://pool.bitcoin-india.org",
+      "source": "mempool"
+    },
+    "1AajKXkaq2DsnDmP8ZPTrE5gH1HFo1x3AU": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool"
+    },
+    "1AcAj9p6zJn4xLXdvmdiuPCtY7YkBPTAJo": {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "mempool"
+    },
+    "1AePMyovoijxvHuKhTqWvpaAkRCF4QswC6": {
+      "name": "Tricky's BTC Pool",
+      "slug": "trickysbtcpool",
+      "link": "https://pool.wemine.uk",
+      "source": "mempool"
+    },
+    "1AfPSq5ZbqBaxU5QAayLQJMcXV8HZt92eq": {
+      "name": "Mining-Dutch",
+      "slug": "miningdutch",
+      "link": "https://www.mining-dutch.nl/",
+      "source": "mempool"
+    },
+    "1Afcpc2FpPnREU6i52K3cicmHdvYRAH9Wo": {
+      "name": "CanoePool",
+      "slug": "canoepool",
+      "link": "https://www.canoepool.com",
+      "source": "mempool"
+    },
+    "1ApE99VM5RJzMRRtwd2JMgmkGabtJqoMEz": {
+      "name": "MiningKings",
+      "slug": "miningkings",
+      "link": "https://miningkings.com",
+      "source": "mempool"
+    },
+    "1AqTMY7kmHZxBuLUR5wJjPFUvqGs23sesr": {
+      "name": "Braiins Pool",
+      "slug": "braiinspool",
+      "link": "https://braiins.com/pool",
+      "source": "mempool"
+    },
+    "1ArTPjj6pV3aNRhLPjJVPYoxB98VLBzUmb": {
+      "name": "KuCoin Pool",
+      "slug": "kucoinpool",
+      "link": "https://www.kucoin.com/mining-pool",
+      "source": "mempool"
+    },
+    "1AsEJU4ht5wR7BzV6xsNQpwi5qRx4qH1ac": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1B7ZBX2C39b26M9chHLURGSFTJA6DDQkZv": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1BDbsWi3Mrcjp1wdop3PWFNCNZtu4R7Hjy": {
+      "name": "EMCDPool",
+      "slug": "emcdpool",
+      "link": "https://pool.emcd.io",
+      "source": "mempool"
+    },
+    "1BGFwRzjCfRR7EvRHnzfHyFjGR8XiBDFKa": {
+      "name": "Pega Pool",
+      "slug": "pegapool",
+      "link": "https://www.pega-pool.com",
+      "source": "mempool"
+    },
+    "1BM1sAcrfV6d4zPKytzziu4McLQDsFC2Qc": {
+      "name": "SpiderPool",
+      "slug": "spiderpool",
+      "link": "https://www.spiderpool.com",
+      "source": "mempool"
+    },
+    "1BRY8AD7vSNUEE75NjzfgiG18mWjGQSRuJ": {
+      "name": "UNOMP",
+      "slug": "unomp",
+      "link": "https://199.115.116.7:8925",
+      "source": "mempool"
+    },
+    "1BUhwvF9oo3qkaSjjPpWrUzQxXNjkHdMZF": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1BUiW44WuJ2jiJgXiyxJVFMN8bc1GLdXRk": {
+      "name": "TBDice",
+      "slug": "tbdice",
+      "link": "https://tbdice.org",
+      "source": "supplement"
+    },
+    "1BWW3pg5jb6rxebrNeo9TATarwJ1rthnoe": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1BX5YoLwvqzvVwSrdD4dC32vbouHQn2tuF": {
+      "name": "Cointerra",
+      "slug": "cointerra",
+      "link": "https://cointerra.com",
+      "source": "mempool"
+    },
+    "1Bf9sZvBHPFGVPX71WX2njhd1NXKv5y7v5": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool"
+    },
+    "1BwZeHJo7b7M2op7VDfYnsmcpXsUYEcVHm": {
+      "name": "BTC Nuggets",
+      "slug": "btcnuggets",
+      "link": "https://104.197.8.250",
+      "source": "mempool"
+    },
+    "1CBqo1w3hmm9SCmbu2Yg6Ls4uLfkUqZJsx": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1CK6KHY6MHgYvmRQ4PAafKYDrg1ejbH1cE": {
+      "name": "Braiins Pool",
+      "slug": "braiinspool",
+      "link": "https://braiins.com/pool",
+      "source": "mempool"
+    },
+    "1CNq2FAw6S5JfBiDkjkYJUVNQwjoeY4Zfi": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1CZHhV67Qos4xXb8uYqvAGjK8Wq52woPi5": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1Ca1KNQQo8akbrwTjjXuk8aikvC2pwodU2": {
+      "name": "BTCPool (unidentified)",
+      "slug": "btcpool(unidentified)",
+      "link": "https://github.com/0xB10C/known-mining-pools/issues/28",
+      "source": "bitcoin-data"
+    },
+    "1CdJi2xRTXJF6CEJqNHYyQDNEcM3X7fUhD": {
+      "name": "21 Inc.",
+      "slug": "21inc",
+      "link": "https://21.co",
+      "source": "mempool"
+    },
+    "1CjPR7Z5ZSyWk6WtXvSFgkptmpoi4UM9BC": {
+      "name": "GHash.IO",
+      "slug": "ghashio",
+      "link": "https://ghash.io",
+      "source": "mempool"
+    },
+    "1Cs5RT9SRk1hxsdzivAfkjesNmVVJqfqkw": {
+      "name": "EkanemBTC",
+      "slug": "ekanembtc",
+      "link": "https://ekanembtc.com",
+      "source": "mempool"
+    },
+    "1CyB8GJNEsNVXtPutB36nrDY3fMXBTzXSX": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1D4UZG4qo8bF1MuZHSEyBHRZaxT8inatXS": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1D9jw3QHNankXxtcGVihsDK7Z7THN6j7Pg": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1DDXyKUT6q3H9e5QXm2Gv6BNNWgztFG55g": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1DQaDTefKPjHz3beLuo8KHRZF9t2Sc6foP": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1DSh7vX6ed2cgTeKPwufV5i4hSi4pp373h": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool"
+    },
+    "1DXRoTT67mCbhdHHL1it4J1xsSZHHnFxYR": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1Dek9ArRHb9tyWb9gaaX8SWmkfi5V7U5Y6": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1DnPPFQPrfyNTiHPXhDFyqNnW9T62GEhB1": {
+      "name": "GDPool",
+      "slug": "gdpool",
+      "link": "",
+      "source": "mempool"
+    },
+    "1DyR7HPQWjM6Zrnk7SzHVY2GEpXRGNNH9o": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1E18BNyobcoiejcDYAz5SjbrzifNDEpM88": {
+      "name": "BCMonster",
+      "slug": "bcmonster",
+      "link": "https://www.bcmonster.com",
+      "source": "mempool"
+    },
+    "1E8CZo2S3CqWg1VZSJNFCTbtT8hZPuQ2kB": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool"
+    },
+    "1EMVSMe1VJUuqv7D7SFzctnVXk4KdjXATi": {
+      "name": "Ultimus Pool",
+      "slug": "ultimuspool",
+      "link": "https://www.ultimuspool.com",
+      "source": "mempool"
+    },
+    "1EepjXgvWUoRyNvuLSAxjiqZ1QqKGDANLW": {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "mempool"
+    },
+    "1EowSPumj9D9AMTpE64Jr7vT3PJDNopVcz": {
+      "name": "MiningKings",
+      "slug": "miningkings",
+      "link": "https://miningkings.com",
+      "source": "mempool"
+    },
+    "1F1xcRt8H8Wa623KqmkEontwAAVqDSAWCV": {
+      "name": "1Hash",
+      "slug": "1hash",
+      "link": "https://www.1hash.com",
+      "source": "mempool"
+    },
+    "1FFxkVijzvUPUeHgkFjBk2Qw8j3wQY2cDw": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "mempool"
+    },
+    "1FLH1SoLv4U68yUERhDiWzrJn5TggMqkaZ": {
+      "name": "Waterhole",
+      "slug": "waterhole",
+      "link": "https://btc.waterhole.io",
+      "source": "mempool"
+    },
+    "1FbBbv5oYqFKwiPm4CAqvAy8345n8AQ74b": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "supplement"
+    },
+    "1FdJkPdpXtK3t5utZHJAop3saLZWfPfgak": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1FeDtFhARLxjKUPPkQqEBL78tisenc9znS": {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "bitcoin-data"
+    },
+    "1FrHkVsW7csAYYaRbUUcrKSmv91hcQnsqQ": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1GBo1f2tzVx5jScV9kJXPUP9RjvYXuNzV7": {
+      "name": "Nexious",
+      "slug": "nexious",
+      "link": "https://nexious.com",
+      "source": "mempool"
+    },
+    "1GC6HxDvnchDdb5cGkFXsJMZBFRsKAXfwi": {
+      "name": "21 Inc.",
+      "slug": "21inc",
+      "link": "https://21.co",
+      "source": "mempool"
+    },
+    "1GEG1JR81jvUXs7TMAuo3SPBHZrpJijcjt": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1GNgwA8JfG7Kc8akJ8opdNWJUihqUztfPe": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool"
+    },
+    "1GP8eWArgpwRum76saJS4cZKCHWJHs9PQo": {
+      "name": "CanoePool",
+      "slug": "canoepool",
+      "link": "https://btc.canoepool.com",
+      "source": "mempool"
+    },
+    "1GRcX882sdBYCAWyG99iF2oz7j3nYzXhLM": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1GT2N4dCufvbnTKMbS61QrQPN4SexCAFiH": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1GaKSh2t396nfSg5Ku2J3Yn1vfVsXrGuH5": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1Gp7iCzDGMZiV55Kt8uKsux6VyoHe1aJaN": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1H3u6R813MHGYhmGW6v86EYYriawRtACYD": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1H6ckqNWikmVT3wpN3X1BQ6b156Xc9nT2L": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1HCAb2h89bUinm6QZrAPpfbk4ySBrT2V4w": {
+      "name": "Neopool",
+      "slug": "neopool",
+      "link": "https://neopool.com/",
+      "source": "supplement"
+    },
+    "1HTejfsPZQGi3afCMEZTn2xdmoNzp13n3F": {
+      "name": "Bitalo",
+      "slug": "bitalo",
+      "link": "https://bitalo.com/mining",
+      "source": "supplement"
+    },
+    "1Hk9gD8xMo2XBUhE73y5zXEM8xqgffTB5f": {
+      "name": "8baochi",
+      "slug": "8baochi",
+      "link": "https://8baochi.com",
+      "source": "mempool"
+    },
+    "1Hz96kJKF2HLPGY15JWLB5m9qGNxvt8tHJ": {
+      "name": "BTC.TOP",
+      "slug": "btctop",
+      "link": "https://btc.top",
+      "source": "mempool"
+    },
+    "1JBVrhSSDrZrRmm4RnoWouqgGGqJMvWHi8": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1JLRXD8rjRgQtTS9MvfQALfHgGWau9L9ky": {
+      "name": "BWPool",
+      "slug": "bwpool",
+      "link": "https://bwpool.net",
+      "source": "mempool"
+    },
+    "1JLc3JxvpdL1g5zoX8sKLP4BkJQiwnJftU": {
+      "name": "7pool",
+      "slug": "7pool",
+      "link": "https://7pool.com",
+      "source": "mempool"
+    },
+    "1JpKmtspBJQVXK67DJP64eBJcAPhDvJ9Er": {
+      "name": "RigPool",
+      "slug": "rigpool",
+      "link": "https://www.rigpool.com",
+      "source": "mempool"
+    },
+    "1JrYhdhP2jCY6JwuVzdk9jUwc4pctcSes7": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool"
+    },
+    "1JvXhnHCi6XqcanvrZJ5s2Qiv4tsmm2UMy": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool"
+    },
+    "1JwUDWVSbAY5NeCBJhxQk1E8AfETfZuPj4": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1K7znxRfkS8R1hcmyMvHDum1hAQreS4VQ4": {
+      "name": "MegaBigPower",
+      "slug": "megabigpower",
+      "link": "https://megabigpower.com",
+      "source": "mempool"
+    },
+    "1K8PNogxBZ6ts532DZnzxdbjgzJLjLdXqz": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1KFHE7w8BhaENAswwryaoccDb6qcT6DbYY": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "mempool"
+    },
+    "1KGG9kvV5zXiqyQAMfY32sGt9eFLMmgpgX": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "bitcoin-data"
+    },
+    "1KGbsDDAgJN2HDNBjmMHp9828qATo5B9c9": {
+      "name": "MiningKings",
+      "slug": "miningkings",
+      "link": "https://miningkings.com",
+      "source": "mempool"
+    },
+    "1KPQkehgYAqwiC6UCcbojM3mbGjURrQJF2": {
+      "name": "ConnectBTC",
+      "slug": "connectbtc",
+      "link": "https://www.connectbtc.com",
+      "source": "mempool"
+    },
+    "1KTNEBhQdj81UhDkJaoe3r8VtAsrnmpmnS": {
+      "name": "MegaBigPower",
+      "slug": "megabigpower",
+      "link": "https://megabigpower.com",
+      "source": "bitcoin-data"
+    },
+    "1KmgBTL7cFmFFYTD7HcdkMcZXRcTkh2WwS": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1KsFhYKLs8qb1GHqrPxHoywNQpet2CtP9t": {
+      "name": "Bixin",
+      "slug": "bixin",
+      "link": "https://haopool.com",
+      "source": "mempool"
+    },
+    "1LTGvTjDxiy5S9YcKEE9Lb7xSpZcPSqinw": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1LXWA3EEEwPixQcyFWXKX2hWHpkDoLknZW": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1Ld6okoaLNDbSnougAyQTrchxRn9ELnTJg": {
+      "name": "Phoenix",
+      "slug": "phoenix",
+      "link": "https://phoenixpool.com",
+      "source": "supplement"
+    },
+    "1LsFmhnne74EmU4q4aobfxfrWY4wfMVd8w": {
+      "name": "Tiger Pool",
+      "slug": "tiger",
+      "link": "",
+      "source": "mempool"
+    },
+    "1M1Xw2rczxkF3p3wiNHaTmxvbpZZ7M6vaa": {
+      "name": "1M1X",
+      "slug": "1m1x",
+      "link": "",
+      "source": "mempool"
+    },
+    "1MFsp2txCPwMMBJjNNeKaduGGs8Wi1Ce7X": {
+      "name": "A-XBT",
+      "slug": "axbt",
+      "link": "https://www.a-xbt.com",
+      "source": "mempool"
+    },
+    "1MPxhNkSzeTNTHSZAibMaS8HS1esmUL1ne": {
+      "name": "Eobot",
+      "slug": "eobot",
+      "link": "https://eobot.com",
+      "source": "mempool"
+    },
+    "1MeffGLauEj2CZ18hRQqUauTXb9JAuLbGw": {
+      "name": "Multipool",
+      "slug": "multipool",
+      "link": "https://www.multipool.us",
+      "source": "mempool"
+    },
+    "1MiQrT5sEKTUGNMbd9WS3yPPkSjWdpYA2r": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1MimPd6LrPKGftPRHWdfk8S3KYBfN4ELnD": {
+      "name": "digitalBTC",
+      "slug": "digitalbtc",
+      "link": "https://digitalbtc.com",
+      "source": "mempool"
+    },
+    "1MkCDCzHpBsYQivp8MxjY5AkTGG1f2baoe": {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://mining.luxor.tech",
+      "source": "mempool"
+    },
+    "1MoYfV4U61wqTPTHCyedzFmvf2o3uys2Ua": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1MvYASoHjqynMaMnP7SBmenyEWiLsTqoU6": {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "mempool"
+    },
+    "1NS4gbx1G2D5rc9PnvVsPys12nKxGiQg72": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1NY15MK947MLzmPUa2gL7UgyR8prLh2xfu": {
+      "name": "digitalX Mintsy",
+      "slug": "digitalxmintsy",
+      "link": "https://www.mintsy.co",
+      "source": "mempool"
+    },
+    "1Nd99aNgYWpKkqcqSMgWtdtVDadewAS5F7": {
+      "name": "BitFury",
+      "slug": "bitfury",
+      "link": "https://bitfury.com",
+      "source": "bitcoin-data"
+    },
+    "1Nh7uHdvY6fNwtQtM1G5EZAFPLC33B59rB": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1Nsvmnv8VcTMD643xMYAo35Aco3XA5YPpe": {
+      "name": "Polmine",
+      "slug": "polmine",
+      "link": "https://polmine.pl",
+      "source": "mempool"
+    },
+    "1P4B6rx1js8TaEDXvZvtrkiEb9XrJgMQ19": {
+      "name": "Telco 214",
+      "slug": "telco214",
+      "link": "https://www.telco214.com",
+      "source": "mempool"
+    },
+    "1PmRrdp1YSkp1LxPyCfcmBHDEipG5X4eJB": {
+      "name": "BTC Pool Party",
+      "slug": "btcpoolparty",
+      "link": "https://btcpoolparty.com",
+      "source": "supplement"
+    },
+    "1PtT8a79X2CbFSqwX2nCZjrvqaGRgfLxbz": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "bitcoin-data"
+    },
+    "1PuJjnF476W3zXfVYmJfGnouzFDAXakkL4": {
+      "name": "ViaBTC",
+      "slug": "viabtc",
+      "link": "https://viabtc.com",
+      "source": "bitcoin-data"
+    },
+    "1PzVut5X6Nx7Mv4JHHKPtVM9Jr9LJ4Rbry": {
+      "name": "BlockFills",
+      "slug": "blockfills",
+      "link": "https://www.blockfills.com/mining",
+      "source": "mempool"
+    },
+    "1Pzf7qT7bBGouvnjRvtRD8VhTyqjX1NrJT": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "1QEiAhdHdMhBgVbDM7zUXWGkNhgEEJ6uLd": {
+      "name": "ArkPool",
+      "slug": "arkpool",
+      "link": "https://www.arkpool.com",
+      "source": "mempool"
+    },
+    "1Sjj2cPC3rTWcSTEYDeu2f3BavLosog4T": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1WizkidqARMLvjGUpfDQFRcEbnHpL55kK": {
+      "name": "wk057",
+      "slug": "wk057",
+      "link": "",
+      "source": "supplement"
+    },
+    "1ZULUPooLEQfkrTgynLV4uHyMgQYx71ip": {
+      "name": "Zulu Pool",
+      "slug": "zulupool",
+      "link": "https://beta.zulupool.com/",
+      "source": "supplement"
+    },
+    "1jKSjMLnDNup6NPgCjveeP9tUn4YpT94Y": {
+      "name": "BTCMP",
+      "slug": "btcmp",
+      "link": "https://www.btcmp.com",
+      "source": "mempool"
+    },
+    "1jLVpwtNMfXWaHY4eiLDmGuBxokYLgv1X": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "mempool"
+    },
+    "1qtKetXKgqa7j1KrB19HbvfRiNUncmakk": {
+      "name": "transactioncoinmining",
+      "slug": "transactioncoinmining",
+      "link": "https://sha256.transactioncoinmining.com",
+      "source": "mempool"
+    },
+    "1wizSAYSbuyXbt9d8JV8ytm5acqq2TorC": {
+      "name": "wiz",
+      "slug": "wiz",
+      "link": "https://wiz.biz/",
+      "source": "supplement"
+    },
+    "32BfKjhByDSxx3BM5vUkQ3NQq9csZR6nt6": {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://mining.luxor.tech",
+      "source": "mempool"
+    },
+    "32P5KVSbZYAkVmSHxDd2oBXaSk372rbV7L": {
+      "name": "Terra Pool",
+      "slug": "terrapool",
+      "link": "https://terrapool.io",
+      "source": "mempool"
+    },
+    "32i1m6gNcSHwiPX9nfTNXVjme9j5DU8y5g": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://marapool.com",
+      "source": "mempool"
+    },
+    "33SAB6pzbhEGPbfY6NVgRDV7jVfspZ3A3Z": {
+      "name": "Carbon Negative",
+      "slug": "carbonnegative",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/48",
+      "source": "mempool"
+    },
+    "33TbzA5AMiTKUCmeVEdsnTj3GiVXuavCAH": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "bitcoin-data"
+    },
+    "34Jpa4Eu3ApoPVUKNTN2WeuXVVq1jzxgPi": {
+      "name": "Lubian.com",
+      "slug": "lubiancom",
+      "link": "https://www.lubian.com",
+      "source": "mempool"
+    },
+    "34qGNFx6uQv6SzjYPbYVWtjvuy5DSGugt8": {
+      "name": "Est3lar",
+      "slug": "est3lar",
+      "link": "https://est3lar.io",
+      "source": "supplement"
+    },
+    "34qkc2iac6RsyxZVfyE2S5U5WcRsbg2dpK": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool"
+    },
+    "3554kSaWNnP3B49Xyybert7gmxq2YSnfnx": {
+      "name": "RedRock Pool",
+      "slug": "redrockpool",
+      "link": "https://redrock.pro/",
+      "source": "supplement"
+    },
+    "35qGBQsRQb8CSUzcSWktMykeA6zm5iCEJJ": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "bitcoin-data"
+    },
+    "35y82tEPDa2wm6tzkEacMG8GPPW7zbMj83": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "mempool"
+    },
+    "36cWgjEtxQSFgbHTJDw5AB96ZX7fJk1URd": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://pool.btc.com",
+      "source": "bitcoin-data"
+    },
+    "36n452uGq1x4mK7bfyZR8wgE47AnBb2pzi": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool"
+    },
+    "36r3YqAXWpyqNcczjCBdHrYZ3m8X56WDzx": {
+      "name": "MaxiPool",
+      "slug": "maxipool",
+      "link": "https://maxipool.org/",
+      "source": "mempool"
+    },
+    "37cGvBD4qufoZQHopGS7XstxRUzx5cNuy1": {
+      "name": "Phoenix",
+      "slug": "phoenix",
+      "link": "https://phoenixpool.com",
+      "source": "supplement"
+    },
+    "37dvwZZoT3D7RXpTCpN2yKzMmNs2i2Fd1n": {
+      "name": "OCEAN",
+      "slug": "oceanxyz",
+      "link": "https://ocean.xyz/",
+      "source": "supplement"
+    },
+    "38u1srayb1oybVB43UWKBJsrwJbdHGtPx2": {
+      "name": "SpiderPool",
+      "slug": "spiderpool",
+      "link": "https://www.spiderpool.com",
+      "source": "mempool"
+    },
+    "39C7fxSzEACPjM78Z7xdPxhf7mKxJwvfMJ": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "bitcoin-data"
+    },
+    "39bitUyBcUu3y3hRTtYprKbTp712t4ZWqK": {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://mining.luxor.tech",
+      "source": "mempool"
+    },
+    "39m5Wvn9ZqyhYmCYpsyHuGMt5YYw4Vmh1Z": {
+      "name": "BytePool",
+      "slug": "bytepool",
+      "link": "https://www.bytepool.com",
+      "source": "mempool"
+    },
+    "3A2dwyVPbZc41vvmJVYxYsrkvNKnz2B4wN": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "bitcoin-data"
+    },
+    "3AvXzTUat4p6Qf6ZLnRNvB3mDLjp3fNmjJ": {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "supplement"
+    },
+    "3Awm3FNpmwrbvAFVThRUFqgpbVuqWisni9": {
+      "name": "SecPool",
+      "slug": "secpool",
+      "link": "https://www.secpool.com",
+      "source": "mempool"
+    },
+    "3Bmb9Jig8A5kHdDSxvDZ6eryj3AXd3swuJ": {
+      "name": "NovaBlock",
+      "slug": "novablock",
+      "link": "https://novablock.com",
+      "source": "mempool"
+    },
+    "3C9sAKXrBVpJVe3b738yik4LPHpPmceBgd": {
+      "name": "Ultimus Pool",
+      "slug": "ultimuspool",
+      "link": "https://www.ultimuspool.com",
+      "source": "mempool"
+    },
+    "3CLigLYNkrtoNgNcUwTaKoUSHCwr9W851W": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "mempool"
+    },
+    "3D72db1KMCnj7FL7MBsmxTw81z2bVu4UN5": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://www.mara.com/",
+      "source": "bitcoin-data"
+    },
+    "3DXfeMBimuvN3TWnQXDhr47P8M8yxMy9Pd": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "bitcoin-data"
+    },
+    "3EhLZarJUNSfV6TWMZY1Nh5mi3FMsdHa5U": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool"
+    },
+    "3FaYVQF6wCMUB9NCeRe4tUp1zZx8qqM7H1": {
+      "name": "AntPool",
+      "slug": "antpool",
+      "link": "https://www.antpool.com",
+      "source": "supplement"
+    },
+    "3G7jcEELKh38L6kaSV8K35pTqsh5bgZW2D": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool"
+    },
+    "3GdjWJdkJhtkxRZ3Ns1LstaoHNMBW8XsvU": {
+      "name": "Mining Squared",
+      "slug": "miningsquared",
+      "link": "https://pool.bsquared.network/",
+      "source": "mempool"
+    },
+    "3GvEGtnvgeBJ3p3EpdZhvUkxY4pDARkbjd": {
+      "name": "Bitfarms",
+      "slug": "bitfarms",
+      "link": "https://www.bitfarms.io",
+      "source": "mempool"
+    },
+    "3HuobiNg2wHjdPU2mQczL9on8WF7hZmaGd": {
+      "name": "Huobi Pool",
+      "slug": "huobipool",
+      "link": "https://www.hpt.com",
+      "source": "mempool"
+    },
+    "3JP3zF7LoeoAotqkNGdvX5szUyNPwd937d": {
+      "name": "BitFuFuPool",
+      "slug": "bitfufupool",
+      "link": "https://www.bitfufu.com/pool",
+      "source": "mempool"
+    },
+    "3JQSigWTCHyBLRD979JWgEtWP5YiiFwcQB": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool"
+    },
+    "3KJrsjfg1dD6CrsTeHdHVH3KqMpvL2XWQn": {
+      "name": "Poolin",
+      "slug": "poolin",
+      "link": "https://www.poolin.com",
+      "source": "mempool"
+    },
+    "3KZDwmJHB6QJ13QPXHaW7SS3yTESFPZoxb": {
+      "name": "Carbon Negative",
+      "slug": "carbonnegative",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/48",
+      "source": "mempool"
+    },
+    "3L8Ck6bm3sve1vJGKo6Ht2k167YKSKi8TZ": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool"
+    },
+    "3LC8dDKyBsrWPfzhXyt7aAyjXxGYkfDdHu": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://www.mara.com/",
+      "source": "bitcoin-data"
+    },
+    "3NA8hsjfdgVkmmVS9moHmkZsVCoLxUkvvv": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool"
+    },
+    "3P8sR3K8wAk3bom7tqpr5VrzCz9TVYNTQd": {
+      "name": "CKPool",
+      "slug": "ckpool",
+      "link": "https://ckpool.org",
+      "source": "bitcoin-data"
+    },
+    "3QLeXx1J9Tp3TBnQyHrhVxne9KqkAS9JSR": {
+      "name": "CN/TT",
+      "slug": "cntt",
+      "link": "",
+      "source": "bitcoin-data"
+    },
+    "3QYvfQoG9Gs9Vfvbpw6947muSqhoGagvF6": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "mempool"
+    },
+    "3Qqp7LwxmSjPwRaKkDToysJsM3xA4ThqFk": {
+      "name": "Terra Pool",
+      "slug": "terrapool",
+      "link": "https://terrapool.io",
+      "source": "mempool"
+    },
+    "bc1p8k4v4xuz55dv49svzjg43qjxq2whur7ync9tm0xgl5t4wjl9ca9snxgmlt": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "supplement"
+    },
+    "bc1q0a5zgnc08lhw23ddy7p34kkqwvkhhwn0u0nsnc": {
+      "name": "UUID Miner",
+      "slug": "uuidminer",
+      "link": "",
+      "source": "supplement",
+      "cite": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    },
+    "bc1q2zcenaujmmdv8sqgf723cug4vjnphkvvf8zpst": {
+      "name": "Phoenix",
+      "slug": "phoenix",
+      "link": "https://phoenixpool.com",
+      "source": "supplement"
+    },
+    "bc1q39dled8an7enuxtmjql3pk7ny8kzvsxhd924sl": {
+      "name": "Terra Pool",
+      "slug": "terrapool",
+      "link": "https://terrapool.io",
+      "source": "supplement"
+    },
+    "bc1q4k98v8y3sg8e7r3nfr0kmfufcf7mplyjq7utu6": {
+      "name": "UUID Miner",
+      "slug": "uuidminer",
+      "link": "",
+      "source": "supplement",
+      "cite": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    },
+    "bc1q75t4wewkmf3l9qg097zvtlh05v5pdz6699kv8k": {
+      "name": "Innopolis Tech",
+      "slug": "innopolistech",
+      "link": "https://innopolis.tech/",
+      "source": "mempool"
+    },
+    "bc1q7wedv4zdu5smt3shljpu5mgns48jn299mukymc": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "bitcoin-data"
+    },
+    "bc1q8ej2g5uxdsg0jwl0mpl606qfjxgkyv3p29yf37": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "supplement"
+    },
+    "bc1qf274x7penhcd8hsv3jcmwa5xxzjl2a6pa9pxwm": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "mempool"
+    },
+    "bc1qjl8uwezzlech723lpnyuza0h2cdkvxvh54v3dn": {
+      "name": "CloverPool",
+      "slug": "cloverpool",
+      "link": "https://cloverpool.com",
+      "source": "mempool"
+    },
+    "bc1qnnl503n04cqacpwvhr89qr70metxr79ht3n380": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "supplement"
+    },
+    "bc1qreaftg3lr53nv84dnxhcvchmswevzlp9tdj2jd": {
+      "name": "SoloPool.com",
+      "slug": "solopoolcom",
+      "link": "https://solopool.com",
+      "source": "supplement"
+    },
+    "bc1qrm09asqsxh2l7pjxjlltm53tx689dp2amzupzq": {
+      "name": "CleanIncentive",
+      "slug": "cleanincentive",
+      "link": "cleanincentive.com",
+      "source": "bitcoin-data"
+    },
+    "bc1qru8mtv3e3u7ms6ecjmwgeakdakclemvhnw00q9": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "supplement"
+    },
+    "bc1qtm7ye0wm085hhv88japwkalmwkt3amec5z9c7a3unv05tfg6y2pstr3xfz": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "supplement"
+    },
+    "bc1qvfzssz36y4gxcg9gh234rzem9k0vrdlx4kq5sg": {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://nicehash.com",
+      "source": "bitcoin-data"
+    },
+    "bc1qvpstwkk28wpcrnuej0uf7af9u3lvns4epfdysh": {
+      "name": "UUID Miner",
+      "slug": "uuidminer",
+      "link": "",
+      "source": "supplement",
+      "cite": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    },
+    "bc1qwlrsvgtn99rqp3fgaxq6f6jkgms80rnej0a8tc": {
+      "name": "Rawpool",
+      "slug": "rawpool",
+      "link": "https://www.rawpool.com",
+      "source": "mempool"
+    },
+    "bc1qwzrryqr3ja8w7hnja2spmkgfdcgvqwp5swz4af4ngsjecfz0w0pqud7k38": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "bitcoin-data"
+    },
+    "bc1qx9t2l3pyny2spqpqlye8svce70nppwtaxwdrp4": {
+      "name": "Binance Pool",
+      "slug": "binancepool",
+      "link": "https://pool.binance.com",
+      "source": "mempool"
+    },
+    "bc1qxhmdufsvnuaaaer4ynz88fspdsxq2h9e9cetdj": {
+      "name": "Foundry USA",
+      "slug": "foundryusa",
+      "link": "https://foundrydigital.com",
+      "source": "supplement"
+    },
+    "mjP97q5BWtdpdsJLkEJvQWgLe9zw4MMVU6": {
+      "name": "mononaut",
+      "slug": "mononaut",
+      "link": "https://twitter.com/mononautical",
+      "source": "supplement"
+    },
+    "tb1q548z58kqvwyjqwy8vc2ntmg33d7s2wyfv7ukq4": {
+      "name": "wiz",
+      "slug": "wiz",
+      "link": "https://wiz.biz/",
+      "source": "supplement"
+    },
+    "tb1qdyy39724wqnqqqduv6zxsf56s2ec9lgypxs59h": {
+      "name": "nymkappa",
+      "slug": "nymkappa",
+      "link": "https://github.com/nymkappa",
+      "source": "supplement"
+    },
+    "tb1qg8zlznrvns9u46muxamxjh7sa8wry3vutzaujm": {
+      "name": "rijndael",
+      "slug": "rijndael",
+      "link": "https://twitter.com/rot13maxi",
+      "source": "supplement"
+    },
+    "tb1qmf7xdqc5nvzhturuzc46qtq5kywdf3p76cpq53": {
+      "name": "emzy",
+      "slug": "emzy",
+      "link": "https://twitter.com/emzy",
+      "source": "supplement"
+    },
+    "tb1qtcruplnz89xw5f86kw8sj7x9r23d5yffrysx2p": {
+      "name": "DrDetroit",
+      "slug": "drdetroit",
+      "link": "https://x.com/bankhatin",
+      "source": "supplement"
+    },
+    "tb1qtfqp4g7n7wc3sr6c2cuzsq62px4pfsxgsv2krx": {
+      "name": "knorrium",
+      "slug": "knorrium",
+      "link": "https://twitter.com/knorrium",
+      "source": "supplement"
+    }
+  },
+  "slug_aliases": {
+    "slushpool": "braiinspool",
+    "ocean": "oceanxyz",
+    "carbonnegative(unidentified)": "carbonnegative",
+    "btccom": "cloverpool",
+    "bitfufu": "bitfufupool",
+    "canoe": "canoepool",
+    "exx&bw": "exxbw",
+    "tricky'sbtcpool": "trickysbtcpool",
+    "tigerpool": "tiger",
+    "cn/tt": "cntt"
+  },
+  "generic_tags": [
+    "ckpool",
+    "BTCPool"
+  ],
+  "generic_slugs": [
+    "btcpool(unidentified)"
+  ],
+  "payout_to_miners_slugs": [
+    "braiinssolo",
+    "ckpool",
+    "eligius",
+    "futurebitapollosolo",
+    "letsmineit",
+    "noderunners",
+    "oceanxyz",
+    "publicpool",
+    "solock",
+    "solopoolcom"
+  ],
+  "sub_pools": [
+    {
+      "slug": "trustpool",
+      "hosts": [
+        "viabtc"
+      ],
+      "evidence": "2,455 blocks 616,983-975,585 (2020-02-11 to 2026-11-12): 2,247 read '/ViaBTC/Trustpool/', 208 read '/trustpool/' only; all pay ViaBTC's addresses 18cBEMRx... (1,094) and 1PuJjnF4... (1,361), which ViaBTC's own tagged blocks paid 19,993 and 14,832 times in the same periods.",
+      "source": "mempool/mining-pools d2ddbfa id 172 'TrustPool' (https://trustpool.cc); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TrustPool runs on ViaBTC: its blocks read '/ViaBTC/Trustpool/' and are paid to ViaBTC, so they count toward ViaBTC in concentration figures."
+    },
+    {
+      "slug": "bitdeer",
+      "hosts": [
+        "cloverpool"
+      ],
+      "evidence": "823 blocks 653,668-697,491 (2020-10-21 to 2021-08-25) read '<region>/Bitdeer/' (us, bj, eu: the region-server format of BTC.com's own coinbase text) and pay BTC.com's addresses bc1qjl8u... (254) and 1Bf9sZ... (569), which BTC.com's own tagged blocks paid 1,565 and 1,732 times in the same periods.",
+      "source": "bitcoin-data/mining-pools 0158b59 'Bitdeer' (https://www.bitdeer.com); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "Bitdeer's hashrate mined on BTC.com (now CloverPool) in 2020-21: the blocks read 'us/Bitdeer/' and are paid to BTC.com."
+    },
+    {
+      "slug": "emcdpool",
+      "hosts": [
+        "f2pool",
+        "huobipool"
+      ],
+      "evidence": "167 blocks 577,335-627,443 (2019-05-23 to 2020-04-24) read 'Mined by emcd' (F2Pool's 'Mined by <account>' format) and pay F2Pool's 1KFHE7...; 176 blocks 656,729-684,820 (2020-11-13 to 2021-05-24) read '<region>/one_more_mcd/' and pay Huobi's 18Zcyx... and 1EepjX.... The hosts' own tagged blocks paid the same addresses 8,280, 1,595 and 629 times in the same periods. EMCD's own address is paid from 2021 (309 blocks).",
+      "source": "mempool/mining-pools d2ddbfa id 110 'EMCDPool' (https://pool.emcd.io); bitcoin-data/mining-pools 0158b59 'EMCDPool'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "Before EMCD paid its own blocks (2021), its hashrate mined on F2Pool (2019-20, 'Mined by emcd') and Huobi Pool (2020-21, '/one_more_mcd/')."
+    },
+    {
+      "slug": "tmspool",
+      "hosts": [
+        "huobipool"
+      ],
+      "evidence": "129 blocks 660,304-684,709 (2020-12-07 to 2021-05-23) read '<region>/TMSPOOL/' (Huobi's 'bj/' region format) and pay Huobi's 18Zcyx... and 1EepjX..., which Huobi's own tagged blocks paid 1,402 and 625 times in the same periods.",
+      "source": "bitcoin-data/mining-pools 0158b59 'TMSPool' (https://btc.tmspool.top); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TMSPOOL's blocks were built and paid by Huobi Pool. TATMAS Pool (tmsminer.com) may be the same operator; both upstream lists keep them apart and so do we."
+    },
+    {
+      "slug": "tatmaspool",
+      "hosts": [
+        "viabtc"
+      ],
+      "evidence": "99 blocks 641,571-662,197 (2020-07-31 to 2020-12-20) read '/ViaBTC/TATMAS Pool/' and pay ViaBTC's 18cBEMRx..., which ViaBTC's own tagged blocks paid 1,689 times in the same period.",
+      "source": "mempool/mining-pools d2ddbfa id 72 'TATMAS Pool' (https://tmsminer.com); bitcoin-data/mining-pools 0158b59 'TATMAS Pool'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TATMAS Pool ran on ViaBTC: its blocks read '/ViaBTC/TATMAS Pool/' and are paid to ViaBTC."
+    },
+    {
+      "slug": "togetherpool",
+      "hosts": [
+        "rawpool"
+      ],
+      "evidence": "57 blocks 670,632-677,399 (2021-02-14 to 2021-04-02) read 'TogetherPool' and pay bc1qwlrsv... (52; mempool lists it for Rawpool, bitcoin-data for TogetherPool, mempool wins by precedence) or bc1q8ej2... (5; supplement: Rawpool). After the text stops, 32 untagged blocks pay the same two addresses, then Rawpool's 35y82t.... No block with Rawpool's own text ever paid either address, so the host rests on mempool's address entry alone (low confidence).",
+      "source": "mempool/mining-pools d2ddbfa 'Rawpool' addresses; bitcoin-data/mining-pools 0158b59 'TogetherPool' (https://www.togetherpool.com); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "TogetherPool's 2021 blocks are paid to addresses mempool.space lists for Rawpool; bitcoin-data lists one of them for TogetherPool itself."
+    },
+    {
+      "slug": "1thash",
+      "hosts": [
+        "antpool"
+      ],
+      "evidence": "12 blocks 679,477-726,981 (2021-04-16 to 2022-03-12) read '/1THash/76x' and pay AntPool's 12dRugNc..., which AntPool's own tagged blocks paid 8,052 times in the same period.",
+      "source": "mempool/mining-pools d2ddbfa id 5 '1THash' (https://www.1thash.top); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": "12 1THash blocks in 2021-22 were paid to AntPool."
+    },
+    {
+      "slug": "spiderpool",
+      "hosts": [
+        "huobipool"
+      ],
+      "evidence": "1 block, 593,307 (2019-09-05), reads '/SpiderPool.com/' and pays Huobi's 1MvYAS..., which Huobi's own tagged blocks paid 157 times within two weeks of it; SpiderPool's first block paid to its own address is 596,190, 20 days later.",
+      "source": "mempool/mining-pools d2ddbfa id 102 'SpiderPool' (https://www.spiderpool.com); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": null
+    },
+    {
+      "slug": "bitcoinukraine",
+      "hosts": [
+        "bitcoinrussia"
+      ],
+      "evidence": "1 block, 524,045 (2018-05-23), reads '/Bitcoin-Ukraine.com.ua/' and pays Bitcoin-Russia's 165GCE..., which Bitcoin-Russia's own tagged blocks paid 7 times within two weeks of it.",
+      "source": "mempool/mining-pools d2ddbfa id 93 'Bitcoin-Ukraine' (https://bitcoin-ukraine.com.ua); review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)",
+      "note": null
+    }
+  ],
+  "tag_payout_decisions": [
+    {
+      "tag_slug": "canoepool",
+      "payout_slugs": [
+        "1thash"
+      ],
+      "label": "tag",
+      "kind": "address_handover",
+      "evidence": "322 blocks 500,540-539,426 (2017-12-22 to 2018-09-01) read '/canoepool/' and pay 147SwRQ..., which mempool lists for 1THash. No block with 1THash's text paid it before 591,615 (2019-08). CanoePool's own '/CANOE/' blocks (321, to 483,934) paid its other address.",
+      "source": "mempool/mining-pools d2ddbfa id 10 'CanoePool', id 5 '1THash'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "btctop",
+      "payout_slugs": [
+        "1thash"
+      ],
+      "label": "tag",
+      "kind": "address_handover",
+      "evidence": "16 blocks 474,000-497,286 (2017-07-03 to 2017-12-03) read '/BTC.TOP/NYA/EB1/AD6/' and pay the same 147SwRQ..., two years before any 1THash block paid it; BTC.TOP's own blocks pay its own address (15,492).",
+      "source": "mempool/mining-pools d2ddbfa id 11 'BTC.TOP'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "okkong",
+      "payout_slugs": [
+        "ukrpool"
+      ],
+      "label": "tag",
+      "kind": "address_handover",
+      "evidence": "28 blocks 636,922-655,705 (2020-06-29 to 2020-11-06) read '<region>/hash.okkong.com/' and pay 125K2x..., which bitcoin-data lists for UkrPool. UkrPool's own tagged blocks paid it 608,989-635,411 and stop before OKKONG's start; OKKONG's own address alternates with it from 638,149.",
+      "source": "bitcoin-data/mining-pools 0158b59 'UKRPool', 'OKKONG'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "antpool",
+      "payout_slugs": [
+        "poolin",
+        "cloverpool"
+      ],
+      "label": "payout",
+      "kind": "template_sharing",
+      "evidence": "39 blocks 767,203-768,944 (2022-12) read 'Mined by AntPool' and pay Poolin (24) or BTC.com (15): the AntPool & friends template sharing (bdl-058, b10c). Not sub-pools; labels as bdl-060.",
+      "source": "https://b10c.me/observations/12-template-similarity/ ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "cloverpool",
+      "payout_slugs": [
+        "binancepool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "7 blocks 775,948-776,247 (2023-02-10 to 12) read 'btccom887', 'btccom890', ...: numbered worker names inside Binance Pool blocks.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "kucoinpool",
+      "payout_slugs": [
+        "ultimuspool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "2 blocks 775,898 and 775,979 (2023-02-10/11) read 'KuCoinPool888', 'KuCoinPool903': numbered worker names, the same days and pattern as 'btccom887' in Binance blocks; KuCoin Pool's own blocks read 'KuCoinPool' with no number.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "cloverpool",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "3 blocks 583,626-604,978 (2019) read 'Mined by nsbtccom': an F2Pool account name ('Mined by <account>').",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "asicminer",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "1 block, 685,643, reads '/F2Pool/Mined by asicminerspain': an F2Pool account name.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "tiger",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "1 block, 495,179, reads 'Mined by lwhtiger2999': an F2Pool account name.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "futurebitapollosolo",
+      "payout_slugs": [
+        "f2pool"
+      ],
+      "label": "payout",
+      "kind": "worker_name",
+      "evidence": "1 block, 595,129, reads 'Mined by apollominer' and pays F2Pool: an F2Pool account name that contains the 'Apollo' tag. bdl-060 labelled it FutureBit Apollo Solo because solo pools keep their tag; this decision moves it to F2Pool.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "dpool",
+      "payout_slugs": [
+        "gdpool"
+      ],
+      "label": "payout",
+      "kind": "override",
+      "evidence": "107 blocks 905,830-942,815 (2025-07 to 2026-03) read 'GDPool', which both upstream lists give to GDPool; dpool comes only from this supplement's 'GDPool' tag override (bdl-060 F), which exists for DPOOL's 2018-19 blocks. Labels as bdl-060.",
+      "source": "mempool/mining-pools d2ddbfa 3ec7756; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "terrapool",
+      "payout_slugs": [
+        "cleanincentive"
+      ],
+      "label": "payout",
+      "kind": "source_conflict",
+      "evidence": "11 blocks 819,134-827,554 (2023-11-30 to 2024-01-27) read 'Validated with Clean Energy', which mempool gives to Terra Pool and bitcoin-data to CleanIncentive, together with the paid address bc1qrm09.... One operator per bitcoin-data; labels as bdl-060.",
+      "source": "mempool/mining-pools d2ddbfa id 3; bitcoin-data/mining-pools 0158b59 'CleanIncentive'; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "cloverpool",
+      "payout_slugs": [
+        "waterhole"
+      ],
+      "label": "payout",
+      "kind": "pool_software",
+      "evidence": "2 blocks 482,059 and 482,221 (2017-08) read '/BTC.COM/' and pay Waterhole's 1FLH1S... after Waterhole's own text stopped (475,040); 76 untagged blocks paid the same address to 499,822. Waterhole appears to have run on BTC.com's pool software; BTC.com is not a sub-pool of Waterhole. Labels as bdl-060.",
+      "source": "review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "eligius",
+      "payout_slugs": [
+        "cointerra",
+        "wiz"
+      ],
+      "label": "tag",
+      "kind": "payout_to_miners",
+      "evidence": "40 blocks (2014-15): Eligius pays its miners in the coinbase, so CoinTerra's and wiz's addresses are miners. Labels as bdl-060.",
+      "source": "https://en.bitcoin.it/wiki/Eligius ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "solock",
+      "payout_slugs": [
+        "eobot"
+      ],
+      "label": "tag",
+      "kind": "payout_to_miners",
+      "evidence": "4 blocks (2017-18) read '/solo.ckpool.org/': solo CKPool pays the solo miner (here Eobot). Labels as bdl-060.",
+      "source": "https://ckpool.org ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    },
+    {
+      "tag_slug": "oceanxyz",
+      "payout_slugs": [
+        "cleanincentive"
+      ],
+      "label": "tag",
+      "kind": "payout_to_miners",
+      "evidence": "97 blocks 959,666-974,735 (2026-07 to 2026-11) read 'OCEAN.XYZ': OCEAN pays its miners in the coinbase (median 43 outputs in these blocks); CleanIncentive's address is one miner among them. Labels as bdl-060.",
+      "source": "https://ocean.xyz/docs/tides ; review/bdl-063/data/pair_evidence.csv (Bitcoin Data Labs chain check, tip 975,618)"
+    }
+  ],
+  "former_names": {
+    "cloverpool": [
+      {
+        "name": "BTC.com",
+        "source": "https://github.com/mempool/mining-pools/commit/36137e4dfacfb1770b79311e4e762f7a995d0395",
+        "note": "mempool/mining-pools renamed the pool btccom -> cloverpool on 2026-11-02. Every BTC.com block, back to 2016, is shown as CloverPool."
+      }
+    ],
+    "braiinspool": [
+      {
+        "name": "Slush Pool",
+        "source": "https://github.com/mempool/mining-pools/commit/a1a7d86fa0396c5e103282b5e0912dcbd2a41b96",
+        "note": "Renamed Braiins Pool in 2022 (mempool/mining-pools 2022-10-08, 'SlushPool rename to Braiins Pool'). Every Slush Pool block, back to 2010, is shown as Braiins Pool."
+      }
+    ],
+    "gdpool": [
+      {
+        "name": "Lucky Pool",
+        "source": "https://github.com/mempool/mining-pools/commit/3ec7756dd913f461ca3771524d2788326ab8af6e",
+        "note": "mempool/mining-pools renamed luckyPool -> GDPool on 2025-11-26 and added the 'GDPool' tag; blocks tagged 'Lucky pool' are shown as GDPool."
+      }
+    ]
+  },
+  "cooccurrence": {
+    "min_identified_blocks": 10,
+    "min_share": 1.0
+  },
+  "identification_notes": {
+    "uuidminer": "Identified by Bitcoin Data Labs: 332 blocks since 2024 carry a random UUID in the coinbase text and pay the same three addresses; the name follows a mempool developer's proposal (mempool/mining-pools commit 81d2f0d on branch mononaut/uuid, not merged)."
+  },
+  "validation": {
+    "undecoded_addresses": [
+      {
+        "address": "tb1q548z58kqvwyjqwy8vc2ntmg33d7s2wyfv7ukq4",
+        "slug": "wiz",
+        "source": "supplement"
+      },
+      {
+        "address": "mjP97q5BWtdpdsJLkEJvQWgLe9zw4MMVU6",
+        "slug": "mononaut",
+        "source": "supplement"
+      },
+      {
+        "address": "tb1qg8zlznrvns9u46muxamxjh7sa8wry3vutzaujm",
+        "slug": "rijndael",
+        "source": "supplement"
+      },
+      {
+        "address": "tb1qmf7xdqc5nvzhturuzc46qtq5kywdf3p76cpq53",
+        "slug": "emzy",
+        "source": "supplement"
+      },
+      {
+        "address": "tb1qtfqp4g7n7wc3sr6c2cuzsq62px4pfsxgsv2krx",
+        "slug": "knorrium",
+        "source": "supplement"
+      },
+      {
+        "address": "tb1qtcruplnz89xw5f86kw8sj7x9r23d5yffrysx2p",
+        "slug": "drdetroit",
+        "source": "supplement"
+      },
+      {
+        "address": "tb1qdyy39724wqnqqqduv6zxsf56s2ec9lgypxs59h",
+        "slug": "nymkappa",
+        "source": "supplement"
+      }
+    ],
+    "rejected_regexes": [],
+    "rejected_tags": []
+  }
+}

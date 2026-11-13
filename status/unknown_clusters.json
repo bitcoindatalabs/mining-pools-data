@@ -1,0 +1,22 @@
+{
+ "generated_at": "2026-11-13T17:27:54+00:00",
+ "registry_version": "5fed73568dacbed3",
+ "window": {
+  "days": 7,
+  "from_height": 974750,
+  "to_height": 975618,
+  "from_time": "2026-11-06",
+  "to_time": "2026-11-13",
+  "blocks": 869
+ },
+ "unknown_blocks": 1,
+ "unknown_share": 0.00115,
+ "unknown_heights": [
+  975611
+ ],
+ "min_cluster_blocks": 3,
+ "clusters": [],
+ "new_clusters": [],
+ "alerts": [],
+ "seen_keys": {}
+}
