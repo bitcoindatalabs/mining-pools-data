@@ -1,23 +1,23 @@
 {
  "registry_version": "5fed73568dacbed3",
- "tip_height": 975618,
+ "tip_height": 975732,
  "undecided": [],
  "pairs": [
   {
    "tag_slug": "trustpool",
    "payout_slug": "viabtc",
    "decision": "sub_pool",
-   "blocks": 2455,
+   "blocks": 2456,
    "heights": [
     616983,
-    975585
+    975682
    ],
    "dates": [
     "2020-02-11",
-    "2026-11-12"
+    "2026-11-13"
    ],
    "labels": {
-    "trustpool@viabtc": 2455
+    "trustpool@viabtc": 2456
    }
   },
   {
@@ -143,17 +143,17 @@
    "tag_slug": "oceanxyz",
    "payout_slug": "cleanincentive",
    "decision": "tag",
-   "blocks": 97,
+   "blocks": 98,
    "heights": [
     959666,
-    974735
+    975689
    ],
    "dates": [
     "2026-07-26",
-    "2026-11-06"
+    "2026-11-13"
    ],
    "labels": {
-    "oceanxyz@oceanxyz": 97
+    "oceanxyz@oceanxyz": 98
    }
   },
   {
