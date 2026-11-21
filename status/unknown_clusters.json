@@ -1,23 +1,59 @@
 {
- "generated_at": "2026-11-20T05:15:26+00:00",
+ "generated_at": "2026-11-21T05:15:26+00:00",
  "registry_version": "5fed73568dacbed3",
  "window": {
   "days": 7,
-  "from_height": 975622,
-  "to_height": 976666,
-  "from_time": "2026-11-13",
-  "to_time": "2026-11-20",
-  "blocks": 1045
+  "from_height": 975731,
+  "to_height": 976825,
+  "from_time": "2026-11-14",
+  "to_time": "2026-11-21",
+  "blocks": 1095
  },
- "unknown_blocks": 2,
- "unknown_share": 0.00191,
+ "unknown_blocks": 3,
+ "unknown_share": 0.00274,
  "unknown_heights": [
   975802,
-  976602
+  976602,
+  976776
  ],
  "min_cluster_blocks": 3,
- "clusters": [],
- "new_clusters": [],
- "alerts": [],
- "seen_keys": {}
+ "clusters": [
+  {
+   "id": "u-ab91a2c059",
+   "blocks": 3,
+   "heights": [
+    975802,
+    976602,
+    976776
+   ],
+   "first_block_in_window": "2026-11-14",
+   "last_block": "2026-11-20",
+   "first_seen_height": 972547,
+   "first_seen": "2026-10-22",
+   "texts": [],
+   "payout_scripts": [
+    {
+     "script": "0014cb12c1fa7eb8394d6794c0393b2953e39b07b6d2",
+     "address": "bc1qevfvr7n7hqu56eu5cqunk22nuwds0dkjgqqxe6",
+     "blocks": 3
+    }
+   ],
+   "keys": [
+    "s:0014cb12c1fa7eb8394d6794c0393b2953e39b07b6d2"
+   ],
+   "new": true
+  }
+ ],
+ "new_clusters": [
+  "u-ab91a2c059"
+ ],
+ "alerts": [
+  "new unknown cluster u-ab91a2c059: 3 blocks in 7 days (heights 975,802-976,776), text '(no text)', pays bc1qevfvr7n7hqu56eu5cqunk22nuwds0dkjgqqxe6, first seen 2026-10-22 (height 972,547)"
+ ],
+ "seen_keys": {
+  "s:0014cb12c1fa7eb8394d6794c0393b2953e39b07b6d2": {
+   "first_reported": "2026-11-21",
+   "last_seen": "2026-11-21"
+  }
+ }
 }
