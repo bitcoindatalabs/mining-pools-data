@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-13",
+  "updated": "2026-12-02",
   "pools": {
     "175btc": {
       "name": "175btc",
@@ -170,6 +170,24 @@
           "claim": "21.co rebranded to Earn.com",
           "url": "https://www.theblock.co/post/5301/coinbase-to-relaunch-earn-com-as-coinbase-earn-the-latest-iteration-of-a-product-with-many-former-identities",
           "accessed": "2026-11-13"
+        }
+      ]
+    },
+    "2miners": {
+      "name": "2Miners",
+      "website": "https://2miners.com",
+      "operator": null,
+      "country": null,
+      "launched": null,
+      "former_names": [],
+      "description": null,
+      "identification_note": null,
+      "tier": "minimal",
+      "sources": [
+        {
+          "claim": "Listed as '2Miners' (id 173, coinbase tag '2Miners') with website https://2miners.com",
+          "url": "https://github.com/mempool/mining-pools/blob/d4ef40fa30ffba4c1ff10fc99f321f8054f000f0/pools-v2.json",
+          "accessed": "2026-11-30"
         }
       ]
     },
