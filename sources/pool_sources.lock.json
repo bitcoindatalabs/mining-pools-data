@@ -23,18 +23,18 @@
       "repo": "mempool/mining-pools",
       "branch": "master",
       "file": "pools-v2.json",
-      "sha": "d2ddbfa37da1d260225b74db04f939871f78e17b",
-      "commit_date": "2026-11-12T03:29:30Z",
-      "url": "https://raw.githubusercontent.com/mempool/mining-pools/d2ddbfa37da1d260225b74db04f939871f78e17b/pools-v2.json",
+      "sha": "d4ef40fa30ffba4c1ff10fc99f321f8054f000f0",
+      "commit_date": "2026-11-29T14:38:58Z",
+      "url": "https://raw.githubusercontent.com/mempool/mining-pools/d4ef40fa30ffba4c1ff10fc99f321f8054f000f0/pools-v2.json",
       "local": "sources/mempool-pools-v2.json",
       "format": "mempool-v2",
       "license": "MIT",
-      "fetched_at": "2026-11-12T23:20:00-06:00",
-      "md5": "e723835350ee7303b5620c7ae31d64a9",
+      "fetched_at": "2026-11-30T05:15:03+00:00",
+      "md5": "62f1f271d86eab0ac1df98e4476cef90",
       "counts": {
-        "regexes": 207,
+        "regexes": 208,
         "payout_addresses": 220,
-        "pools": 172
+        "pools": 173
       }
     }
   }

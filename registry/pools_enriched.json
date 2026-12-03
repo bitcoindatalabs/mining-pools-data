@@ -1,5 +1,5 @@
 {
-  "registry_version": "5fed73568dacbed3",
+  "registry_version": "b5512c69d5684edf",
   "sources": {
     "bitcoin-data": {
       "repo": "bitcoin-data/mining-pools",
@@ -11,9 +11,9 @@
     "mempool": {
       "repo": "mempool/mining-pools",
       "branch": "master",
-      "sha": "d2ddbfa37da1d260225b74db04f939871f78e17b",
-      "commit_date": "2026-11-12T03:29:30Z",
-      "md5": "e723835350ee7303b5620c7ae31d64a9"
+      "sha": "d4ef40fa30ffba4c1ff10fc99f321f8054f000f0",
+      "commit_date": "2026-11-29T14:38:58Z",
+      "md5": "62f1f271d86eab0ac1df98e4476cef90"
     },
     "supplement": {
       "file": "sources/pools_supplement.json",
@@ -3035,6 +3035,14 @@
       "source": "mempool",
       "pattern": "/trustpool/",
       "mempool_id": 172
+    },
+    {
+      "name": "2Miners",
+      "slug": "2miners",
+      "link": "https://2miners.com",
+      "source": "mempool",
+      "pattern": "2Miners",
+      "mempool_id": 173
     }
   ],
   "payout_addresses": {
