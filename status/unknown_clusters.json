@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03T05:15:26+00:00",
+ "generated_at": "2026-12-04T05:15:26+00:00",
  "registry_version": "b5512c69d5684edf",
  "window": {
   "days": 7,
-  "from_height": 977603,
-  "to_height": 978550,
-  "from_time": "2026-11-26",
-  "to_time": "2026-12-03",
-  "blocks": 948
+  "from_height": 977738,
+  "to_height": 978684,
+  "from_time": "2026-11-27",
+  "to_time": "2026-12-04",
+  "blocks": 947
  },
  "unknown_blocks": 0,
  "unknown_share": 0.0,
