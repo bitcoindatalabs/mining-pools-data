@@ -1,6 +1,6 @@
 {
  "registry_version": "b5512c69d5684edf",
- "tip_height": 978813,
+ "tip_height": 978948,
  "undecided": [],
  "pairs": [
   {
@@ -126,17 +126,17 @@
    "tag_slug": "oceanxyz",
    "payout_slug": "cleanincentive",
    "decision": "tag",
-   "blocks": 106,
+   "blocks": 107,
    "heights": [
     959666,
-    978627
+    978946
    ],
    "dates": [
     "2026-07-26",
-    "2026-12-03"
+    "2026-12-06"
    ],
    "labels": {
-    "oceanxyz@oceanxyz": 106
+    "oceanxyz@oceanxyz": 107
    }
   },
   {
