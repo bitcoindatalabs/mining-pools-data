@@ -10,7 +10,7 @@
   ],
   "excluded": "scripts with identified blocks from payout_to_miners_slugs pools"
  },
- "tip_height": 979489,
+ "tip_height": 979622,
  "labelled_blocks": 3949,
  "labelled_by_pool": {
   "50btc": 1453,
