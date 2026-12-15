@@ -1,23 +1,23 @@
 {
  "registry_version": "b5512c69d5684edf",
- "tip_height": 980074,
+ "tip_height": 980223,
  "undecided": [],
  "pairs": [
   {
    "tag_slug": "trustpool",
    "payout_slug": "viabtc",
    "decision": "sub_pool",
-   "blocks": 2475,
+   "blocks": 2476,
    "heights": [
     616983,
-    980067
+    980152
    ],
    "dates": [
     "2020-02-11",
     "2026-12-14"
    ],
    "labels": {
-    "trustpool@viabtc": 2475
+    "trustpool@viabtc": 2476
    }
   },
   {
