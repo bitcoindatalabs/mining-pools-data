@@ -1,18 +1,17 @@
 {
- "generated_at": "2026-12-19T05:15:25+00:00",
+ "generated_at": "2026-12-20T05:15:25+00:00",
  "registry_version": "b5512c69d5684edf",
  "window": {
   "days": 7,
-  "from_height": 979747,
-  "to_height": 980738,
-  "from_time": "2026-12-12",
-  "to_time": "2026-12-19",
-  "blocks": 992
+  "from_height": 979913,
+  "to_height": 980866,
+  "from_time": "2026-12-13",
+  "to_time": "2026-12-20",
+  "blocks": 954
  },
- "unknown_blocks": 7,
- "unknown_share": 0.00706,
+ "unknown_blocks": 6,
+ "unknown_share": 0.00629,
  "unknown_heights": [
-  979794,
   980010,
   980099,
   980131,
@@ -47,31 +46,6 @@
     "s:0014cb12c1fa7eb8394d6794c0393b2953e39b07b6d2"
    ],
    "new": false
-  },
-  {
-   "id": "u-0ff0ecbcf9",
-   "blocks": 3,
-   "heights": [
-    979794,
-    980010,
-    980099
-   ],
-   "first_block_in_window": "2026-12-12",
-   "last_block": "2026-12-14",
-   "first_seen_height": 979794,
-   "first_seen": "2026-12-12",
-   "texts": [],
-   "payout_scripts": [
-    {
-     "script": "0014ff2430af0894eeb91f6dc464e13576c8e3e5d5fc",
-     "address": "bc1qlujrptcgjnhtj8mdc3jwzdtker37t40usvzdg7",
-     "blocks": 3
-    }
-   ],
-   "keys": [
-    "s:0014ff2430af0894eeb91f6dc464e13576c8e3e5d5fc"
-   ],
-   "new": false
   }
  ],
  "new_clusters": [],
@@ -79,7 +53,7 @@
  "seen_keys": {
   "s:0014cb12c1fa7eb8394d6794c0393b2953e39b07b6d2": {
    "first_reported": "2026-11-21",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   "s:0014ff2430af0894eeb91f6dc464e13576c8e3e5d5fc": {
    "first_reported": "2026-12-15",
