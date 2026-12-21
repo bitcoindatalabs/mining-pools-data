@@ -1,18 +1,17 @@
 {
- "generated_at": "2026-12-20T05:15:25+00:00",
+ "generated_at": "2026-12-21T05:15:43+00:00",
  "registry_version": "b5512c69d5684edf",
  "window": {
   "days": 7,
-  "from_height": 979913,
-  "to_height": 980866,
-  "from_time": "2026-12-13",
-  "to_time": "2026-12-20",
-  "blocks": 954
+  "from_height": 980076,
+  "to_height": 981008,
+  "from_time": "2026-12-14",
+  "to_time": "2026-12-21",
+  "blocks": 933
  },
- "unknown_blocks": 6,
- "unknown_share": 0.00629,
+ "unknown_blocks": 5,
+ "unknown_share": 0.00536,
  "unknown_heights": [
-  980010,
   980099,
   980131,
   980196,
@@ -53,7 +52,7 @@
  "seen_keys": {
   "s:0014cb12c1fa7eb8394d6794c0393b2953e39b07b6d2": {
    "first_reported": "2026-11-21",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   "s:0014ff2430af0894eeb91f6dc464e13576c8e3e5d5fc": {
    "first_reported": "2026-12-15",
