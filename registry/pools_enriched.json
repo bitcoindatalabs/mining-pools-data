@@ -1,12 +1,12 @@
 {
-  "registry_version": "b5512c69d5684edf",
+  "registry_version": "6b72726365c07008",
   "sources": {
     "bitcoin-data": {
       "repo": "bitcoin-data/mining-pools",
       "branch": "generated",
-      "sha": "0158b59ac47ac1b6f1df2704c98f2576f6d5391d",
-      "commit_date": "2026-06-30T21:00:31Z",
-      "md5": "6bef0927cc10e6ef23aa7538322d48e4"
+      "sha": "c4fb3c1b7f04640fc26b0096cb4b6e983500877e",
+      "commit_date": "2026-12-22T22:38:41Z",
+      "md5": "b20e70ff0c34f89a3ad57dc6c4c607fc"
     },
     "mempool": {
       "repo": "mempool/mining-pools",
@@ -114,7 +114,7 @@
     "/BTC.COM/": {
       "name": "CloverPool",
       "slug": "cloverpool",
-      "link": "https://pool.btc.com",
+      "link": "https://cloverpool.com",
       "source": "bitcoin-data"
     },
     "/BTC.TOP/": {
@@ -126,7 +126,7 @@
     "/BTC.com/": {
       "name": "CloverPool",
       "slug": "cloverpool",
-      "link": "https://pool.btc.com",
+      "link": "https://cloverpool.com",
       "source": "bitcoin-data"
     },
     "/BTCC/": {
@@ -355,6 +355,12 @@
       "name": "Nexious",
       "slug": "nexious",
       "link": "https://nexious.com",
+      "source": "bitcoin-data"
+    },
+    "/NiceHash EasyMining/": {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://nicehash.com",
       "source": "bitcoin-data"
     },
     "/NiceHash/": {
@@ -657,6 +663,12 @@
       "link": "https://pool.bsquared.network/",
       "source": "supplement"
     },
+    "2Miners": {
+      "name": "2Miners",
+      "slug": "2miners",
+      "link": "https://2miners.com",
+      "source": "bitcoin-data"
+    },
     "50BTC": {
       "name": "50BTC",
       "slug": "50btc",
@@ -921,6 +933,12 @@
       "link": "https://www.kucoin.com/mining-pool",
       "source": "bitcoin-data"
     },
+    "LSoftware DMCC": {
+      "name": "LSoftware DMCC",
+      "slug": "lsoftwaredmcc",
+      "link": "",
+      "source": "bitcoin-data"
+    },
     "Lucky pool": {
       "name": "GDPool",
       "slug": "gdpool",
@@ -973,6 +991,12 @@
       "name": "AntPool",
       "slug": "antpool",
       "link": "https://www.antpool.com",
+      "source": "bitcoin-data"
+    },
+    "Mined by Luxor": {
+      "name": "Luxor",
+      "slug": "luxor",
+      "link": "https://luxor.tech/mining",
       "source": "bitcoin-data"
     },
     "Mined by MultiCoin.co": {
@@ -1069,6 +1093,12 @@
       "name": "SpiderPool",
       "slug": "spiderpool",
       "link": "https://www.spiderpool.com",
+      "source": "bitcoin-data"
+    },
+    "Sv2/MARA": {
+      "name": "MARA Pool",
+      "slug": "marapool",
+      "link": "https://www.mara.com/",
       "source": "bitcoin-data"
     },
     "TBDice": {
@@ -1170,7 +1200,7 @@
     "btccom": {
       "name": "CloverPool",
       "slug": "cloverpool",
-      "link": "https://pool.btc.com",
+      "link": "https://cloverpool.com",
       "source": "bitcoin-data"
     },
     "btcserv": {
@@ -1285,6 +1315,12 @@
       "name": "OzCoin",
       "slug": "ozcoin",
       "link": "https://ozcoin.net",
+      "source": "bitcoin-data"
+    },
+    "p2p-spb.xyz": {
+      "name": "p2p-spb.xyz",
+      "slug": "p2pspbxyz",
+      "link": "https://p2p-spb.xyz",
       "source": "bitcoin-data"
     },
     "parasite": {
@@ -3310,6 +3346,12 @@
       "link": "https://www.poolin.com",
       "source": "mempool"
     },
+    "188KSFkdzuZmDhTUXBBAeYSvUU9nuPgKmq": {
+      "name": "LSoftware DMCC",
+      "slug": "lsoftwaredmcc",
+      "link": "",
+      "source": "bitcoin-data"
+    },
     "18EPLvrs2UE11kWBB3ABS7Crwj5tTBYPoa": {
       "name": "GoGreenLight",
       "slug": "gogreenlight",
@@ -3448,6 +3490,12 @@
       "slug": "trickysbtcpool",
       "link": "https://pool.wemine.uk",
       "source": "mempool"
+    },
+    "1AfCc4F9c4VTYSE31PUe2kUEKs6ZxiDjxm": {
+      "name": "F2Pool",
+      "slug": "f2pool",
+      "link": "https://www.f2pool.com",
+      "source": "bitcoin-data"
     },
     "1AfPSq5ZbqBaxU5QAayLQJMcXV8HZt92eq": {
       "name": "Mining-Dutch",
@@ -4127,6 +4175,12 @@
       "link": "https://marapool.com",
       "source": "mempool"
     },
+    "33MSRYBewgM91eNgkmtuPRiBNmJ6hdG2rQ": {
+      "name": "UUID Miner (unidentified)",
+      "slug": "uuidminer(unidentified)",
+      "link": "https://github.com/bitcoin-data/mining-pools/issues/119",
+      "source": "bitcoin-data"
+    },
     "33SAB6pzbhEGPbfY6NVgRDV7jVfspZ3A3Z": {
       "name": "Carbon Negative",
       "slug": "carbonnegative",
@@ -4178,7 +4232,7 @@
     "36cWgjEtxQSFgbHTJDw5AB96ZX7fJk1URd": {
       "name": "CloverPool",
       "slug": "cloverpool",
-      "link": "https://pool.btc.com",
+      "link": "https://cloverpool.com",
       "source": "bitcoin-data"
     },
     "36n452uGq1x4mK7bfyZR8wgE47AnBb2pzi": {
@@ -4373,6 +4427,12 @@
       "link": "https://www.rawpool.com",
       "source": "mempool"
     },
+    "3QmwRxUVQSobeKnNWSjtYmRbU2uxYQzRrG": {
+      "name": "WhitePool",
+      "slug": "whitepool",
+      "link": "",
+      "source": "bitcoin-data"
+    },
     "3Qqp7LwxmSjPwRaKkDToysJsM3xA4ThqFk": {
       "name": "Terra Pool",
       "slug": "terrapool",
@@ -4391,6 +4451,12 @@
       "link": "",
       "source": "supplement",
       "cite": "mempool/mining-pools commit 81d2f0d0158ad7a03f80a256cba3a4d08a616e4e (2025-08-22, 'add UUID miner', by mempool developer mononaut) on branch mononaut/uuid; NOT merged into master as of d2ddbfa (2026-11-12). Chain check (bdl-060): 332 blocks 873,376-972,394 carry '://<uuid4>' in the coinbase and pay one of these three addresses."
+    },
+    "bc1q28d6w54p3xc03a2j5ppmkua09akep9vtke20ny": {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://nicehash.com",
+      "source": "bitcoin-data"
     },
     "bc1q2zcenaujmmdv8sqgf723cug4vjnphkvvf8zpst": {
       "name": "Phoenix",
@@ -4421,6 +4487,12 @@
       "name": "F2Pool",
       "slug": "f2pool",
       "link": "https://www.f2pool.com",
+      "source": "bitcoin-data"
+    },
+    "bc1q85z0lxe86pkcg2fmppfnykat2375s0pnxjx9sc": {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://nicehash.com",
       "source": "bitcoin-data"
     },
     "bc1q8ej2g5uxdsg0jwl0mpl606qfjxgkyv3p29yf37": {

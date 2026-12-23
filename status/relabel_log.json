@@ -14674,6 +14674,172 @@
    "unknown_after": 209758,
    "transitions": [],
    "pool_transitions": []
+  },
+  {
+   "run_at": "2026-12-23T05:15:26+00:00",
+   "registry_version_old": "b5512c69d5684edf",
+   "registry_version_new": "6b72726365c07008",
+   "sources_old": {
+    "bitcoin-data": "0158b59ac47ac1b6f1df2704c98f2576f6d5391d",
+    "mempool": "d4ef40fa30ffba4c1ff10fc99f321f8054f000f0",
+    "supplement": "de40e31059c0bfc9c22c0d9b509067d7"
+   },
+   "sources_new": {
+    "bitcoin-data": "c4fb3c1b7f04640fc26b0096cb4b6e983500877e",
+    "mempool": "d4ef40fa30ffba4c1ff10fc99f321f8054f000f0",
+    "supplement": "de40e31059c0bfc9c22c0d9b509067d7"
+   },
+   "blocks_compared": 981126,
+   "blocks_changed": 20,
+   "pool_changed": 20,
+   "unknown_before": 209769,
+   "unknown_after": 209755,
+   "transitions": [
+    {
+     "from": "unknown",
+     "to": "p2pspbxyz",
+     "blocks": 6,
+     "methods": {
+      "tag": 6
+     },
+     "heights": [
+      615433,
+      767471,
+      785117,
+      824116,
+      886688,
+      955609
+     ]
+    },
+    {
+     "from": "uuidminer",
+     "to": "uuidminer(unidentified)",
+     "blocks": 6,
+     "methods": {
+      "payout": 6
+     },
+     "heights": [
+      976287,
+      977821,
+      978240,
+      978799,
+      979351,
+      980262
+     ]
+    },
+    {
+     "from": "unknown",
+     "to": "nicehash",
+     "blocks": 4,
+     "methods": {
+      "payout": 3,
+      "tag": 1
+     },
+     "heights": [
+      972373,
+      974087,
+      974683,
+      979740
+     ]
+    },
+    {
+     "from": "unknown",
+     "to": "lsoftwaredmcc",
+     "blocks": 3,
+     "methods": {
+      "tag": 3
+     },
+     "heights": [
+      935172,
+      963137,
+      978843
+     ]
+    },
+    {
+     "from": "unknown",
+     "to": "luxor",
+     "blocks": 1,
+     "methods": {
+      "tag": 1
+     },
+     "heights": [
+      979362
+     ]
+    }
+   ],
+   "pool_transitions": [
+    {
+     "from": "unknown",
+     "to": "p2pspbxyz",
+     "blocks": 6,
+     "methods": {
+      "tag": 6
+     },
+     "heights": [
+      615433,
+      767471,
+      785117,
+      824116,
+      886688,
+      955609
+     ]
+    },
+    {
+     "from": "uuidminer",
+     "to": "uuidminer(unidentified)",
+     "blocks": 6,
+     "methods": {
+      "payout": 6
+     },
+     "heights": [
+      976287,
+      977821,
+      978240,
+      978799,
+      979351,
+      980262
+     ]
+    },
+    {
+     "from": "unknown",
+     "to": "nicehash",
+     "blocks": 4,
+     "methods": {
+      "payout": 3,
+      "tag": 1
+     },
+     "heights": [
+      972373,
+      974087,
+      974683,
+      979740
+     ]
+    },
+    {
+     "from": "unknown",
+     "to": "lsoftwaredmcc",
+     "blocks": 3,
+     "methods": {
+      "tag": 3
+     },
+     "heights": [
+      935172,
+      963137,
+      978843
+     ]
+    },
+    {
+     "from": "unknown",
+     "to": "luxor",
+     "blocks": 1,
+     "methods": {
+      "tag": 1
+     },
+     "heights": [
+      979362
+     ]
+    }
+   ]
   }
  ]
 }

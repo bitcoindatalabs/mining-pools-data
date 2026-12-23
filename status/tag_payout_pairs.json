@@ -1,7 +1,9 @@
 {
- "registry_version": "b5512c69d5684edf",
- "tip_height": 981125,
- "undecided": [],
+ "registry_version": "6b72726365c07008",
+ "tip_height": 981265,
+ "undecided": [
+  "uuidminer->uuidminer(unidentified)"
+ ],
  "pairs": [
   {
    "tag_slug": "trustpool",
@@ -307,6 +309,23 @@
    ],
    "labels": {
     "binancepool@binancepool": 7
+   }
+  },
+  {
+   "tag_slug": "uuidminer",
+   "payout_slug": "uuidminer(unidentified)",
+   "decision": "undecided",
+   "blocks": 6,
+   "heights": [
+    976287,
+    980262
+   ],
+   "dates": [
+    "2026-11-17",
+    "2026-12-15"
+   ],
+   "labels": {
+    "uuidminer(unidentified)@uuidminer(unidentified)": 6
    }
   },
   {

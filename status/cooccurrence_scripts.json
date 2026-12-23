@@ -1,5 +1,5 @@
 {
- "registry_version": "b5512c69d5684edf",
+ "registry_version": "6b72726365c07008",
  "rule": {
   "min_identified_blocks": 10,
   "min_share": 1.0,
@@ -10,8 +10,8 @@
   ],
   "excluded": "scripts with identified blocks from payout_to_miners_slugs pools"
  },
- "tip_height": 981125,
- "labelled_blocks": 3949,
+ "tip_height": 981265,
+ "labelled_blocks": 3947,
  "labelled_by_pool": {
   "50btc": 1453,
   "kncminer": 1329,
@@ -32,7 +32,6 @@
   "hhtt": 7,
   "stminingcorp": 7,
   "givemecoins": 7,
-  "nicehash": 2,
   "yourbtcnet": 1,
   "btcguild": 1,
   "exxbw": 1
@@ -41,7 +40,7 @@
   "0-299,999": 3543,
   "300,000-419,999": 95,
   "420,000-799,999": 309,
-  "800,000+": 2
+  "800,000+": 0
  },
  "scripts": [
   {
@@ -493,24 +492,6 @@
    "labelled_heights": [
     174197,
     174387
-   ]
-  },
-  {
-   "script": "00143d04ff9b27d06d84293b0853325bab547d483c33",
-   "address": "bc1q85z0lxe86pkcg2fmppfnykat2375s0pnxjx9sc",
-   "pool": "nicehash",
-   "identified_blocks": 184,
-   "identified_methods": {
-    "regex": 184
-   },
-   "identified_heights": [
-    932129,
-    971392
-   ],
-   "labelled_blocks": 2,
-   "labelled_heights": [
-    971652,
-    971719
    ]
   },
   {

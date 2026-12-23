@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-22",
   "pools": {
     "175btc": {
       "name": "175btc",
@@ -3134,6 +3134,24 @@
         }
       ]
     },
+    "lsoftwaredmcc": {
+      "name": "LSoftware DMCC",
+      "website": null,
+      "operator": null,
+      "country": null,
+      "launched": null,
+      "former_names": [],
+      "description": null,
+      "identification_note": null,
+      "tier": "minimal",
+      "sources": [
+        {
+          "claim": "Listed as 'LSoftware DMCC' (coinbase tag 'LSoftware DMCC', 1 payout address)",
+          "url": "https://github.com/bitcoin-data/mining-pools/blob/c4fb3c1b7f04640fc26b0096cb4b6e983500877e/pools.json",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
     "lubiancom": {
       "name": "Lubian.com",
       "website": "https://www.lubian.com",
@@ -4130,6 +4148,24 @@
           "claim": "Over half seized by StrongCoin and returned",
           "url": "https://bitcoinmagazine.com/business/ozcoin-hacked-stolen-funds-seized-and-returned-by-strongcoin-1366822516",
           "accessed": "2026-11-13"
+        }
+      ]
+    },
+    "p2pspbxyz": {
+      "name": "p2p-spb.xyz",
+      "website": "https://p2p-spb.xyz",
+      "operator": null,
+      "country": null,
+      "launched": null,
+      "former_names": [],
+      "description": null,
+      "identification_note": null,
+      "tier": "minimal",
+      "sources": [
+        {
+          "claim": "Listed as 'p2p-spb.xyz' (coinbase tag 'p2p-spb.xyz') with website https://p2p-spb.xyz",
+          "url": "https://github.com/bitcoin-data/mining-pools/blob/c4fb3c1b7f04640fc26b0096cb4b6e983500877e/pools.json",
+          "accessed": "2026-12-23"
         }
       ]
     },
@@ -5319,6 +5355,24 @@
           "claim": "Blocks since 2024-12-05 carry ://<uuid4> in the coinbase and pay one of three addresses (bdl-060 chain check, 332 blocks at heights 873,376-972,394)",
           "url": "https://github.com/bitcoindatalabs/bitcoin-mining-pools",
           "accessed": "2026-11-13"
+        }
+      ]
+    },
+    "uuidminer(unidentified)": {
+      "name": "UUID Miner (unidentified)",
+      "website": "https://github.com/bitcoin-data/mining-pools/issues/119",
+      "operator": null,
+      "country": null,
+      "launched": null,
+      "former_names": [],
+      "description": null,
+      "identification_note": null,
+      "tier": "minimal",
+      "sources": [
+        {
+          "claim": "Listed as 'UUID Miner (unidentified)' (1 payout address) with website https://github.com/bitcoin-data/mining-pools/issues/119",
+          "url": "https://github.com/bitcoin-data/mining-pools/blob/c4fb3c1b7f04640fc26b0096cb4b6e983500877e/pools.json",
+          "accessed": "2026-12-23"
         }
       ]
     },

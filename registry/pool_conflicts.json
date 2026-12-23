@@ -1,5 +1,5 @@
 {
-  "registry_version": "b5512c69d5684edf",
+  "registry_version": "6b72726365c07008",
   "conflicts": [
     {
       "kind": "tag",
@@ -111,6 +111,60 @@
           "source": "mempool",
           "slug": "1m1x",
           "name": "1M1X"
+        }
+      ]
+    },
+    {
+      "kind": "address",
+      "key": "bc1q0a5zgnc08lhw23ddy7p34kkqwvkhhwn0u0nsnc",
+      "winner": "uuidminer",
+      "winner_source": "supplement",
+      "candidates": [
+        {
+          "source": "bitcoin-data",
+          "slug": "uuidminer(unidentified)",
+          "name": "UUID Miner (unidentified)"
+        },
+        {
+          "source": "supplement",
+          "slug": "uuidminer",
+          "name": "UUID Miner"
+        }
+      ]
+    },
+    {
+      "kind": "address",
+      "key": "bc1q4k98v8y3sg8e7r3nfr0kmfufcf7mplyjq7utu6",
+      "winner": "uuidminer",
+      "winner_source": "supplement",
+      "candidates": [
+        {
+          "source": "bitcoin-data",
+          "slug": "uuidminer(unidentified)",
+          "name": "UUID Miner (unidentified)"
+        },
+        {
+          "source": "supplement",
+          "slug": "uuidminer",
+          "name": "UUID Miner"
+        }
+      ]
+    },
+    {
+      "kind": "address",
+      "key": "bc1qvpstwkk28wpcrnuej0uf7af9u3lvns4epfdysh",
+      "winner": "uuidminer",
+      "winner_source": "supplement",
+      "candidates": [
+        {
+          "source": "bitcoin-data",
+          "slug": "uuidminer(unidentified)",
+          "name": "UUID Miner (unidentified)"
+        },
+        {
+          "source": "supplement",
+          "slug": "uuidminer",
+          "name": "UUID Miner"
         }
       ]
     },
