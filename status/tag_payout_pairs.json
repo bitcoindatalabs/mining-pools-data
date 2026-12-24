@@ -1,6 +1,6 @@
 {
  "registry_version": "6b72726365c07008",
- "tip_height": 981265,
+ "tip_height": 981380,
  "undecided": [
   "uuidminer->uuidminer(unidentified)"
  ],
@@ -315,17 +315,17 @@
    "tag_slug": "uuidminer",
    "payout_slug": "uuidminer(unidentified)",
    "decision": "undecided",
-   "blocks": 6,
+   "blocks": 7,
    "heights": [
     976287,
-    980262
+    981377
    ],
    "dates": [
     "2026-11-17",
-    "2026-12-15"
+    "2026-12-24"
    ],
    "labels": {
-    "uuidminer(unidentified)@uuidminer(unidentified)": 6
+    "uuidminer(unidentified)@uuidminer(unidentified)": 7
    }
   },
   {
