@@ -5,7 +5,7 @@
       "total_events": 40,
       "max_streak": 10,
       "pool_share": 29.36,
-      "propensity": 1.37,
+      "propensity": 1.36,
       "distribution": {
         "10": 1,
         "9": 1,
@@ -107,7 +107,7 @@
           "duration_sec": 2053.0,
           "pool_share": 24.49,
           "expected_1_in_years": 0.48,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -119,7 +119,7 @@
           "duration_sec": 3461.0,
           "pool_share": 25.08,
           "expected_1_in_years": 0.41,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -131,7 +131,7 @@
           "duration_sec": 4609.0,
           "pool_share": 25.08,
           "expected_1_in_years": 0.41,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -143,7 +143,7 @@
           "duration_sec": 4649.0,
           "pool_share": 30.58,
           "expected_1_in_years": 0.11,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -155,7 +155,7 @@
           "duration_sec": 5036.0,
           "pool_share": 30.58,
           "expected_1_in_years": 0.11,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -167,7 +167,7 @@
           "duration_sec": 4643.0,
           "pool_share": 29.86,
           "expected_1_in_years": 0.13,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -179,7 +179,7 @@
           "duration_sec": 2465.0,
           "pool_share": 32.7,
           "expected_1_in_years": 0.07,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -191,7 +191,7 @@
           "duration_sec": 1299.0,
           "pool_share": 32.7,
           "expected_1_in_years": 0.07,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -203,7 +203,7 @@
           "duration_sec": 5477.0,
           "pool_share": 32.7,
           "expected_1_in_years": 0.07,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -215,7 +215,7 @@
           "duration_sec": 2553.0,
           "pool_share": 28.6,
           "expected_1_in_years": 0.17,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -227,7 +227,7 @@
           "duration_sec": 5310.0,
           "pool_share": 28.53,
           "expected_1_in_years": 0.17,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -239,7 +239,7 @@
           "duration_sec": 4494.0,
           "pool_share": 32.04,
           "expected_1_in_years": 0.08,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -251,7 +251,7 @@
           "duration_sec": 2865.0,
           "pool_share": 33.4,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -263,7 +263,7 @@
           "duration_sec": 3509.0,
           "pool_share": 33.4,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -275,7 +275,7 @@
           "duration_sec": 2529.0,
           "pool_share": 33.4,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -287,7 +287,7 @@
           "duration_sec": 4405.0,
           "pool_share": 33.4,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -299,7 +299,7 @@
           "duration_sec": 2300.0,
           "pool_share": 33.4,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -311,7 +311,7 @@
           "duration_sec": 1338.0,
           "pool_share": 30.16,
           "expected_1_in_years": 0.12,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -323,7 +323,7 @@
           "duration_sec": 4973.0,
           "pool_share": 28.71,
           "expected_1_in_years": 0.17,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -335,7 +335,7 @@
           "duration_sec": 2438.0,
           "pool_share": 27.57,
           "expected_1_in_years": 0.22,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -347,7 +347,7 @@
           "duration_sec": 7806.0,
           "pool_share": 28.62,
           "expected_1_in_years": 0.17,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -359,7 +359,7 @@
           "duration_sec": 4142.0,
           "pool_share": 29.48,
           "expected_1_in_years": 0.14,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -371,7 +371,7 @@
           "duration_sec": 1308.0,
           "pool_share": 30.06,
           "expected_1_in_years": 0.12,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -383,7 +383,7 @@
           "duration_sec": 2579.0,
           "pool_share": 29.04,
           "expected_1_in_years": 0.15,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -395,7 +395,7 @@
           "duration_sec": 3639.0,
           "pool_share": 32.16,
           "expected_1_in_years": 0.08,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -407,7 +407,7 @@
           "duration_sec": 6139.0,
           "pool_share": 32.16,
           "expected_1_in_years": 0.08,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -419,7 +419,7 @@
           "duration_sec": 3796.0,
           "pool_share": 30.85,
           "expected_1_in_years": 0.1,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -431,7 +431,7 @@
           "duration_sec": 2493.0,
           "pool_share": 32.33,
           "expected_1_in_years": 0.08,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -443,7 +443,7 @@
           "duration_sec": 4653.0,
           "pool_share": 32.37,
           "expected_1_in_years": 0.08,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -455,7 +455,7 @@
           "duration_sec": 4095.0,
           "pool_share": 33.48,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -467,7 +467,7 @@
           "duration_sec": 5520.0,
           "pool_share": 33.48,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -479,7 +479,7 @@
           "duration_sec": 2947.0,
           "pool_share": 33.48,
           "expected_1_in_years": 0.06,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         },
         {
           "pool": "foundryusa",
@@ -491,7 +491,7 @@
           "duration_sec": 3167.0,
           "pool_share": 26.45,
           "expected_1_in_years": 0.29,
-          "propensity_score": 1.37
+          "propensity_score": 1.36
         }
       ]
     },
@@ -499,7 +499,7 @@
       "pool": "antpool",
       "total_events": 4,
       "max_streak": 8,
-      "pool_share": 21.05,
+      "pool_share": 21.04,
       "propensity": 1.46,
       "distribution": {
         "8": 1,
@@ -561,7 +561,7 @@
       "total_events": 1,
       "max_streak": 7,
       "pool_share": 12.74,
-      "propensity": 7.8,
+      "propensity": 7.78,
       "distribution": {
         "7": 1
       },
@@ -576,7 +576,7 @@
           "duration_sec": 2966.0,
           "pool_share": 14.39,
           "expected_1_in_years": 17.42,
-          "propensity_score": 7.8
+          "propensity_score": 7.78
         }
       ]
     }
@@ -584,43 +584,123 @@
   "kpi2_funnel": [
     {
       "pool": "foundryusa",
-      "share": 25.0,
-      "luck": 111.11,
-      "z": 0.67,
-      "blocks": 40,
-      "timestamp": "2026-12-26T02:20:03"
+      "share": 25.15,
+      "luck": 107.69,
+      "z": 0.46,
+      "blocks": 39,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "antpool",
+      "share": 20.93,
+      "luck": 79.62,
+      "z": -1.12,
+      "blocks": 24,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "f2pool",
+      "share": 14.58,
+      "luck": 119.05,
+      "z": 0.87,
+      "blocks": 25,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "spiderpool",
+      "share": 10.32,
+      "luck": 87.5,
+      "z": -0.48,
+      "blocks": 13,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "viabtc",
+      "share": 8.88,
+      "luck": 125.14,
+      "z": 0.9,
+      "blocks": 16,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "marapool",
+      "share": 5.11,
+      "luck": 81.55,
+      "z": -0.5,
+      "blocks": 6,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "luxor",
+      "share": 4.86,
+      "luck": 128.57,
+      "z": 0.76,
+      "blocks": 9,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "secpool",
+      "share": 4.61,
+      "luck": 120.43,
+      "z": 0.53,
+      "blocks": 8,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "oceanxyz",
+      "share": 2.28,
+      "luck": 91.3,
+      "z": -0.16,
+      "blocks": 3,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "braiinspool",
+      "share": 1.93,
+      "luck": 35.9,
+      "z": -1.07,
+      "blocks": 1,
+      "timestamp": "2026-12-27T02:49:35"
+    },
+    {
+      "pool": "foundryusa",
+      "share": 25.1,
+      "luck": 102.37,
+      "z": 0.14,
+      "blocks": 37,
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "antpool",
       "share": 21.13,
-      "luck": 92.02,
-      "z": -0.44,
-      "blocks": 28,
-      "timestamp": "2026-12-26T02:20:03"
+      "luck": 95.31,
+      "z": -0.26,
+      "blocks": 29,
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "f2pool",
-      "share": 14.43,
-      "luck": 110.65,
-      "z": 0.49,
-      "blocks": 23,
-      "timestamp": "2026-12-26T02:20:03"
+      "share": 14.34,
+      "luck": 125.95,
+      "z": 1.18,
+      "blocks": 26,
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "spiderpool",
-      "share": 10.02,
-      "luck": 131.68,
-      "z": 1.2,
-      "blocks": 19,
-      "timestamp": "2026-12-26T02:20:03"
+      "share": 10.07,
+      "luck": 124.14,
+      "z": 0.92,
+      "blocks": 18,
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "viabtc",
-      "share": 8.98,
-      "luck": 85.08,
-      "z": -0.54,
-      "blocks": 11,
-      "timestamp": "2026-12-26T02:20:03"
+      "share": 9.03,
+      "luck": 69.23,
+      "z": -1.11,
+      "blocks": 9,
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "marapool",
@@ -628,15 +708,15 @@
       "luck": 121.15,
       "z": 0.58,
       "blocks": 9,
-      "timestamp": "2026-12-26T02:20:03"
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "luxor",
-      "share": 4.86,
-      "luck": 85.71,
-      "z": -0.38,
-      "blocks": 6,
-      "timestamp": "2026-12-26T02:20:03"
+      "share": 4.81,
+      "luck": 101.03,
+      "z": 0.03,
+      "blocks": 7,
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "secpool",
@@ -644,15 +724,15 @@
       "luck": 60.87,
       "z": -1.0,
       "blocks": 4,
-      "timestamp": "2026-12-26T02:20:03"
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "oceanxyz",
-      "share": 2.58,
-      "luck": 0.0,
-      "z": -1.93,
-      "blocks": 0,
-      "timestamp": "2026-12-26T02:20:03"
+      "share": 2.53,
+      "luck": 27.45,
+      "z": -1.38,
+      "blocks": 1,
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "braiinspool",
@@ -660,55 +740,55 @@
       "luck": 34.15,
       "z": -1.13,
       "blocks": 1,
-      "timestamp": "2026-12-26T02:20:03"
+      "timestamp": "2026-12-26T04:22:39"
     },
     {
       "pool": "foundryusa",
       "share": 24.9,
-      "luck": 92.03,
-      "z": -0.48,
-      "blocks": 33,
-      "timestamp": "2026-12-24T23:52:06"
+      "luck": 97.61,
+      "z": -0.14,
+      "blocks": 35,
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "antpool",
       "share": 21.23,
-      "luck": 91.59,
-      "z": -0.47,
-      "blocks": 28,
-      "timestamp": "2026-12-24T23:52:06"
+      "luck": 88.32,
+      "z": -0.65,
+      "blocks": 27,
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "f2pool",
       "share": 14.29,
-      "luck": 126.39,
-      "z": 1.2,
-      "blocks": 26,
-      "timestamp": "2026-12-24T23:52:06"
+      "luck": 121.53,
+      "z": 0.98,
+      "blocks": 25,
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "spiderpool",
-      "share": 10.17,
-      "luck": 68.29,
-      "z": -1.21,
-      "blocks": 10,
-      "timestamp": "2026-12-24T23:52:06"
+      "share": 10.12,
+      "luck": 75.49,
+      "z": -0.94,
+      "blocks": 11,
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "viabtc",
-      "share": 9.18,
-      "luck": 90.81,
-      "z": -0.33,
-      "blocks": 12,
-      "timestamp": "2026-12-24T23:52:06"
+      "share": 9.23,
+      "luck": 97.85,
+      "z": -0.08,
+      "blocks": 13,
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "marapool",
       "share": 5.41,
-      "luck": 77.06,
-      "z": -0.64,
-      "blocks": 6,
-      "timestamp": "2026-12-24T23:52:06"
+      "luck": 64.22,
+      "z": -1.0,
+      "blocks": 5,
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "luxor",
@@ -716,7 +796,7 @@
       "luck": 82.35,
       "z": -0.48,
       "blocks": 6,
-      "timestamp": "2026-12-24T23:52:06"
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "secpool",
@@ -724,55 +804,55 @@
       "luck": 150.0,
       "z": 1.22,
       "blocks": 9,
-      "timestamp": "2026-12-24T23:52:06"
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "oceanxyz",
-      "share": 2.58,
-      "luck": 134.62,
-      "z": 0.67,
-      "blocks": 5,
-      "timestamp": "2026-12-24T23:52:06"
+      "share": 2.63,
+      "luck": 105.66,
+      "z": 0.11,
+      "blocks": 4,
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "braiinspool",
-      "share": 1.93,
-      "luck": 143.59,
-      "z": 0.73,
+      "share": 1.88,
+      "luck": 147.37,
+      "z": 0.78,
       "blocks": 4,
-      "timestamp": "2026-12-24T23:52:06"
+      "timestamp": "2026-12-25T01:04:40"
     },
     {
       "pool": "foundryusa",
-      "share": 25.0,
-      "luck": 102.78,
-      "z": 0.17,
-      "blocks": 37,
-      "timestamp": "2026-12-23T20:17:18"
+      "share": 24.9,
+      "luck": 108.76,
+      "z": 0.52,
+      "blocks": 39,
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "antpool",
-      "share": 21.03,
-      "luck": 102.36,
-      "z": 0.13,
-      "blocks": 31,
-      "timestamp": "2026-12-23T20:17:18"
+      "share": 21.18,
+      "luck": 88.52,
+      "z": -0.63,
+      "blocks": 27,
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "f2pool",
       "share": 14.04,
-      "luck": 123.67,
-      "z": 1.06,
-      "blocks": 25,
-      "timestamp": "2026-12-23T20:17:18"
+      "luck": 128.62,
+      "z": 1.29,
+      "blocks": 26,
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "spiderpool",
       "share": 9.87,
-      "luck": 112.56,
-      "z": 0.47,
-      "blocks": 16,
-      "timestamp": "2026-12-23T20:17:18"
+      "luck": 105.53,
+      "z": 0.21,
+      "blocks": 15,
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "viabtc",
@@ -780,15 +860,15 @@
       "luck": 65.97,
       "z": -1.26,
       "blocks": 9,
-      "timestamp": "2026-12-23T20:17:18"
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "marapool",
       "share": 5.51,
-      "luck": 113.51,
-      "z": 0.38,
-      "blocks": 9,
-      "timestamp": "2026-12-23T20:17:18"
+      "luck": 126.13,
+      "z": 0.74,
+      "blocks": 10,
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "luxor",
@@ -796,7 +876,7 @@
       "luck": 64.81,
       "z": -0.98,
       "blocks": 5,
-      "timestamp": "2026-12-23T20:17:18"
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "secpool",
@@ -804,15 +884,15 @@
       "luck": 87.5,
       "z": -0.3,
       "blocks": 5,
-      "timestamp": "2026-12-23T20:17:18"
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "oceanxyz",
-      "share": 2.73,
-      "luck": 76.36,
-      "z": -0.47,
-      "blocks": 3,
-      "timestamp": "2026-12-23T20:17:18"
+      "share": 2.68,
+      "luck": 103.7,
+      "z": 0.07,
+      "blocks": 4,
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "braiinspool",
@@ -820,47 +900,47 @@
       "luck": 155.56,
       "z": 0.89,
       "blocks": 4,
-      "timestamp": "2026-12-23T20:17:18"
+      "timestamp": "2026-12-23T21:28:11"
     },
     {
       "pool": "foundryusa",
       "share": 24.6,
-      "luck": 101.61,
-      "z": 0.1,
-      "blocks": 36,
-      "timestamp": "2026-12-22T17:36:38"
+      "luck": 98.79,
+      "z": -0.07,
+      "blocks": 35,
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "antpool",
-      "share": 21.33,
-      "luck": 100.93,
-      "z": 0.05,
-      "blocks": 31,
-      "timestamp": "2026-12-22T17:36:38"
+      "share": 21.38,
+      "luck": 110.44,
+      "z": 0.58,
+      "blocks": 34,
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "f2pool",
-      "share": 13.49,
-      "luck": 144.12,
-      "z": 1.94,
-      "blocks": 28,
-      "timestamp": "2026-12-22T17:36:38"
+      "share": 13.39,
+      "luck": 150.37,
+      "z": 2.21,
+      "blocks": 29,
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "spiderpool",
-      "share": 9.72,
-      "luck": 92.86,
-      "z": -0.27,
-      "blocks": 13,
-      "timestamp": "2026-12-22T17:36:38"
+      "share": 9.82,
+      "luck": 84.85,
+      "z": -0.57,
+      "blocks": 12,
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "viabtc",
-      "share": 9.47,
-      "luck": 87.96,
-      "z": -0.44,
-      "blocks": 12,
-      "timestamp": "2026-12-22T17:36:38"
+      "share": 9.42,
+      "luck": 95.79,
+      "z": -0.16,
+      "blocks": 13,
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "luxor",
@@ -868,31 +948,31 @@
       "luck": 73.68,
       "z": -0.75,
       "blocks": 6,
-      "timestamp": "2026-12-22T17:36:38"
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "marapool",
-      "share": 5.61,
-      "luck": 99.12,
-      "z": -0.03,
+      "share": 5.51,
+      "luck": 100.9,
+      "z": 0.03,
       "blocks": 8,
-      "timestamp": "2026-12-22T17:36:38"
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "secpool",
       "share": 4.22,
-      "luck": 65.88,
-      "z": -0.84,
-      "blocks": 4,
-      "timestamp": "2026-12-22T17:36:38"
+      "luck": 49.41,
+      "z": -1.25,
+      "blocks": 3,
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "oceanxyz",
-      "share": 2.83,
-      "luck": 49.12,
-      "z": -1.03,
-      "blocks": 2,
-      "timestamp": "2026-12-22T17:36:38"
+      "share": 2.88,
+      "luck": 24.14,
+      "z": -1.54,
+      "blocks": 1,
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "braiinspool",
@@ -900,7 +980,7 @@
       "luck": 113.51,
       "z": 0.22,
       "blocks": 3,
-      "timestamp": "2026-12-22T17:36:38"
+      "timestamp": "2026-12-22T18:38:47"
     },
     {
       "pool": "foundryusa",
@@ -908,71 +988,71 @@
       "luck": 103.07,
       "z": 0.18,
       "blocks": 36,
-      "timestamp": "2026-12-21T11:26:44"
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "antpool",
-      "share": 21.23,
-      "luck": 101.4,
-      "z": 0.08,
-      "blocks": 31,
-      "timestamp": "2026-12-21T11:26:44"
+      "share": 21.38,
+      "luck": 94.2,
+      "z": -0.32,
+      "blocks": 29,
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "f2pool",
-      "share": 14.24,
-      "luck": 63.41,
-      "z": -1.66,
+      "share": 14.14,
+      "luck": 63.86,
+      "z": -1.63,
       "blocks": 13,
-      "timestamp": "2026-12-21T11:26:44"
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "viabtc",
-      "share": 9.62,
-      "luck": 86.6,
-      "z": -0.5,
-      "blocks": 12,
-      "timestamp": "2026-12-21T11:26:44"
+      "share": 9.57,
+      "luck": 79.79,
+      "z": -0.75,
+      "blocks": 11,
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "spiderpool",
       "share": 9.38,
-      "luck": 140.74,
-      "z": 1.5,
-      "blocks": 19,
-      "timestamp": "2026-12-21T11:26:44"
+      "luck": 148.15,
+      "z": 1.77,
+      "blocks": 20,
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "marapool",
-      "share": 5.8,
-      "luck": 83.76,
-      "z": -0.47,
+      "share": 5.75,
+      "luck": 84.48,
+      "z": -0.45,
       "blocks": 7,
-      "timestamp": "2026-12-21T11:26:44"
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "luxor",
-      "share": 5.46,
-      "luck": 140.0,
-      "z": 1.12,
-      "blocks": 11,
-      "timestamp": "2026-12-21T11:26:44"
+      "share": 5.51,
+      "luck": 126.13,
+      "z": 0.74,
+      "blocks": 10,
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "secpool",
       "share": 4.17,
-      "luck": 83.33,
-      "z": -0.41,
-      "blocks": 5,
-      "timestamp": "2026-12-21T11:26:44"
+      "luck": 100.0,
+      "z": 0.0,
+      "blocks": 6,
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "oceanxyz",
       "share": 2.98,
-      "luck": 46.67,
-      "z": -1.1,
-      "blocks": 2,
-      "timestamp": "2026-12-21T11:26:44"
+      "luck": 70.0,
+      "z": -0.62,
+      "blocks": 3,
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "braiinspool",
@@ -980,31 +1060,31 @@
       "luck": 205.88,
       "z": 1.65,
       "blocks": 5,
-      "timestamp": "2026-12-21T11:26:44"
+      "timestamp": "2026-12-21T13:22:10"
     },
     {
       "pool": "foundryusa",
-      "share": 24.01,
-      "luck": 104.13,
-      "z": 0.24,
-      "blocks": 36,
-      "timestamp": "2026-12-20T10:30:54"
+      "share": 24.06,
+      "luck": 101.03,
+      "z": 0.06,
+      "blocks": 35,
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "antpool",
-      "share": 21.38,
-      "luck": 87.7,
-      "z": -0.68,
-      "blocks": 27,
-      "timestamp": "2026-12-20T10:30:54"
+      "share": 21.23,
+      "luck": 98.13,
+      "z": -0.1,
+      "blocks": 30,
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "f2pool",
-      "share": 14.24,
-      "luck": 97.56,
-      "z": -0.11,
-      "blocks": 20,
-      "timestamp": "2026-12-20T10:30:54"
+      "share": 14.29,
+      "luck": 87.5,
+      "z": -0.57,
+      "blocks": 18,
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "viabtc",
@@ -1012,15 +1092,15 @@
       "luck": 107.69,
       "z": 0.29,
       "blocks": 15,
-      "timestamp": "2026-12-20T10:30:54"
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "spiderpool",
-      "share": 9.42,
-      "luck": 117.89,
-      "z": 0.66,
+      "share": 9.47,
+      "luck": 117.28,
+      "z": 0.64,
       "blocks": 16,
-      "timestamp": "2026-12-20T10:30:54"
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "marapool",
@@ -1028,7 +1108,7 @@
       "luck": 108.62,
       "z": 0.25,
       "blocks": 9,
-      "timestamp": "2026-12-20T10:30:54"
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "luxor",
@@ -1036,7 +1116,7 @@
       "luck": 63.64,
       "z": -1.02,
       "blocks": 5,
-      "timestamp": "2026-12-20T10:30:54"
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "secpool",
@@ -1044,7 +1124,7 @@
       "luck": 166.67,
       "z": 1.63,
       "blocks": 10,
-      "timestamp": "2026-12-20T10:30:54"
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "oceanxyz",
@@ -1052,7 +1132,7 @@
       "luck": 94.92,
       "z": -0.1,
       "blocks": 4,
-      "timestamp": "2026-12-20T10:30:54"
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "braiinspool",
@@ -1060,63 +1140,63 @@
       "luck": 87.5,
       "z": -0.19,
       "blocks": 2,
-      "timestamp": "2026-12-20T10:30:54"
+      "timestamp": "2026-12-20T11:45:56"
     },
     {
       "pool": "foundryusa",
-      "share": 23.76,
-      "luck": 102.3,
-      "z": 0.13,
+      "share": 23.71,
+      "luck": 102.51,
+      "z": 0.15,
       "blocks": 35,
-      "timestamp": "2026-12-19T07:15:00"
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "antpool",
-      "share": 21.33,
-      "luck": 113.95,
-      "z": 0.77,
-      "blocks": 35,
-      "timestamp": "2026-12-19T07:15:00"
+      "share": 21.38,
+      "luck": 107.19,
+      "z": 0.4,
+      "blocks": 33,
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "f2pool",
-      "share": 14.83,
-      "luck": 70.23,
-      "z": -1.38,
-      "blocks": 15,
-      "timestamp": "2026-12-19T07:15:00"
+      "share": 14.73,
+      "luck": 75.42,
+      "z": -1.13,
+      "blocks": 16,
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "viabtc",
       "share": 9.38,
-      "luck": 118.52,
-      "z": 0.68,
-      "blocks": 16,
-      "timestamp": "2026-12-19T07:15:00"
+      "luck": 125.93,
+      "z": 0.95,
+      "blocks": 17,
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "spiderpool",
       "share": 9.08,
-      "luck": 107.1,
-      "z": 0.26,
-      "blocks": 14,
-      "timestamp": "2026-12-19T07:15:00"
+      "luck": 114.75,
+      "z": 0.53,
+      "blocks": 15,
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "marapool",
-      "share": 6.05,
-      "luck": 91.8,
-      "z": -0.24,
-      "blocks": 8,
-      "timestamp": "2026-12-19T07:15:00"
+      "share": 6.1,
+      "luck": 79.67,
+      "z": -0.6,
+      "blocks": 7,
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "luxor",
-      "share": 5.36,
-      "luck": 103.7,
-      "z": 0.1,
+      "share": 5.41,
+      "luck": 102.75,
+      "z": 0.08,
       "blocks": 8,
-      "timestamp": "2026-12-19T07:15:00"
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "secpool",
@@ -1124,7 +1204,7 @@
       "luck": 118.07,
       "z": 0.44,
       "blocks": 7,
-      "timestamp": "2026-12-19T07:15:00"
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "oceanxyz",
@@ -1132,7 +1212,7 @@
       "luck": 45.16,
       "z": -1.15,
       "blocks": 2,
-      "timestamp": "2026-12-19T07:15:00"
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "braiinspool",
@@ -1140,39 +1220,39 @@
       "luck": 127.27,
       "z": 0.42,
       "blocks": 3,
-      "timestamp": "2026-12-19T07:15:00"
+      "timestamp": "2026-12-19T09:22:28"
     },
     {
       "pool": "foundryusa",
-      "share": 23.56,
-      "luck": 114.95,
-      "z": 0.87,
-      "blocks": 39,
-      "timestamp": "2026-12-18T03:38:25"
+      "share": 23.66,
+      "luck": 111.53,
+      "z": 0.67,
+      "blocks": 38,
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "antpool",
-      "share": 21.58,
-      "luck": 80.46,
-      "z": -1.09,
-      "blocks": 25,
-      "timestamp": "2026-12-18T03:38:25"
+      "share": 21.53,
+      "luck": 90.32,
+      "z": -0.54,
+      "blocks": 28,
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "f2pool",
-      "share": 15.18,
-      "luck": 105.23,
-      "z": 0.24,
+      "share": 15.03,
+      "luck": 106.27,
+      "z": 0.29,
       "blocks": 23,
-      "timestamp": "2026-12-18T03:38:25"
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "spiderpool",
-      "share": 9.38,
-      "luck": 81.48,
-      "z": -0.68,
-      "blocks": 11,
-      "timestamp": "2026-12-18T03:38:25"
+      "share": 9.52,
+      "luck": 58.33,
+      "z": -1.54,
+      "blocks": 8,
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "viabtc",
@@ -1180,7 +1260,7 @@
       "luck": 105.38,
       "z": 0.2,
       "blocks": 14,
-      "timestamp": "2026-12-18T03:38:25"
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "marapool",
@@ -1188,15 +1268,15 @@
       "luck": 117.65,
       "z": 0.51,
       "blocks": 10,
-      "timestamp": "2026-12-18T03:38:25"
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "luxor",
-      "share": 5.16,
-      "luck": 94.23,
-      "z": -0.16,
-      "blocks": 7,
-      "timestamp": "2026-12-18T03:38:25"
+      "share": 5.11,
+      "luck": 108.74,
+      "z": 0.24,
+      "blocks": 8,
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "secpool",
@@ -1204,7 +1284,7 @@
       "luck": 122.5,
       "z": 0.54,
       "blocks": 7,
-      "timestamp": "2026-12-18T03:38:25"
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "oceanxyz",
@@ -1212,7 +1292,7 @@
       "luck": 64.62,
       "z": -0.76,
       "blocks": 3,
-      "timestamp": "2026-12-18T03:38:25"
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "braiinspool",
@@ -1220,79 +1300,79 @@
       "luck": 135.48,
       "z": 0.53,
       "blocks": 3,
-      "timestamp": "2026-12-18T03:38:25"
+      "timestamp": "2026-12-18T04:44:45"
     },
     {
       "pool": "foundryusa",
-      "share": 23.21,
-      "luck": 104.7,
-      "z": 0.27,
-      "blocks": 35,
-      "timestamp": "2026-12-16T23:47:07"
+      "share": 23.26,
+      "luck": 107.46,
+      "z": 0.43,
+      "blocks": 36,
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "antpool",
-      "share": 21.73,
-      "luck": 99.09,
-      "z": -0.05,
-      "blocks": 31,
-      "timestamp": "2026-12-16T23:47:07"
+      "share": 21.78,
+      "luck": 89.29,
+      "z": -0.6,
+      "blocks": 28,
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "f2pool",
       "share": 15.43,
-      "luck": 90.03,
-      "z": -0.47,
-      "blocks": 20,
-      "timestamp": "2026-12-16T23:47:07"
+      "luck": 94.53,
+      "z": -0.26,
+      "blocks": 21,
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "viabtc",
-      "share": 9.23,
-      "luck": 105.38,
-      "z": 0.2,
+      "share": 9.18,
+      "luck": 105.95,
+      "z": 0.22,
       "blocks": 14,
-      "timestamp": "2026-12-16T23:47:07"
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "spiderpool",
       "share": 9.18,
-      "luck": 98.38,
-      "z": -0.06,
-      "blocks": 13,
-      "timestamp": "2026-12-16T23:47:07"
+      "luck": 113.51,
+      "z": 0.49,
+      "blocks": 15,
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "marapool",
-      "share": 6.45,
-      "luck": 43.08,
-      "z": -1.73,
-      "blocks": 4,
-      "timestamp": "2026-12-16T23:47:07"
+      "share": 6.55,
+      "luck": 31.82,
+      "z": -2.09,
+      "blocks": 3,
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "luxor",
-      "share": 5.31,
-      "luck": 91.59,
-      "z": -0.23,
+      "share": 5.26,
+      "luck": 92.45,
+      "z": -0.21,
       "blocks": 7,
-      "timestamp": "2026-12-16T23:47:07"
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "secpool",
-      "share": 3.57,
-      "luck": 213.89,
-      "z": 2.58,
+      "share": 3.52,
+      "luck": 216.9,
+      "z": 2.63,
       "blocks": 11,
-      "timestamp": "2026-12-16T23:47:07"
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "oceanxyz",
-      "share": 3.27,
-      "luck": 106.06,
-      "z": 0.13,
+      "share": 3.22,
+      "luck": 107.69,
+      "z": 0.17,
       "blocks": 5,
-      "timestamp": "2026-12-16T23:47:07"
+      "timestamp": "2026-12-17T00:24:13"
     },
     {
       "pool": "braiinspool",
@@ -1300,87 +1380,7 @@
       "luck": 46.67,
       "z": -0.78,
       "blocks": 1,
-      "timestamp": "2026-12-16T23:47:07"
-    },
-    {
-      "pool": "foundryusa",
-      "share": 23.26,
-      "luck": 92.54,
-      "z": -0.43,
-      "blocks": 31,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "antpool",
-      "share": 22.17,
-      "luck": 68.9,
-      "z": -1.76,
-      "blocks": 22,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "f2pool",
-      "share": 15.18,
-      "luck": 132.68,
-      "z": 1.53,
-      "blocks": 29,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "viabtc",
-      "share": 9.33,
-      "luck": 111.7,
-      "z": 0.43,
-      "blocks": 15,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "spiderpool",
-      "share": 8.88,
-      "luck": 109.5,
-      "z": 0.34,
-      "blocks": 14,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "marapool",
-      "share": 6.2,
-      "luck": 112.0,
-      "z": 0.36,
-      "blocks": 10,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "luxor",
-      "share": 5.46,
-      "luck": 89.09,
-      "z": -0.31,
-      "blocks": 7,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "secpool",
-      "share": 3.52,
-      "luck": 157.75,
-      "z": 1.3,
-      "blocks": 8,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "oceanxyz",
-      "share": 3.37,
-      "luck": 82.35,
-      "z": -0.39,
-      "blocks": 4,
-      "timestamp": "2026-12-15T22:45:50"
-    },
-    {
-      "pool": "braiinspool",
-      "share": 1.54,
-      "luck": 45.16,
-      "z": -0.82,
-      "blocks": 1,
-      "timestamp": "2026-12-15T22:45:50"
+      "timestamp": "2026-12-17T00:24:13"
     }
   ],
   "kpi3_entropy": [
@@ -3211,8 +3211,8 @@
     {
       "date": "2026-12-20",
       "pool": "foundryusa",
-      "cv": 0.987,
-      "blocks": 195
+      "cv": 0.994,
+      "blocks": 226
     },
     {
       "date": "2021-01-02",
@@ -5087,6 +5087,12 @@
       "blocks": 181
     },
     {
+      "date": "2026-12-26",
+      "pool": "antpool",
+      "cv": 1.062,
+      "blocks": 29
+    },
+    {
       "date": "2021-01-02",
       "pool": "f2pool",
       "cv": 0.915,
@@ -6959,6 +6965,12 @@
       "blocks": 136
     },
     {
+      "date": "2026-12-26",
+      "pool": "f2pool",
+      "cv": 1.183,
+      "blocks": 32
+    },
+    {
       "date": "2021-01-02",
       "pool": "viabtc",
       "cv": 0.992,
@@ -8829,6 +8841,12 @@
       "pool": "viabtc",
       "cv": 1.067,
       "blocks": 76
+    },
+    {
+      "date": "2026-12-26",
+      "pool": "viabtc",
+      "cv": 0.99,
+      "blocks": 17
     },
     {
       "date": "2021-01-02",
@@ -13231,8 +13249,8 @@
     {
       "date": "2026-12-24",
       "pool": "marapool",
-      "cv": 1.534,
-      "blocks": 14
+      "cv": 1.715,
+      "blocks": 20
     },
     {
       "date": "2021-01-02",
@@ -15391,8 +15409,8 @@
     {
       "date": "2026-12-21",
       "pool": "spiderpool",
-      "cv": 0.987,
-      "blocks": 69
+      "cv": 0.985,
+      "blocks": 82
     },
     {
       "date": "2021-01-02",
@@ -18749,6 +18767,12 @@
       "blocks": 41
     },
     {
+      "date": "2026-12-25",
+      "pool": "luxor",
+      "cv": 0.998,
+      "blocks": 16
+    },
+    {
       "date": "2023-12-24",
       "pool": "secpool",
       "cv": 0.727,
@@ -19681,8 +19705,8 @@
     {
       "date": "2026-12-20",
       "pool": "secpool",
-      "cv": 1.196,
-      "blocks": 31
+      "cv": 1.13,
+      "blocks": 37
     },
     {
       "date": "2021-01-10",
@@ -21074,14 +21098,14 @@
   "kpi4_sync": [
     {
       "pool": "foundryusa",
-      "avg_strike_delta": 598.58,
+      "avg_strike_delta": 598.51,
       "median_strike_delta": 418.0,
       "buckets": {
         "sub_30s": 801,
         "sub_60s": 1099,
-        "sub_2m": 1893,
-        "sub_5m": 4598,
-        "slow": 13143
+        "sub_2m": 1894,
+        "sub_5m": 4601,
+        "slow": 13152
       },
       "buckets_empty": {
         "sub_30s": 0,
@@ -21090,9 +21114,9 @@
         "sub_5m": 0,
         "slow": 0
       },
-      "total_consecutive": 21534,
-      "total_blocks": 77904,
-      "expected_consecutive": 21606.92,
+      "total_consecutive": 21547,
+      "total_blocks": 77944,
+      "expected_consecutive": 21617.36,
       "monthly_lift": [
         {
           "month": "2021-01",
@@ -21664,11 +21688,11 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 808,
-          "monthly_share": 23.94,
-          "consec_pairs": 201,
-          "expected_consec": 193.44,
-          "lift": 1.039
+          "pool_blocks": 848,
+          "monthly_share": 24.04,
+          "consec_pairs": 214,
+          "expected_consec": 203.89,
+          "lift": 1.05
         }
       ],
       "consec_timing": {
@@ -21864,11 +21888,11 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 3074,
-          "pool_consecutive": 765,
-          "window_share": 0.2507,
-          "expected_consec": 770.69,
-          "lift": 0.993
+          "pool_blocks": 3114,
+          "pool_consecutive": 778,
+          "window_share": 0.2509,
+          "expected_consec": 781.2,
+          "lift": 0.996
         }
       ]
     },
@@ -21891,8 +21915,8 @@
         "slow": 3
       },
       "total_consecutive": 12023,
-      "total_blocks": 60741,
-      "expected_consecutive": 12134.69,
+      "total_blocks": 60766,
+      "expected_consecutive": 12138.45,
       "monthly_lift": [
         {
           "month": "2021-01",
@@ -22464,11 +22488,11 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 723,
-          "monthly_share": 21.42,
+          "pool_blocks": 748,
+          "monthly_share": 21.21,
           "consec_pairs": 152,
-          "expected_consec": 154.88,
-          "lift": 0.981
+          "expected_consec": 158.63,
+          "lift": 0.958
         }
       ],
       "consec_timing": {
@@ -22664,24 +22688,24 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 2552,
+          "pool_blocks": 2577,
           "pool_consecutive": 526,
-          "window_share": 0.2081,
-          "expected_consec": 531.17,
-          "lift": 0.99
+          "window_share": 0.2076,
+          "expected_consec": 535.0,
+          "lift": 0.983
         }
       ]
     },
     {
       "pool": "f2pool",
-      "avg_strike_delta": 594.3,
+      "avg_strike_delta": 594.07,
       "median_strike_delta": 406.0,
       "buckets": {
         "sub_30s": 219,
-        "sub_60s": 305,
+        "sub_60s": 306,
         "sub_2m": 515,
-        "sub_5m": 1304,
-        "slow": 3489
+        "sub_5m": 1306,
+        "slow": 3492
       },
       "buckets_empty": {
         "sub_30s": 14,
@@ -22690,9 +22714,9 @@
         "sub_5m": 0,
         "slow": 2
       },
-      "total_consecutive": 5832,
-      "total_blocks": 42383,
-      "expected_consecutive": 5837.89,
+      "total_consecutive": 5838,
+      "total_blocks": 42412,
+      "expected_consecutive": 5843.21,
       "monthly_lift": [
         {
           "month": "2021-01",
@@ -23264,17 +23288,17 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 513,
-          "monthly_share": 15.2,
-          "consec_pairs": 71,
-          "expected_consec": 77.98,
-          "lift": 0.911
+          "pool_blocks": 542,
+          "monthly_share": 15.37,
+          "consec_pairs": 77,
+          "expected_consec": 83.29,
+          "lift": 0.924
         }
       ],
       "consec_timing": {
         "median_delta_sec": 406.0,
-        "pct_sub30s": 3.76,
-        "pct_sub60s": 8.98,
+        "pct_sub30s": 3.75,
+        "pct_sub60s": 8.99,
         "fast_flag": false
       },
       "quarterly_lift": [
@@ -23464,24 +23488,24 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 2006,
-          "pool_consecutive": 317,
-          "window_share": 0.1636,
-          "expected_consec": 328.2,
-          "lift": 0.966
+          "pool_blocks": 2035,
+          "pool_consecutive": 323,
+          "window_share": 0.1639,
+          "expected_consec": 333.62,
+          "lift": 0.968
         }
       ]
     },
     {
       "pool": "viabtc",
-      "avg_strike_delta": 619.5,
+      "avg_strike_delta": 619.43,
       "median_strike_delta": 428.0,
       "buckets": {
         "sub_30s": 175,
         "sub_60s": 164,
         "sub_2m": 328,
         "sub_5m": 764,
-        "slow": 2276
+        "slow": 2277
       },
       "buckets_empty": {
         "sub_30s": 5,
@@ -23490,9 +23514,9 @@
         "sub_5m": 2,
         "slow": 0
       },
-      "total_consecutive": 3707,
-      "total_blocks": 34624,
-      "expected_consecutive": 3896.18,
+      "total_consecutive": 3708,
+      "total_blocks": 34640,
+      "expected_consecutive": 3897.83,
       "monthly_lift": [
         {
           "month": "2021-01",
@@ -24064,11 +24088,11 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 307,
-          "monthly_share": 9.1,
-          "consec_pairs": 28,
-          "expected_consec": 27.93,
-          "lift": 1.003
+          "pool_blocks": 323,
+          "monthly_share": 9.16,
+          "consec_pairs": 29,
+          "expected_consec": 29.58,
+          "lift": 0.98
         }
       ],
       "consec_timing": {
@@ -24264,11 +24288,11 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 1157,
-          "pool_consecutive": 107,
-          "window_share": 0.0944,
-          "expected_consec": 109.18,
-          "lift": 0.98
+          "pool_blocks": 1173,
+          "pool_consecutive": 108,
+          "window_share": 0.0945,
+          "expected_consec": 110.85,
+          "lift": 0.974
         }
       ]
     },
@@ -25778,7 +25802,7 @@
           "quarter": "2026Q4",
           "pool_blocks": 29,
           "pool_consecutive": 0,
-          "window_share": 0.0024,
+          "window_share": 0.0023,
           "expected_consec": 0.07,
           "lift": 0.0
         }
@@ -25803,8 +25827,8 @@
         "slow": 0
       },
       "total_consecutive": 424,
-      "total_blocks": 10170,
-      "expected_consecutive": 432.06,
+      "total_blocks": 10176,
+      "expected_consecutive": 432.24,
       "monthly_lift": [
         {
           "month": "2021-05",
@@ -26336,11 +26360,11 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 202,
-          "monthly_share": 5.99,
+          "pool_blocks": 208,
+          "monthly_share": 5.9,
           "consec_pairs": 10,
-          "expected_consec": 12.09,
-          "lift": 0.827
+          "expected_consec": 12.27,
+          "lift": 0.815
         }
       ],
       "consec_timing": {
@@ -26528,11 +26552,11 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 654,
+          "pool_blocks": 660,
           "pool_consecutive": 27,
-          "window_share": 0.0533,
-          "expected_consec": 34.88,
-          "lift": 0.774
+          "window_share": 0.0532,
+          "expected_consec": 35.09,
+          "lift": 0.769
         }
       ]
     },
@@ -27322,9 +27346,9 @@
           "quarter": "2026Q4",
           "pool_blocks": 80,
           "pool_consecutive": 1,
-          "window_share": 0.0065,
+          "window_share": 0.0064,
           "expected_consec": 0.52,
-          "lift": 1.916
+          "lift": 1.94
         }
       ]
     },
@@ -27347,8 +27371,8 @@
         "slow": 0
       },
       "total_consecutive": 638,
-      "total_blocks": 9296,
-      "expected_consecutive": 676.19,
+      "total_blocks": 9309,
+      "expected_consecutive": 677.29,
       "monthly_lift": [
         {
           "month": "2021-01",
@@ -27672,11 +27696,11 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 321,
-          "monthly_share": 9.51,
+          "pool_blocks": 334,
+          "monthly_share": 9.47,
           "consec_pairs": 28,
-          "expected_consec": 30.53,
-          "lift": 0.917
+          "expected_consec": 31.63,
+          "lift": 0.885
         }
       ],
       "consec_timing": {
@@ -27800,11 +27824,11 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 887,
+          "pool_blocks": 900,
           "pool_consecutive": 63,
-          "window_share": 0.0723,
-          "expected_consec": 64.17,
-          "lift": 0.982
+          "window_share": 0.0725,
+          "expected_consec": 65.25,
+          "lift": 0.965
         }
       ]
     },
@@ -27827,8 +27851,8 @@
         "slow": 0
       },
       "total_consecutive": 318,
-      "total_blocks": 8332,
-      "expected_consecutive": 305.59,
+      "total_blocks": 8333,
+      "expected_consecutive": 305.58,
       "monthly_lift": [
         {
           "month": "2021-01",
@@ -28400,11 +28424,11 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 56,
-          "monthly_share": 1.66,
+          "pool_blocks": 57,
+          "monthly_share": 1.62,
           "consec_pairs": 2,
-          "expected_consec": 0.93,
-          "lift": 2.152
+          "expected_consec": 0.92,
+          "lift": 2.171
         }
       ],
       "consec_timing": {
@@ -28600,24 +28624,24 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 193,
+          "pool_blocks": 194,
           "pool_consecutive": 3,
-          "window_share": 0.0157,
-          "expected_consec": 3.04,
-          "lift": 0.987
+          "window_share": 0.0156,
+          "expected_consec": 3.03,
+          "lift": 0.989
         }
       ]
     },
     {
       "pool": "luxor",
-      "avg_strike_delta": 597.45,
-      "median_strike_delta": 458.0,
+      "avg_strike_delta": 603.3,
+      "median_strike_delta": 461.5,
       "buckets": {
         "sub_30s": 7,
         "sub_60s": 9,
         "sub_2m": 19,
         "sub_5m": 57,
-        "slow": 166
+        "slow": 168
       },
       "buckets_empty": {
         "sub_30s": 0,
@@ -28626,9 +28650,9 @@
         "sub_5m": 0,
         "slow": 0
       },
-      "total_consecutive": 258,
-      "total_blocks": 7647,
-      "expected_consecutive": 232.1,
+      "total_consecutive": 260,
+      "total_blocks": 7657,
+      "expected_consecutive": 232.72,
       "monthly_lift": [
         {
           "month": "2021-09",
@@ -29136,17 +29160,17 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 173,
-          "monthly_share": 5.13,
-          "consec_pairs": 9,
-          "expected_consec": 8.87,
-          "lift": 1.015
+          "pool_blocks": 183,
+          "monthly_share": 5.19,
+          "consec_pairs": 11,
+          "expected_consec": 9.5,
+          "lift": 1.158
         }
       ],
       "consec_timing": {
-        "median_delta_sec": 458.0,
-        "pct_sub30s": 2.71,
-        "pct_sub60s": 6.2,
+        "median_delta_sec": 461.5,
+        "pct_sub30s": 2.69,
+        "pct_sub60s": 6.15,
         "fast_flag": false
       },
       "quarterly_lift": [
@@ -29320,23 +29344,23 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 589,
-          "pool_consecutive": 29,
-          "window_share": 0.048,
-          "expected_consec": 28.29,
-          "lift": 1.025
+          "pool_blocks": 599,
+          "pool_consecutive": 31,
+          "window_share": 0.0483,
+          "expected_consec": 28.91,
+          "lift": 1.072
         }
       ]
     },
     {
       "pool": "secpool",
-      "avg_strike_delta": 528.37,
-      "median_strike_delta": 352.5,
+      "avg_strike_delta": 527.13,
+      "median_strike_delta": 350.0,
       "buckets": {
         "sub_30s": 13,
         "sub_60s": 9,
         "sub_2m": 15,
-        "sub_5m": 57,
+        "sub_5m": 58,
         "slow": 120
       },
       "buckets_empty": {
@@ -29346,9 +29370,9 @@
         "sub_5m": 0,
         "slow": 0
       },
-      "total_consecutive": 214,
-      "total_blocks": 5217,
-      "expected_consecutive": 189.26,
+      "total_consecutive": 215,
+      "total_blocks": 5225,
+      "expected_consecutive": 189.66,
       "monthly_lift": [
         {
           "month": "2023-12",
@@ -29640,17 +29664,17 @@
         },
         {
           "month": "2026-12",
-          "pool_blocks": 137,
-          "monthly_share": 4.06,
-          "consec_pairs": 5,
-          "expected_consec": 5.56,
-          "lift": 0.899
+          "pool_blocks": 145,
+          "monthly_share": 4.11,
+          "consec_pairs": 6,
+          "expected_consec": 5.96,
+          "lift": 1.007
         }
       ],
       "consec_timing": {
-        "median_delta_sec": 352.5,
-        "pct_sub30s": 6.07,
-        "pct_sub60s": 10.28,
+        "median_delta_sec": 350.0,
+        "pct_sub30s": 6.05,
+        "pct_sub60s": 10.23,
         "fast_flag": true
       },
       "quarterly_lift": [
@@ -29752,11 +29776,11 @@
         },
         {
           "quarter": "2026Q4",
-          "pool_blocks": 489,
-          "pool_consecutive": 25,
-          "window_share": 0.0399,
-          "expected_consec": 19.5,
-          "lift": 1.282
+          "pool_blocks": 497,
+          "pool_consecutive": 26,
+          "window_share": 0.04,
+          "expected_consec": 19.9,
+          "lift": 1.307
         }
       ]
     },
@@ -30517,10 +30541,10 @@
     "leaderboard": [
       {
         "pool": "spiderpool",
-        "total_all": 9296,
+        "total_all": 9309,
         "empty_all": 128,
         "ratio_all": 1.38,
-        "total_30d": 375,
+        "total_30d": 376,
         "empty_30d": 2,
         "ratio_30d": 0.53
       },
@@ -30553,10 +30577,10 @@
       },
       {
         "pool": "secpool",
-        "total_all": 5217,
+        "total_all": 5225,
         "empty_all": 26,
         "ratio_all": 0.5,
-        "total_30d": 159,
+        "total_30d": 165,
         "empty_30d": 0,
         "ratio_30d": 0.0
       },
@@ -30580,7 +30604,7 @@
       },
       {
         "pool": "oceanxyz",
-        "total_all": 1934,
+        "total_all": 1938,
         "empty_all": 7,
         "ratio_all": 0.36,
         "total_30d": 125,
@@ -30589,10 +30613,10 @@
       },
       {
         "pool": "antpool",
-        "total_all": 60741,
+        "total_all": 60766,
         "empty_all": 213,
         "ratio_all": 0.35,
-        "total_30d": 864,
+        "total_30d": 858,
         "empty_30d": 5,
         "ratio_30d": 0.58
       },
@@ -30616,28 +30640,28 @@
       },
       {
         "pool": "braiinspool",
-        "total_all": 8332,
+        "total_all": 8333,
         "empty_all": 27,
         "ratio_all": 0.32,
-        "total_30d": 59,
+        "total_30d": 60,
         "empty_30d": 0,
         "ratio_30d": 0.0
       },
       {
         "pool": "viabtc",
-        "total_all": 34624,
+        "total_all": 34640,
         "empty_all": 110,
         "ratio_all": 0.32,
-        "total_30d": 360,
+        "total_30d": 367,
         "empty_30d": 0,
         "ratio_30d": 0.0
       },
       {
         "pool": "f2pool",
-        "total_all": 42383,
+        "total_all": 42412,
         "empty_all": 132,
         "ratio_all": 0.31,
-        "total_30d": 610,
+        "total_30d": 618,
         "empty_30d": 1,
         "ratio_30d": 0.16
       },
@@ -30652,10 +30676,10 @@
       },
       {
         "pool": "luxor",
-        "total_all": 7647,
+        "total_all": 7657,
         "empty_all": 20,
         "ratio_all": 0.26,
-        "total_30d": 208,
+        "total_30d": 209,
         "empty_30d": 0,
         "ratio_30d": 0.0
       },
@@ -30697,10 +30721,10 @@
       },
       {
         "pool": "marapool",
-        "total_all": 10170,
+        "total_all": 10176,
         "empty_all": 8,
         "ratio_all": 0.08,
-        "total_30d": 229,
+        "total_30d": 227,
         "empty_30d": 0,
         "ratio_30d": 0.0
       },
@@ -30742,10 +30766,10 @@
       },
       {
         "pool": "foundryusa",
-        "total_all": 77904,
+        "total_all": 77944,
         "empty_all": 0,
         "ratio_all": 0.0,
-        "total_30d": 980,
+        "total_30d": 983,
         "empty_30d": 0,
         "ratio_30d": 0.0
       },
@@ -33598,14 +33622,14 @@
       {
         "month": "2026-12",
         "pool_name": "antpool",
-        "total": 723,
+        "total": 748,
         "empty": 3,
-        "ratio": 0.41
+        "ratio": 0.4
       },
       {
         "month": "2026-12",
         "pool_name": "oceanxyz",
-        "total": 94,
+        "total": 98,
         "empty": 0,
         "ratio": 0.0
       },
@@ -33619,16 +33643,16 @@
       {
         "month": "2026-12",
         "pool_name": "secpool",
-        "total": 137,
+        "total": 145,
         "empty": 0,
         "ratio": 0.0
       },
       {
         "month": "2026-12",
         "pool_name": "spiderpool",
-        "total": 321,
+        "total": 334,
         "empty": 2,
-        "ratio": 0.62
+        "ratio": 0.6
       }
     ]
   },
@@ -33654,8 +33678,8 @@
     {
       "pool": "marapool",
       "avg_density": 0.4252,
-      "avg_tx_count": 3223.12,
-      "avg_bytes": 1620012.39
+      "avg_tx_count": 3224.25,
+      "avg_bytes": 1620019.85
     },
     {
       "pool": "nicehash",
@@ -33666,14 +33690,14 @@
     {
       "pool": "secpool",
       "avg_density": 0.4238,
-      "avg_tx_count": 3659.75,
-      "avg_bytes": 1667217.81
+      "avg_tx_count": 3661.25,
+      "avg_bytes": 1667165.42
     },
     {
       "pool": "spiderpool",
-      "avg_density": 0.42,
-      "avg_tx_count": 3793.05,
-      "avg_bytes": 1645189.75
+      "avg_density": 0.4199,
+      "avg_tx_count": 3799.07,
+      "avg_bytes": 1644788.21
     },
     {
       "pool": "whitepool",
@@ -33684,14 +33708,14 @@
     {
       "pool": "luxor",
       "avg_density": 0.4175,
-      "avg_tx_count": 3150.74,
-      "avg_bytes": 1578028.46
+      "avg_tx_count": 3152.57,
+      "avg_bytes": 1578140.57
     },
     {
       "pool": "foundryusa",
       "avg_density": 0.4172,
-      "avg_tx_count": 3084.98,
-      "avg_bytes": 1579930.94
+      "avg_tx_count": 3086.23,
+      "avg_bytes": 1579974.14
     },
     {
       "pool": "ultimuspool",
@@ -33714,8 +33738,8 @@
     {
       "pool": "antpool",
       "avg_density": 0.4099,
-      "avg_tx_count": 3018.46,
-      "avg_bytes": 1544746.45
+      "avg_tx_count": 3019.77,
+      "avg_bytes": 1544752.85
     },
     {
       "pool": "kucoinpool",
@@ -33738,8 +33762,8 @@
     {
       "pool": "oceanxyz",
       "avg_density": 0.4049,
-      "avg_tx_count": 2564.2,
-      "avg_bytes": 1213665.48
+      "avg_tx_count": 2564.18,
+      "avg_bytes": 1213385.96
     },
     {
       "pool": "unknown",
@@ -33762,14 +33786,14 @@
     {
       "pool": "viabtc",
       "avg_density": 0.4009,
-      "avg_tx_count": 2675.65,
-      "avg_bytes": 1414962.85
+      "avg_tx_count": 2676.71,
+      "avg_bytes": 1415001.4
     },
     {
       "pool": "f2pool",
       "avg_density": 0.3997,
-      "avg_tx_count": 2700.57,
-      "avg_bytes": 1433646.52
+      "avg_tx_count": 2702.69,
+      "avg_bytes": 1433761.95
     },
     {
       "pool": "binancepool",
@@ -33780,8 +33804,8 @@
     {
       "pool": "braiinspool",
       "avg_density": 0.3926,
-      "avg_tx_count": 2436.8,
-      "avg_bytes": 1387748.34
+      "avg_tx_count": 2437.18,
+      "avg_bytes": 1387811.68
     },
     {
       "pool": "cloverpool",
@@ -33858,29 +33882,6 @@
   ],
   "kpi7_bip110": {
     "signaling_trend": [
-      {
-        "day": "2026-06-30",
-        "total_blocks": 149,
-        "pools_signaling": {},
-        "pools_total": {
-          "antpool": 28,
-          "binancepool": 3,
-          "braiinspool": 4,
-          "ckpool": 1,
-          "f2pool": 24,
-          "foundryusa": 38,
-          "innopolistech": 1,
-          "luxor": 2,
-          "marapool": 7,
-          "oceanxyz": 2,
-          "sbicrypto": 2,
-          "secpool": 8,
-          "spiderpool": 16,
-          "viabtc": 12,
-          "whitepool": 1
-        },
-        "global_rolling": 0.55
-      },
       {
         "day": "2026-07-01",
         "total_blocks": 143,
@@ -37629,824 +37630,39 @@
       },
       {
         "day": "2026-12-26",
-        "total_blocks": 18,
+        "total_blocks": 144,
         "pools_signaling": {},
         "pools_total": {
-          "antpool": 4,
+          "antpool": 26,
+          "braiinspool": 1,
+          "f2pool": 29,
+          "foundryusa": 36,
+          "luxor": 8,
+          "marapool": 8,
+          "oceanxyz": 4,
+          "secpool": 6,
+          "spiderpool": 14,
+          "viabtc": 12
+        },
+        "global_rolling": 0.0
+      },
+      {
+        "day": "2026-12-27",
+        "total_blocks": 26,
+        "pools_signaling": {},
+        "pools_total": {
+          "antpool": 3,
           "f2pool": 3,
-          "foundryusa": 5,
-          "marapool": 2,
-          "spiderpool": 3,
-          "viabtc": 1
+          "foundryusa": 9,
+          "luxor": 2,
+          "secpool": 2,
+          "spiderpool": 2,
+          "viabtc": 5
         },
         "global_rolling": 0.0
       }
     ],
     "efficiency_scatter": [
-      {
-        "block_height": 977610,
-        "tx_count": 2162,
-        "bytes_total": 1882961,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977611,
-        "tx_count": 3375,
-        "bytes_total": 1651739,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977612,
-        "tx_count": 462,
-        "bytes_total": 284812,
-        "pool_name": "oceanxyz"
-      },
-      {
-        "block_height": 977613,
-        "tx_count": 2544,
-        "bytes_total": 1579709,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977614,
-        "tx_count": 2770,
-        "bytes_total": 1463637,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977615,
-        "tx_count": 4331,
-        "bytes_total": 1695537,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977616,
-        "tx_count": 3663,
-        "bytes_total": 1698106,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977617,
-        "tx_count": 5392,
-        "bytes_total": 1671284,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977618,
-        "tx_count": 5502,
-        "bytes_total": 1642408,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977619,
-        "tx_count": 7544,
-        "bytes_total": 1626089,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977620,
-        "tx_count": 7505,
-        "bytes_total": 1635075,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977621,
-        "tx_count": 5394,
-        "bytes_total": 1599559,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977622,
-        "tx_count": 7142,
-        "bytes_total": 1647118,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977623,
-        "tx_count": 5736,
-        "bytes_total": 1628931,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977624,
-        "tx_count": 5212,
-        "bytes_total": 1627070,
-        "pool_name": "oceanxyz"
-      },
-      {
-        "block_height": 977625,
-        "tx_count": 6349,
-        "bytes_total": 1600436,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977626,
-        "tx_count": 3737,
-        "bytes_total": 1623641,
-        "pool_name": "secpool"
-      },
-      {
-        "block_height": 977627,
-        "tx_count": 6985,
-        "bytes_total": 1613853,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977628,
-        "tx_count": 1824,
-        "bytes_total": 1830578,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977629,
-        "tx_count": 2271,
-        "bytes_total": 1451749,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977630,
-        "tx_count": 1999,
-        "bytes_total": 1452678,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977631,
-        "tx_count": 1012,
-        "bytes_total": 613183,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977632,
-        "tx_count": 2087,
-        "bytes_total": 1677239,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977633,
-        "tx_count": 2070,
-        "bytes_total": 1508750,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977634,
-        "tx_count": 2113,
-        "bytes_total": 1453302,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977635,
-        "tx_count": 3261,
-        "bytes_total": 1549624,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977636,
-        "tx_count": 3277,
-        "bytes_total": 1601998,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977637,
-        "tx_count": 3294,
-        "bytes_total": 1442596,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977638,
-        "tx_count": 3436,
-        "bytes_total": 1601657,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977639,
-        "tx_count": 5812,
-        "bytes_total": 1716163,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977640,
-        "tx_count": 9318,
-        "bytes_total": 1342528,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977641,
-        "tx_count": 6506,
-        "bytes_total": 1593117,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977642,
-        "tx_count": 2807,
-        "bytes_total": 1471290,
-        "pool_name": "oceanxyz"
-      },
-      {
-        "block_height": 977643,
-        "tx_count": 2455,
-        "bytes_total": 1736937,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977644,
-        "tx_count": 2483,
-        "bytes_total": 1712279,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977645,
-        "tx_count": 4797,
-        "bytes_total": 1632400,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977646,
-        "tx_count": 6490,
-        "bytes_total": 1639064,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977647,
-        "tx_count": 6638,
-        "bytes_total": 1679265,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977648,
-        "tx_count": 4170,
-        "bytes_total": 1605533,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977649,
-        "tx_count": 6867,
-        "bytes_total": 1619814,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977650,
-        "tx_count": 5585,
-        "bytes_total": 1838086,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977651,
-        "tx_count": 3180,
-        "bytes_total": 1603351,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977652,
-        "tx_count": 3078,
-        "bytes_total": 1716721,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977653,
-        "tx_count": 1402,
-        "bytes_total": 1895830,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977654,
-        "tx_count": 2944,
-        "bytes_total": 1626584,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977655,
-        "tx_count": 7485,
-        "bytes_total": 1655412,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977656,
-        "tx_count": 7176,
-        "bytes_total": 1633785,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977657,
-        "tx_count": 5162,
-        "bytes_total": 1525557,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977658,
-        "tx_count": 5329,
-        "bytes_total": 1644984,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977659,
-        "tx_count": 7329,
-        "bytes_total": 1638575,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977660,
-        "tx_count": 7283,
-        "bytes_total": 1640812,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977661,
-        "tx_count": 5601,
-        "bytes_total": 1606704,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977662,
-        "tx_count": 1534,
-        "bytes_total": 756194,
-        "pool_name": "oceanxyz"
-      },
-      {
-        "block_height": 977663,
-        "tx_count": 5475,
-        "bytes_total": 1663797,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977664,
-        "tx_count": 4058,
-        "bytes_total": 1526751,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977665,
-        "tx_count": 3480,
-        "bytes_total": 1738958,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977666,
-        "tx_count": 6569,
-        "bytes_total": 1324876,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977667,
-        "tx_count": 7869,
-        "bytes_total": 1644161,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977668,
-        "tx_count": 3838,
-        "bytes_total": 1622742,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977669,
-        "tx_count": 5590,
-        "bytes_total": 1574414,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977670,
-        "tx_count": 3410,
-        "bytes_total": 1510160,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977671,
-        "tx_count": 3582,
-        "bytes_total": 1584168,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977672,
-        "tx_count": 3337,
-        "bytes_total": 1658415,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977673,
-        "tx_count": 2534,
-        "bytes_total": 1923534,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977674,
-        "tx_count": 3060,
-        "bytes_total": 1698925,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977675,
-        "tx_count": 5524,
-        "bytes_total": 1524505,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977676,
-        "tx_count": 3821,
-        "bytes_total": 1594093,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977677,
-        "tx_count": 4172,
-        "bytes_total": 1632013,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977678,
-        "tx_count": 3454,
-        "bytes_total": 1697701,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977679,
-        "tx_count": 4992,
-        "bytes_total": 1647285,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977680,
-        "tx_count": 3468,
-        "bytes_total": 1581563,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977681,
-        "tx_count": 7176,
-        "bytes_total": 1664128,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977682,
-        "tx_count": 6675,
-        "bytes_total": 1650122,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977683,
-        "tx_count": 4742,
-        "bytes_total": 1555580,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977684,
-        "tx_count": 4599,
-        "bytes_total": 1631376,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977685,
-        "tx_count": 7287,
-        "bytes_total": 1573507,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977686,
-        "tx_count": 7059,
-        "bytes_total": 1639093,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977687,
-        "tx_count": 3795,
-        "bytes_total": 1660313,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977688,
-        "tx_count": 3464,
-        "bytes_total": 1610421,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977689,
-        "tx_count": 3930,
-        "bytes_total": 1625856,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977690,
-        "tx_count": 2844,
-        "bytes_total": 1536102,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977691,
-        "tx_count": 6425,
-        "bytes_total": 1610718,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977692,
-        "tx_count": 5973,
-        "bytes_total": 1489523,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977693,
-        "tx_count": 4244,
-        "bytes_total": 1622214,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977694,
-        "tx_count": 5718,
-        "bytes_total": 1674685,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977695,
-        "tx_count": 8155,
-        "bytes_total": 1389507,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977696,
-        "tx_count": 3549,
-        "bytes_total": 1554252,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977697,
-        "tx_count": 3445,
-        "bytes_total": 1623132,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977698,
-        "tx_count": 3723,
-        "bytes_total": 1441751,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977699,
-        "tx_count": 4760,
-        "bytes_total": 1571200,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977700,
-        "tx_count": 3919,
-        "bytes_total": 1570087,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977701,
-        "tx_count": 3707,
-        "bytes_total": 1632718,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977702,
-        "tx_count": 3958,
-        "bytes_total": 1675643,
-        "pool_name": "secpool"
-      },
-      {
-        "block_height": 977703,
-        "tx_count": 3962,
-        "bytes_total": 1678875,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977704,
-        "tx_count": 3439,
-        "bytes_total": 1579780,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977705,
-        "tx_count": 3124,
-        "bytes_total": 1698474,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977706,
-        "tx_count": 3358,
-        "bytes_total": 1650665,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977707,
-        "tx_count": 3622,
-        "bytes_total": 1682089,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977708,
-        "tx_count": 2875,
-        "bytes_total": 1661895,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977709,
-        "tx_count": 3177,
-        "bytes_total": 1730695,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977710,
-        "tx_count": 3135,
-        "bytes_total": 1670977,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977711,
-        "tx_count": 4035,
-        "bytes_total": 1635612,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977712,
-        "tx_count": 2124,
-        "bytes_total": 1954795,
-        "pool_name": "braiinssolo"
-      },
-      {
-        "block_height": 977713,
-        "tx_count": 3374,
-        "bytes_total": 1626413,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977714,
-        "tx_count": 3087,
-        "bytes_total": 1633590,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977715,
-        "tx_count": 1983,
-        "bytes_total": 1601166,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977716,
-        "tx_count": 3107,
-        "bytes_total": 1680386,
-        "pool_name": "viabtc"
-      },
-      {
-        "block_height": 977717,
-        "tx_count": 2064,
-        "bytes_total": 1718736,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977718,
-        "tx_count": 2887,
-        "bytes_total": 1808492,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977719,
-        "tx_count": 1410,
-        "bytes_total": 2217878,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977720,
-        "tx_count": 594,
-        "bytes_total": 1942570,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977721,
-        "tx_count": 1459,
-        "bytes_total": 1962560,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977722,
-        "tx_count": 5583,
-        "bytes_total": 2086596,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977723,
-        "tx_count": 4994,
-        "bytes_total": 2098077,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977724,
-        "tx_count": 4144,
-        "bytes_total": 1874336,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977725,
-        "tx_count": 7543,
-        "bytes_total": 1629681,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977726,
-        "tx_count": 6656,
-        "bytes_total": 1610515,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977727,
-        "tx_count": 5471,
-        "bytes_total": 1541108,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977728,
-        "tx_count": 3605,
-        "bytes_total": 1589226,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977729,
-        "tx_count": 3018,
-        "bytes_total": 1711357,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977730,
-        "tx_count": 2047,
-        "bytes_total": 2032105,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977731,
-        "tx_count": 2797,
-        "bytes_total": 1718729,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977732,
-        "tx_count": 6736,
-        "bytes_total": 1501754,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977733,
-        "tx_count": 4373,
-        "bytes_total": 1650308,
-        "pool_name": "luxor"
-      },
-      {
-        "block_height": 977734,
-        "tx_count": 4446,
-        "bytes_total": 1584994,
-        "pool_name": "antpool"
-      },
-      {
-        "block_height": 977735,
-        "tx_count": 5533,
-        "bytes_total": 1632894,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977736,
-        "tx_count": 7557,
-        "bytes_total": 1538652,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977737,
-        "tx_count": 5673,
-        "bytes_total": 1589252,
-        "pool_name": "marapool"
-      },
-      {
-        "block_height": 977738,
-        "tx_count": 3569,
-        "bytes_total": 1731811,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977739,
-        "tx_count": 7921,
-        "bytes_total": 1568153,
-        "pool_name": "spiderpool"
-      },
-      {
-        "block_height": 977740,
-        "tx_count": 4676,
-        "bytes_total": 1737237,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977741,
-        "tx_count": 3200,
-        "bytes_total": 1636060,
-        "pool_name": "foundryusa"
-      },
-      {
-        "block_height": 977742,
-        "tx_count": 2223,
-        "bytes_total": 1825040,
-        "pool_name": "f2pool"
-      },
-      {
-        "block_height": 977743,
-        "tx_count": 2652,
-        "bytes_total": 1622213,
-        "pool_name": "foundryusa"
-      },
       {
         "block_height": 977744,
         "tx_count": 2770,
@@ -61768,52 +60984,964 @@
         "tx_count": 4922,
         "bytes_total": 1533775,
         "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981631,
+        "tx_count": 2850,
+        "bytes_total": 1625867,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981632,
+        "tx_count": 3112,
+        "bytes_total": 1637106,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981633,
+        "tx_count": 2532,
+        "bytes_total": 1789093,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981634,
+        "tx_count": 558,
+        "bytes_total": 1059083,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981635,
+        "tx_count": 4522,
+        "bytes_total": 1683451,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981636,
+        "tx_count": 7700,
+        "bytes_total": 1665612,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981637,
+        "tx_count": 7354,
+        "bytes_total": 1336898,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981638,
+        "tx_count": 4249,
+        "bytes_total": 1591684,
+        "pool_name": "oceanxyz"
+      },
+      {
+        "block_height": 981639,
+        "tx_count": 7937,
+        "bytes_total": 1649976,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981640,
+        "tx_count": 6065,
+        "bytes_total": 1410466,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981641,
+        "tx_count": 5900,
+        "bytes_total": 1661756,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981642,
+        "tx_count": 5435,
+        "bytes_total": 1659156,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981643,
+        "tx_count": 4511,
+        "bytes_total": 1645132,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981644,
+        "tx_count": 8249,
+        "bytes_total": 1584460,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981645,
+        "tx_count": 6034,
+        "bytes_total": 1592335,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981646,
+        "tx_count": 8347,
+        "bytes_total": 1515984,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981647,
+        "tx_count": 4982,
+        "bytes_total": 1714156,
+        "pool_name": "marapool"
+      },
+      {
+        "block_height": 981648,
+        "tx_count": 7328,
+        "bytes_total": 1647296,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981649,
+        "tx_count": 6554,
+        "bytes_total": 1646156,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981650,
+        "tx_count": 3018,
+        "bytes_total": 1702603,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981651,
+        "tx_count": 1983,
+        "bytes_total": 963897,
+        "pool_name": "oceanxyz"
+      },
+      {
+        "block_height": 981652,
+        "tx_count": 3935,
+        "bytes_total": 1789515,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981653,
+        "tx_count": 8617,
+        "bytes_total": 1419242,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981654,
+        "tx_count": 6914,
+        "bytes_total": 1604968,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981655,
+        "tx_count": 6725,
+        "bytes_total": 1638956,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981656,
+        "tx_count": 7979,
+        "bytes_total": 1644917,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981657,
+        "tx_count": 5619,
+        "bytes_total": 1501579,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981658,
+        "tx_count": 6338,
+        "bytes_total": 1626845,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981659,
+        "tx_count": 3672,
+        "bytes_total": 1623380,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981660,
+        "tx_count": 4200,
+        "bytes_total": 1643168,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981661,
+        "tx_count": 8643,
+        "bytes_total": 1322208,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981662,
+        "tx_count": 4917,
+        "bytes_total": 1584491,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981663,
+        "tx_count": 6505,
+        "bytes_total": 1626769,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981664,
+        "tx_count": 4729,
+        "bytes_total": 1826343,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981665,
+        "tx_count": 6166,
+        "bytes_total": 1619284,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981666,
+        "tx_count": 8175,
+        "bytes_total": 1336394,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981667,
+        "tx_count": 6927,
+        "bytes_total": 1590912,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981668,
+        "tx_count": 1761,
+        "bytes_total": 1813883,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981669,
+        "tx_count": 4908,
+        "bytes_total": 1671333,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981670,
+        "tx_count": 3553,
+        "bytes_total": 1697073,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981671,
+        "tx_count": 4168,
+        "bytes_total": 1671877,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981672,
+        "tx_count": 5273,
+        "bytes_total": 1669945,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981673,
+        "tx_count": 4277,
+        "bytes_total": 1679915,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981674,
+        "tx_count": 5799,
+        "bytes_total": 1577264,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981675,
+        "tx_count": 6476,
+        "bytes_total": 1655290,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981676,
+        "tx_count": 11479,
+        "bytes_total": 1091849,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981677,
+        "tx_count": 2643,
+        "bytes_total": 1686829,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981678,
+        "tx_count": 2716,
+        "bytes_total": 1673634,
+        "pool_name": "marapool"
+      },
+      {
+        "block_height": 981679,
+        "tx_count": 2391,
+        "bytes_total": 1967331,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981680,
+        "tx_count": 5454,
+        "bytes_total": 1621942,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981681,
+        "tx_count": 3966,
+        "bytes_total": 1632892,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981682,
+        "tx_count": 9444,
+        "bytes_total": 1279260,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981683,
+        "tx_count": 7051,
+        "bytes_total": 1660397,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981684,
+        "tx_count": 4768,
+        "bytes_total": 1643328,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981685,
+        "tx_count": 4565,
+        "bytes_total": 1686740,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981686,
+        "tx_count": 3904,
+        "bytes_total": 1624310,
+        "pool_name": "marapool"
+      },
+      {
+        "block_height": 981687,
+        "tx_count": 3524,
+        "bytes_total": 1658337,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981688,
+        "tx_count": 3506,
+        "bytes_total": 1770567,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981689,
+        "tx_count": 3324,
+        "bytes_total": 1792765,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981690,
+        "tx_count": 3132,
+        "bytes_total": 1617887,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981691,
+        "tx_count": 10595,
+        "bytes_total": 1158590,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981692,
+        "tx_count": 6364,
+        "bytes_total": 1597298,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981693,
+        "tx_count": 3068,
+        "bytes_total": 1652383,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981694,
+        "tx_count": 3460,
+        "bytes_total": 1586760,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981695,
+        "tx_count": 3526,
+        "bytes_total": 1759540,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981696,
+        "tx_count": 2991,
+        "bytes_total": 1671685,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981697,
+        "tx_count": 6132,
+        "bytes_total": 1588734,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981698,
+        "tx_count": 3495,
+        "bytes_total": 1673118,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981699,
+        "tx_count": 5879,
+        "bytes_total": 1505717,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981700,
+        "tx_count": 4819,
+        "bytes_total": 1667046,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981701,
+        "tx_count": 5905,
+        "bytes_total": 1581069,
+        "pool_name": "marapool"
+      },
+      {
+        "block_height": 981702,
+        "tx_count": 4730,
+        "bytes_total": 1787957,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981703,
+        "tx_count": 5273,
+        "bytes_total": 1440408,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981704,
+        "tx_count": 2087,
+        "bytes_total": 906617,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981705,
+        "tx_count": 4446,
+        "bytes_total": 1619166,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981706,
+        "tx_count": 5918,
+        "bytes_total": 1531208,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981707,
+        "tx_count": 7234,
+        "bytes_total": 1618723,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981708,
+        "tx_count": 6015,
+        "bytes_total": 1493903,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981709,
+        "tx_count": 7368,
+        "bytes_total": 1603259,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981710,
+        "tx_count": 6600,
+        "bytes_total": 1637988,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981711,
+        "tx_count": 3905,
+        "bytes_total": 1568105,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981712,
+        "tx_count": 4162,
+        "bytes_total": 1660720,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981713,
+        "tx_count": 5995,
+        "bytes_total": 1660437,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981714,
+        "tx_count": 4258,
+        "bytes_total": 1631083,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981715,
+        "tx_count": 9614,
+        "bytes_total": 1258740,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981716,
+        "tx_count": 4854,
+        "bytes_total": 1690491,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981717,
+        "tx_count": 7132,
+        "bytes_total": 1621963,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981718,
+        "tx_count": 603,
+        "bytes_total": 306884,
+        "pool_name": "oceanxyz"
+      },
+      {
+        "block_height": 981719,
+        "tx_count": 5817,
+        "bytes_total": 1582817,
+        "pool_name": "marapool"
+      },
+      {
+        "block_height": 981720,
+        "tx_count": 5847,
+        "bytes_total": 1397881,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981721,
+        "tx_count": 3637,
+        "bytes_total": 1564219,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981722,
+        "tx_count": 9529,
+        "bytes_total": 1248115,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981723,
+        "tx_count": 7476,
+        "bytes_total": 1619992,
+        "pool_name": "marapool"
+      },
+      {
+        "block_height": 981724,
+        "tx_count": 3107,
+        "bytes_total": 1777871,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981725,
+        "tx_count": 6057,
+        "bytes_total": 1697331,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981726,
+        "tx_count": 7255,
+        "bytes_total": 1670764,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981727,
+        "tx_count": 7732,
+        "bytes_total": 1643458,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981728,
+        "tx_count": 3113,
+        "bytes_total": 1709704,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981729,
+        "tx_count": 6251,
+        "bytes_total": 1673724,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981730,
+        "tx_count": 6985,
+        "bytes_total": 1636165,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981731,
+        "tx_count": 3506,
+        "bytes_total": 1901740,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981732,
+        "tx_count": 6584,
+        "bytes_total": 1637562,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981733,
+        "tx_count": 534,
+        "bytes_total": 392953,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981734,
+        "tx_count": 5397,
+        "bytes_total": 1821711,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981735,
+        "tx_count": 6289,
+        "bytes_total": 1566573,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981736,
+        "tx_count": 6090,
+        "bytes_total": 1588838,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981737,
+        "tx_count": 10452,
+        "bytes_total": 1194223,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981738,
+        "tx_count": 7042,
+        "bytes_total": 1600594,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981739,
+        "tx_count": 10264,
+        "bytes_total": 1134493,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981740,
+        "tx_count": 6990,
+        "bytes_total": 1625211,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981741,
+        "tx_count": 6108,
+        "bytes_total": 1673794,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981742,
+        "tx_count": 8914,
+        "bytes_total": 1322519,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981743,
+        "tx_count": 3788,
+        "bytes_total": 1705683,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981744,
+        "tx_count": 7276,
+        "bytes_total": 1628516,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981745,
+        "tx_count": 3736,
+        "bytes_total": 1638983,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981746,
+        "tx_count": 5158,
+        "bytes_total": 1754179,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981747,
+        "tx_count": 5034,
+        "bytes_total": 1649352,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981748,
+        "tx_count": 4827,
+        "bytes_total": 1688046,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981749,
+        "tx_count": 8919,
+        "bytes_total": 1250309,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981750,
+        "tx_count": 5603,
+        "bytes_total": 1661613,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981751,
+        "tx_count": 5516,
+        "bytes_total": 1678439,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981752,
+        "tx_count": 6783,
+        "bytes_total": 1700506,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981753,
+        "tx_count": 3088,
+        "bytes_total": 1796957,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981754,
+        "tx_count": 3390,
+        "bytes_total": 1450473,
+        "pool_name": "oceanxyz"
+      },
+      {
+        "block_height": 981755,
+        "tx_count": 5562,
+        "bytes_total": 1915595,
+        "pool_name": "braiinspool"
+      },
+      {
+        "block_height": 981756,
+        "tx_count": 7649,
+        "bytes_total": 1394148,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981757,
+        "tx_count": 4751,
+        "bytes_total": 1693035,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981758,
+        "tx_count": 5353,
+        "bytes_total": 1672172,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981759,
+        "tx_count": 6801,
+        "bytes_total": 1631392,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981760,
+        "tx_count": 6916,
+        "bytes_total": 1668177,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981761,
+        "tx_count": 6222,
+        "bytes_total": 1634832,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981762,
+        "tx_count": 7931,
+        "bytes_total": 1642869,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981763,
+        "tx_count": 2729,
+        "bytes_total": 1583106,
+        "pool_name": "secpool"
+      },
+      {
+        "block_height": 981764,
+        "tx_count": 7165,
+        "bytes_total": 1626630,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981765,
+        "tx_count": 5278,
+        "bytes_total": 1644482,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981766,
+        "tx_count": 5301,
+        "bytes_total": 1763300,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981767,
+        "tx_count": 7073,
+        "bytes_total": 1642576,
+        "pool_name": "f2pool"
+      },
+      {
+        "block_height": 981768,
+        "tx_count": 6753,
+        "bytes_total": 1680883,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981769,
+        "tx_count": 6589,
+        "bytes_total": 1644808,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981770,
+        "tx_count": 7340,
+        "bytes_total": 1668330,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981771,
+        "tx_count": 7511,
+        "bytes_total": 1628314,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981772,
+        "tx_count": 7232,
+        "bytes_total": 1634476,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981773,
+        "tx_count": 6059,
+        "bytes_total": 1684857,
+        "pool_name": "antpool"
+      },
+      {
+        "block_height": 981774,
+        "tx_count": 7697,
+        "bytes_total": 1609488,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981775,
+        "tx_count": 7849,
+        "bytes_total": 1646939,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981776,
+        "tx_count": 6417,
+        "bytes_total": 1589242,
+        "pool_name": "luxor"
+      },
+      {
+        "block_height": 981777,
+        "tx_count": 8748,
+        "bytes_total": 1295079,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981778,
+        "tx_count": 6658,
+        "bytes_total": 1648100,
+        "pool_name": "foundryusa"
+      },
+      {
+        "block_height": 981779,
+        "tx_count": 6477,
+        "bytes_total": 1636237,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981780,
+        "tx_count": 8432,
+        "bytes_total": 1310023,
+        "pool_name": "spiderpool"
+      },
+      {
+        "block_height": 981781,
+        "tx_count": 1214,
+        "bytes_total": 783751,
+        "pool_name": "viabtc"
+      },
+      {
+        "block_height": 981782,
+        "tx_count": 6916,
+        "bytes_total": 1631383,
+        "pool_name": "antpool"
       }
     ],
     "overhead_bar": [
       {
-        "pool": "foundryusa",
-        "avg_overhead": 462.18,
-        "max_overhead": 31637.69
-      },
-      {
         "pool": "marapool",
-        "avg_overhead": 460.19,
+        "avg_overhead": 463.72,
         "max_overhead": 5824.86
       },
       {
+        "pool": "foundryusa",
+        "avg_overhead": 458.78,
+        "max_overhead": 31637.69
+      },
+      {
         "pool": "luxor",
-        "avg_overhead": 423.27,
+        "avg_overhead": 423.05,
         "max_overhead": 10863.13
       },
       {
         "pool": "antpool",
-        "avg_overhead": 415.53,
+        "avg_overhead": 410.89,
         "max_overhead": 23813.25
       },
       {
         "pool": "spiderpool",
-        "avg_overhead": 395.28,
+        "avg_overhead": 388.5,
         "max_overhead": 28895.75
       },
       {
         "pool": "secpool",
-        "avg_overhead": 382.42,
+        "avg_overhead": 375.9,
         "max_overhead": 6364.78
       },
       {
-        "pool": "f2pool",
-        "avg_overhead": 364.78,
-        "max_overhead": 10167.97
-      },
-      {
         "pool": "braiinspool",
-        "avg_overhead": 363.16,
+        "avg_overhead": 360.78,
         "max_overhead": 2276.87
       },
       {
+        "pool": "f2pool",
+        "avg_overhead": 359.47,
+        "max_overhead": 10167.97
+      },
+      {
         "pool": "viabtc",
-        "avg_overhead": 352.71,
+        "avg_overhead": 349.81,
         "max_overhead": 4323.48
       }
     ]
@@ -61851,25 +61979,25 @@
       {
         "from": "foundryusa",
         "to": "foundryusa",
-        "n": 21648,
+        "n": 21662,
         "lift": 1.053
       },
       {
         "from": "foundryusa",
         "to": "antpool",
-        "n": 15454,
+        "n": 15462,
         "lift": 1.04
       },
       {
         "from": "foundryusa",
         "to": "f2pool",
-        "n": 9884,
+        "n": 9893,
         "lift": 1.048
       },
       {
         "from": "foundryusa",
         "to": "viabtc",
-        "n": 8665,
+        "n": 8670,
         "lift": 1.058
       },
       {
@@ -61888,7 +62016,7 @@
         "from": "foundryusa",
         "to": "marapool",
         "n": 2839,
-        "lift": 1.049
+        "lift": 1.048
       },
       {
         "from": "foundryusa",
@@ -61899,31 +62027,31 @@
       {
         "from": "foundryusa",
         "to": "spiderpool",
-        "n": 2647,
-        "lift": 1.067
+        "n": 2649,
+        "lift": 1.066
       },
       {
         "from": "foundryusa",
         "to": "braiinspool",
         "n": 1780,
-        "lift": 1.054
+        "lift": 1.053
       },
       {
         "from": "foundryusa",
         "to": "luxor",
-        "n": 2103,
+        "n": 2104,
         "lift": 1.044
       },
       {
         "from": "foundryusa",
         "to": "secpool",
-        "n": 1500,
-        "lift": 1.042
+        "n": 1501,
+        "lift": 1.041
       },
       {
         "from": "antpool",
         "to": "foundryusa",
-        "n": 15618,
+        "n": 15625,
         "lift": 1.05
       },
       {
@@ -61935,13 +62063,13 @@
       {
         "from": "antpool",
         "to": "f2pool",
-        "n": 7975,
+        "n": 7981,
         "lift": 1.062
       },
       {
         "from": "antpool",
         "to": "viabtc",
-        "n": 6668,
+        "n": 6669,
         "lift": 1.052
       },
       {
@@ -61971,8 +62099,8 @@
       {
         "from": "antpool",
         "to": "spiderpool",
-        "n": 1774,
-        "lift": 1.058
+        "n": 1778,
+        "lift": 1.059
       },
       {
         "from": "antpool",
@@ -61983,37 +62111,37 @@
       {
         "from": "antpool",
         "to": "luxor",
-        "n": 1487,
+        "n": 1488,
         "lift": 1.026
       },
       {
         "from": "antpool",
         "to": "secpool",
-        "n": 1019,
-        "lift": 1.051
+        "n": 1021,
+        "lift": 1.052
       },
       {
         "from": "f2pool",
         "to": "foundryusa",
-        "n": 9965,
+        "n": 9971,
         "lift": 1.056
       },
       {
         "from": "f2pool",
         "to": "antpool",
-        "n": 8037,
-        "lift": 1.07
+        "n": 8043,
+        "lift": 1.071
       },
       {
         "from": "f2pool",
         "to": "f2pool",
-        "n": 5896,
+        "n": 5903,
         "lift": 1.082
       },
       {
         "from": "f2pool",
         "to": "viabtc",
-        "n": 4654,
+        "n": 4657,
         "lift": 1.092
       },
       {
@@ -62031,8 +62159,8 @@
       {
         "from": "f2pool",
         "to": "marapool",
-        "n": 1188,
-        "lift": 0.99
+        "n": 1190,
+        "lift": 0.991
       },
       {
         "from": "f2pool",
@@ -62043,8 +62171,8 @@
       {
         "from": "f2pool",
         "to": "spiderpool",
-        "n": 1116,
-        "lift": 1.049
+        "n": 1117,
+        "lift": 1.047
       },
       {
         "from": "f2pool",
@@ -62055,37 +62183,37 @@
       {
         "from": "f2pool",
         "to": "luxor",
-        "n": 917,
-        "lift": 0.982
+        "n": 919,
+        "lift": 0.983
       },
       {
         "from": "f2pool",
         "to": "secpool",
-        "n": 641,
-        "lift": 1.083
+        "n": 642,
+        "lift": 1.082
       },
       {
         "from": "viabtc",
         "to": "foundryusa",
-        "n": 8552,
+        "n": 8555,
         "lift": 1.043
       },
       {
         "from": "viabtc",
         "to": "antpool",
-        "n": 6818,
+        "n": 6821,
         "lift": 1.075
       },
       {
         "from": "viabtc",
         "to": "f2pool",
-        "n": 4618,
-        "lift": 1.082
+        "n": 4620,
+        "lift": 1.081
       },
       {
         "from": "viabtc",
         "to": "viabtc",
-        "n": 3722,
+        "n": 3723,
         "lift": 1.011
       },
       {
@@ -62103,8 +62231,8 @@
       {
         "from": "viabtc",
         "to": "marapool",
-        "n": 1186,
-        "lift": 1.084
+        "n": 1187,
+        "lift": 1.085
       },
       {
         "from": "viabtc",
@@ -62115,8 +62243,8 @@
       {
         "from": "viabtc",
         "to": "spiderpool",
-        "n": 1069,
-        "lift": 1.087
+        "n": 1071,
+        "lift": 1.088
       },
       {
         "from": "viabtc",
@@ -62127,14 +62255,14 @@
       {
         "from": "viabtc",
         "to": "luxor",
-        "n": 878,
-        "lift": 1.103
+        "n": 880,
+        "lift": 1.104
       },
       {
         "from": "viabtc",
         "to": "secpool",
-        "n": 618,
-        "lift": 1.075
+        "n": 620,
+        "lift": 1.077
       },
       {
         "from": "binancepool",
@@ -62278,31 +62406,31 @@
         "from": "poolin",
         "to": "secpool",
         "n": 25,
-        "lift": 1.464
+        "lift": 1.463
       },
       {
         "from": "marapool",
         "to": "foundryusa",
-        "n": 2894,
+        "n": 2897,
         "lift": 1.067
       },
       {
         "from": "marapool",
         "to": "antpool",
-        "n": 2097,
-        "lift": 1.066
+        "n": 2099,
+        "lift": 1.067
       },
       {
         "from": "marapool",
         "to": "f2pool",
         "n": 1290,
-        "lift": 1.071
+        "lift": 1.07
       },
       {
         "from": "marapool",
         "to": "viabtc",
         "n": 1130,
-        "lift": 1.031
+        "lift": 1.03
       },
       {
         "from": "marapool",
@@ -62332,7 +62460,7 @@
         "from": "marapool",
         "to": "spiderpool",
         "n": 430,
-        "lift": 1.01
+        "lift": 1.009
       },
       {
         "from": "marapool",
@@ -62343,14 +62471,14 @@
       {
         "from": "marapool",
         "to": "luxor",
-        "n": 271,
-        "lift": 0.984
+        "n": 272,
+        "lift": 0.986
       },
       {
         "from": "marapool",
         "to": "secpool",
         "n": 247,
-        "lift": 1.025
+        "lift": 1.023
       },
       {
         "from": "cloverpool",
@@ -62427,26 +62555,26 @@
       {
         "from": "spiderpool",
         "to": "foundryusa",
-        "n": 2614,
-        "lift": 1.054
+        "n": 2617,
+        "lift": 1.053
       },
       {
         "from": "spiderpool",
         "to": "antpool",
-        "n": 1785,
+        "n": 1787,
         "lift": 1.065
       },
       {
         "from": "spiderpool",
         "to": "f2pool",
-        "n": 1091,
+        "n": 1094,
         "lift": 1.023
       },
       {
         "from": "spiderpool",
         "to": "viabtc",
-        "n": 1052,
-        "lift": 1.071
+        "n": 1055,
+        "lift": 1.072
       },
       {
         "from": "spiderpool",
@@ -62463,8 +62591,8 @@
       {
         "from": "spiderpool",
         "to": "marapool",
-        "n": 464,
-        "lift": 1.088
+        "n": 465,
+        "lift": 1.089
       },
       {
         "from": "spiderpool",
@@ -62476,7 +62604,7 @@
         "from": "spiderpool",
         "to": "spiderpool",
         "n": 669,
-        "lift": 1.047
+        "lift": 1.045
       },
       {
         "from": "spiderpool",
@@ -62487,26 +62615,26 @@
       {
         "from": "spiderpool",
         "to": "luxor",
-        "n": 299,
+        "n": 300,
         "lift": 1.051
       },
       {
         "from": "spiderpool",
         "to": "secpool",
-        "n": 338,
-        "lift": 1.061
+        "n": 339,
+        "lift": 1.062
       },
       {
         "from": "braiinspool",
         "to": "foundryusa",
         "n": 1725,
-        "lift": 1.021
+        "lift": 1.02
       },
       {
         "from": "braiinspool",
         "to": "antpool",
         "n": 1479,
-        "lift": 1.064
+        "lift": 1.063
       },
       {
         "from": "braiinspool",
@@ -62547,8 +62675,8 @@
       {
         "from": "braiinspool",
         "to": "spiderpool",
-        "n": 139,
-        "lift": 1.06
+        "n": 140,
+        "lift": 1.067
       },
       {
         "from": "braiinspool",
@@ -62560,37 +62688,37 @@
         "from": "braiinspool",
         "to": "luxor",
         "n": 175,
-        "lift": 1.066
+        "lift": 1.065
       },
       {
         "from": "braiinspool",
         "to": "secpool",
         "n": 71,
-        "lift": 0.965
+        "lift": 0.964
       },
       {
         "from": "luxor",
         "to": "foundryusa",
         "n": 2113,
-        "lift": 1.049
+        "lift": 1.048
       },
       {
         "from": "luxor",
         "to": "antpool",
-        "n": 1514,
+        "n": 1516,
         "lift": 1.046
       },
       {
         "from": "luxor",
         "to": "f2pool",
-        "n": 986,
-        "lift": 1.056
+        "n": 987,
+        "lift": 1.055
       },
       {
         "from": "luxor",
         "to": "viabtc",
-        "n": 846,
-        "lift": 1.063
+        "n": 849,
+        "lift": 1.065
       },
       {
         "from": "luxor",
@@ -62608,7 +62736,7 @@
         "from": "luxor",
         "to": "marapool",
         "n": 287,
-        "lift": 1.044
+        "lift": 1.042
       },
       {
         "from": "luxor",
@@ -62619,50 +62747,50 @@
       {
         "from": "luxor",
         "to": "spiderpool",
-        "n": 294,
-        "lift": 1.033
+        "n": 296,
+        "lift": 1.037
       },
       {
         "from": "luxor",
         "to": "braiinspool",
         "n": 176,
-        "lift": 1.073
+        "lift": 1.072
       },
       {
         "from": "luxor",
         "to": "luxor",
-        "n": 259,
-        "lift": 1.173
+        "n": 261,
+        "lift": 1.178
       },
       {
         "from": "luxor",
         "to": "secpool",
         "n": 147,
-        "lift": 0.944
+        "lift": 0.941
       },
       {
         "from": "secpool",
         "to": "foundryusa",
-        "n": 1505,
+        "n": 1508,
         "lift": 1.047
       },
       {
         "from": "secpool",
         "to": "antpool",
-        "n": 1038,
-        "lift": 1.072
+        "n": 1040,
+        "lift": 1.073
       },
       {
         "from": "secpool",
         "to": "f2pool",
         "n": 609,
-        "lift": 1.027
+        "lift": 1.024
       },
       {
         "from": "secpool",
         "to": "viabtc",
         "n": 578,
-        "lift": 1.007
+        "lift": 1.006
       },
       {
         "from": "secpool",
@@ -62679,56 +62807,56 @@
       {
         "from": "secpool",
         "to": "marapool",
-        "n": 252,
-        "lift": 1.045
+        "n": 253,
+        "lift": 1.048
       },
       {
         "from": "secpool",
         "to": "cloverpool",
         "n": 47,
-        "lift": 1.264
+        "lift": 1.263
       },
       {
         "from": "secpool",
         "to": "spiderpool",
-        "n": 334,
+        "n": 335,
         "lift": 1.051
       },
       {
         "from": "secpool",
         "to": "braiinspool",
         "n": 75,
-        "lift": 1.02
+        "lift": 1.019
       },
       {
         "from": "secpool",
         "to": "luxor",
         "n": 160,
-        "lift": 1.027
+        "lift": 1.024
       },
       {
         "from": "secpool",
         "to": "secpool",
-        "n": 214,
-        "lift": 1.194
+        "n": 215,
+        "lift": 1.197
       }
     ],
     "anomalies": [
       {
         "from": "secpool",
         "to": "secpool",
-        "n": 214,
-        "observed_rate": 0.0432,
+        "n": 215,
+        "observed_rate": 0.0434,
         "expected_rate": 0.0362,
-        "lift": 1.194
+        "lift": 1.197
       },
       {
         "from": "luxor",
         "to": "luxor",
-        "n": 259,
-        "observed_rate": 0.0356,
-        "expected_rate": 0.0303,
-        "lift": 1.173
+        "n": 261,
+        "observed_rate": 0.0358,
+        "expected_rate": 0.0304,
+        "lift": 1.178
       },
       {
         "from": "cloverpool",
@@ -62750,7 +62878,7 @@
       }
     ]
   },
-  "last_updated": "2026-12-25T23:15:24.847284",
+  "last_updated": "2026-12-26T23:15:24.689884",
   "registry_version": "6b72726365c07008",
   "pool_sources": {
     "bitcoin-data": "c4fb3c1b7f04640fc26b0096cb4b6e983500877e",
