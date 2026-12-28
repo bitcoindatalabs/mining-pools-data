@@ -1,6 +1,6 @@
 {
  "registry_version": "6b72726365c07008",
- "tip_height": 981782,
+ "tip_height": 981929,
  "undecided": [
   "uuidminer->uuidminer(unidentified)"
  ],
@@ -295,6 +295,23 @@
    }
   },
   {
+   "tag_slug": "uuidminer",
+   "payout_slug": "uuidminer(unidentified)",
+   "decision": "undecided",
+   "blocks": 8,
+   "heights": [
+    976287,
+    981810
+   ],
+   "dates": [
+    "2026-11-17",
+    "2026-12-27"
+   ],
+   "labels": {
+    "uuidminer(unidentified)@uuidminer(unidentified)": 8
+   }
+  },
+  {
    "tag_slug": "cloverpool",
    "payout_slug": "binancepool",
    "decision": "payout",
@@ -309,23 +326,6 @@
    ],
    "labels": {
     "binancepool@binancepool": 7
-   }
-  },
-  {
-   "tag_slug": "uuidminer",
-   "payout_slug": "uuidminer(unidentified)",
-   "decision": "undecided",
-   "blocks": 7,
-   "heights": [
-    976287,
-    981377
-   ],
-   "dates": [
-    "2026-11-17",
-    "2026-12-24"
-   ],
-   "labels": {
-    "uuidminer(unidentified)@uuidminer(unidentified)": 7
    }
   },
   {
