@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T05:15:26+00:00",
+ "generated_at": "2026-12-31T05:15:26+00:00",
  "registry_version": "6b72726365c07008",
  "window": {
   "days": 7,
-  "from_height": 981265,
-  "to_height": 982247,
-  "from_time": "2026-12-23",
-  "to_time": "2026-12-30",
-  "blocks": 983
+  "from_height": 981384,
+  "to_height": 982391,
+  "from_time": "2026-12-24",
+  "to_time": "2026-12-31",
+  "blocks": 1008
  },
  "unknown_blocks": 2,
- "unknown_share": 0.00203,
+ "unknown_share": 0.00198,
  "unknown_heights": [
   981578,
   981599
