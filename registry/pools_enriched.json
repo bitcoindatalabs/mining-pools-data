@@ -1,5 +1,5 @@
 {
-  "registry_version": "6b72726365c07008",
+  "registry_version": "91d27bbaa77bb29b",
   "sources": {
     "bitcoin-data": {
       "repo": "bitcoin-data/mining-pools",
@@ -11,9 +11,9 @@
     "mempool": {
       "repo": "mempool/mining-pools",
       "branch": "master",
-      "sha": "d4ef40fa30ffba4c1ff10fc99f321f8054f000f0",
-      "commit_date": "2026-11-29T14:38:58Z",
-      "md5": "62f1f271d86eab0ac1df98e4476cef90"
+      "sha": "ddd3f01fb8cfb483567289fc716dcbcf2ffa7fb8",
+      "commit_date": "2026-12-23T11:18:22Z",
+      "md5": "f284baf3dda29438234cb1a89032cd0e"
     },
     "supplement": {
       "file": "sources/pools_supplement.json",
@@ -1951,6 +1951,14 @@
       "source": "mempool",
       "pattern": "/ckpool.org/",
       "mempool_id": 50
+    },
+    {
+      "name": "NiceHash",
+      "slug": "nicehash",
+      "link": "https://www.nicehash.com",
+      "source": "mempool",
+      "pattern": "/NiceHash EasyMining/",
+      "mempool_id": 51
     },
     {
       "name": "NiceHash",

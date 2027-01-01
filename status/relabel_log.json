@@ -14840,6 +14840,28 @@
      ]
     }
    ]
+  },
+  {
+   "run_at": "2027-01-01T05:15:27+00:00",
+   "registry_version_old": "6b72726365c07008",
+   "registry_version_new": "91d27bbaa77bb29b",
+   "sources_old": {
+    "bitcoin-data": "c4fb3c1b7f04640fc26b0096cb4b6e983500877e",
+    "mempool": "d4ef40fa30ffba4c1ff10fc99f321f8054f000f0",
+    "supplement": "de40e31059c0bfc9c22c0d9b509067d7"
+   },
+   "sources_new": {
+    "bitcoin-data": "c4fb3c1b7f04640fc26b0096cb4b6e983500877e",
+    "mempool": "ddd3f01fb8cfb483567289fc716dcbcf2ffa7fb8",
+    "supplement": "de40e31059c0bfc9c22c0d9b509067d7"
+   },
+   "blocks_compared": 982392,
+   "blocks_changed": 0,
+   "pool_changed": 0,
+   "unknown_before": 209757,
+   "unknown_after": 209757,
+   "transitions": [],
+   "pool_transitions": []
   }
  ]
 }
